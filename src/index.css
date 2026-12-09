@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,650;0,9..144,700;1,9..144,600&family=Inter:wght@400;500;600;650;700;750&display=swap');
+@import 'tailwindcss';
+
+@theme inline {
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-display: 'Fraunces', Georgia, serif;
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-wash: var(--wash);
+  --color-quiet: var(--quiet);
+  --color-good: var(--good);
+  --color-good-wash: var(--good-wash);
+  --color-bad: var(--bad);
+  --color-bad-wash: var(--bad-wash);
+  --shadow-card: 0 3px 5px #172a1a04, 0 12px 24px #172a1a05;
+}
+
+@layer base {
+  :root {
+    --canvas: #f7f8f2;
+    --surface: #fffefa;
+    --ink: #1b3325;
+    --muted: #4e6255;
+    --line: #dbe3d7;
+    --accent: #296344;
+    --wash: #e8f0e4;
+    --quiet: #eff1ea;
+    --good: #23613d;
+    --good-wash: #e9f4e7;
+    --bad: #9b3732;
+    --bad-wash: #fbece8;
+  }
+  [data-theme='dark'] {
+    color-scheme: dark;
+    --canvas: #121e17;
+    --surface: #1c2c22;
+    --ink: #ebf3e6;
+    --muted: #b8c9b9;
+    --line: #405546;
+    --accent: #b7df9b;
+    --wash: #2c4333;
+    --quiet: #28382d;
+    --good: #bbebbc;
+    --good-wash: #294a35;
+    --bad: #ffc2ba;
+    --bad-wash: #4a302e;
+  }
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  body { @apply bg-canvas font-sans text-ink; }
+  button:not(:disabled), summary, label:has(input) { cursor: pointer; }
+  :focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+  ::selection { background: #d9eb9f; color: #193726; }
+}
+
+@layer components {
+  .button { @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-center text-sm font-bold transition-colors; }
+  .button-primary { @apply bg-[#23583c] text-white hover:bg-[#19452e] disabled:bg-quiet disabled:text-muted; }
+  .button-secondary { @apply border border-line bg-surface text-ink hover:bg-wash disabled:bg-quiet disabled:text-muted; }
+  .eyebrow { @apply text-sm font-bold tracking-[0.14em] uppercase; }
+  .hero-plate {
+    background-color: #173b2a;
+    background-image: radial-gradient(ellipse at 78% 46%, #35563a 0%, transparent 57%), url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.71' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.16'/%3E%3C/svg%3E");
+    background-blend-mode: normal, soft-light;
+  }
+  .screen-enter { animation: screen-in .28s ease-out both; }
+  .answer-tap { @apply motion-safe:transition motion-safe:active:scale-[.99]; }
+}
+
+@keyframes screen-in {
+  from { opacity: 0; transform: translateY(7px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .screen-enter { animation: none; }
+}

@@ -1,0 +1,230 @@
+[
+  {
+    "id": "mchy-gametofit",
+    "type": "single",
+    "topic": "Mszaki",
+    "prompt": "Które pokolenie dominuje w cyklu rozwojowym mchów?",
+    "options": ["Diploidalny sporofit", "Haploidalny gametofit", "Diploidalny gametofit", "Haploidalny sporofit"],
+    "answer": 1,
+    "explanation": "U mchów dominuje haploidalny gametofit – to zielona, ulistniona część rośliny. Diploidalny sporofit rozwija się na gametoficie i jest od niego zależny."
+  },
+  {
+    "id": "paproc-cykl",
+    "type": "true-false",
+    "topic": "Paprotniki",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących cyklu rozwojowego paproci.",
+    "statements": [
+      {"text": "Dojrzała paproć z liśćmi i korzeniami to sporofit.", "answer": true},
+      {"text": "Przedrośle paproci rozwija się bezpośrednio z zygoty.", "answer": false},
+      {"text": "Zarodniki paproci powstają w wyniku mejozy.", "answer": true}
+    ],
+    "explanation": "U paproci dominuje sporofit. W jego zarodniach mejoza prowadzi do powstania haploidalnych zarodników. Z zarodnika rozwija się przedrośle, a z zygoty – młody sporofit."
+  },
+  {
+    "id": "rodnie-plemnie",
+    "type": "single",
+    "topic": "Mszaki i paprotniki",
+    "prompt": "W której strukturze powstaje komórka jajowa mchów i paproci?",
+    "options": ["W plemni", "W zarodni", "W rodni", "W chwytniku"],
+    "answer": 2,
+    "explanation": "Rodnia to żeńskie gametangium, w którym powstaje komórka jajowa. Plemnia wytwarza plemniki, a zarodnia – zarodniki."
+  },
+  {
+    "id": "mchy-budowa",
+    "type": "true-false",
+    "topic": "Mszaki",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących budowy mchów.",
+    "statements": [
+      {"text": "Chwytniki mchów są właściwymi korzeniami.", "answer": false},
+      {"text": "Zarodnia mchu jest częścią sporofitu.", "answer": true},
+      {"text": "Sporofit mchu rozwija się na gametoficie.", "answer": true}
+    ],
+    "explanation": "Chwytniki przytwierdzają gametofit do podłoża, ale nie są korzeniami. Sporofit, którego częścią jest zarodnia, rozwija się na gametoficie."
+  },
+  {
+    "id": "paproc-woda",
+    "type": "single",
+    "topic": "Paprotniki",
+    "prompt": "Dlaczego do zapłodnienia u paproci potrzebna jest woda?",
+    "options": ["W wodzie zachodzi mejoza w zarodniach.", "Woda przenosi komórkę jajową do plemni.", "Woda przekształca zarodniki w zygoty.", "Plemniki przepływają w wodzie do rodni."],
+    "answer": 3,
+    "explanation": "Ruchliwe plemniki paproci przemieszczają się w cienkiej warstwie wody z plemni do rodni. Tam jeden z nich łączy się z komórką jajową."
+  },
+  {
+    "id": "przemiana-pokolen",
+    "type": "true-false",
+    "topic": "Mszaki i paprotniki",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących przemiany pokoleń.",
+    "statements": [
+      {"text": "Gametofit jest pokoleniem haploidalnym.", "answer": true},
+      {"text": "Zygota jest pierwszą komórką gametofitu.", "answer": false},
+      {"text": "U mchów i paproci do zapłodnienia nie jest potrzebna woda.", "answer": false},
+      {"text": "Z haploidalnego zarodnika paproci może rozwinąć się gametofit.", "answer": true}
+    ],
+    "explanation": "Gametofit rozwija się z haploidalnego zarodnika. Z zapłodnionej komórki jajowej, czyli diploidalnej zygoty, rozwija się sporofit. U mchów i paproci woda umożliwia plemnikom dotarcie do komórki jajowej."
+  },
+  {
+    "id": "torfowiec-woda",
+    "type": "single",
+    "topic": "Mszaki",
+    "prompt": "Która cecha budowy torfowców umożliwia im magazynowanie dużych ilości wody?",
+    "options": ["Obecność martwych komórek zbiornikowych w liściach", "Obecność korzeni właściwych", "Gruba warstwa kutykuli", "Liczne aparaty szparkowe w liściach"],
+    "answer": 0,
+    "explanation": "Liście torfowców zawierają martwe, puste komórki zbiornikowe, które chłoną wodę jak gąbka. Dzięki temu torfowiska są ważnym magazynem wody."
+  },
+  {
+    "id": "splatek",
+    "type": "single",
+    "topic": "Mszaki",
+    "prompt": "Z czego rozwija się splątek (protonema) mchów?",
+    "options": ["Z zygoty", "Z zarodnika", "Z komórki jajowej", "Z plemnika"],
+    "answer": 1,
+    "explanation": "Haploidalny zarodnik kiełkuje i tworzy nitkowaty splątek. Z niego wyrastają ulistnione łodyżki gametofitu mchu."
+  },
+  {
+    "id": "mchy-mejoza",
+    "type": "single",
+    "topic": "Mszaki",
+    "prompt": "Gdzie w cyklu rozwojowym mchu zachodzi mejoza?",
+    "options": ["Podczas powstawania plemników w plemni", "W zarodni sporofitu, podczas tworzenia zarodników", "Podczas kiełkowania zarodnika", "Podczas zapłodnienia"],
+    "answer": 1,
+    "explanation": "Gametofit jest haploidalny, więc gamety powstają w nim przez mitozę. Mejoza zachodzi w zarodni diploidalnego sporofitu i prowadzi do powstania haploidalnych zarodników."
+  },
+  {
+    "id": "paproc-sori",
+    "type": "single",
+    "topic": "Paprotniki",
+    "prompt": "Gdzie u wielu paproci znajdują się zarodnie zebrane w kupki?",
+    "options": ["Na dolnej stronie liści", "W kłosie na szczycie pędu", "Na przedroślu", "Wewnątrz kłącza"],
+    "answer": 0,
+    "explanation": "U wielu paproci zarodnie tworzą kupki (sori) na spodniej stronie liści. Kłosy zarodnionośne są typowe dla skrzypów i niektórych widłaków."
+  },
+  {
+    "id": "przedrosle",
+    "type": "single",
+    "topic": "Paprotniki",
+    "prompt": "Które stwierdzenie poprawnie opisuje przedrośle paproci?",
+    "options": ["Jest diploidalnym pokoleniem wytwarzającym zarodniki.", "Jest haploidalnym gametofitem wytwarzającym gamety.", "Jest diploidalnym gametofitem.", "Rozwija się z zygoty i wytwarza zarodniki."],
+    "answer": 1,
+    "explanation": "Przedrośle to mały, zielony, samożywny gametofit, który powstaje z zarodnika. Na nim rozwijają się plemnie i rodnie, w których powstają gamety."
+  },
+  {
+    "id": "karbon-lasy",
+    "type": "single",
+    "topic": "Paprotniki",
+    "prompt": "Które grupy roślin dominowały w lasach karbońskich, z których powstały pokłady węgla kamiennego?",
+    "options": ["Drzewiaste widłaki, skrzypy i paprocie", "Mchy i wątrobowce", "Okrytozalążkowe drzewa liściaste", "Glony brunatne"],
+    "answer": 0,
+    "explanation": "W karbonie rozległe lasy tworzyły drzewiaste paprotniki, czyli widłaki, skrzypy i paprocie. Ich obumarłe szczątki, w warunkach niedoboru tlenu, dały początek węglowi kamiennemu."
+  },
+  {
+    "id": "mszaki-vs-paprotniki",
+    "type": "single",
+    "topic": "Mszaki i paprotniki",
+    "prompt": "Która cecha odróżnia paprotniki od mszaków?",
+    "options": ["Paprotniki mają wykształcone tkanki przewodzące (ksylem i floem).", "Tylko paprotniki wytwarzają zarodniki.", "Tylko mszaki mają przemianę pokoleń.", "Tylko paprotniki potrzebują wody do zapłodnienia."],
+    "answer": 0,
+    "explanation": "Paprotniki mają tkanki przewodzące: ksylem i floem. Zarodniki i przemianę pokoleń mają obie grupy, a do zapłodnienia woda jest potrzebna obu."
+  },
+  {
+    "id": "skrzyp-budowa",
+    "type": "single",
+    "topic": "Paprotniki",
+    "prompt": "Co jest charakterystyczne dla budowy skrzypów?",
+    "options": ["Duże, pierzaste liście zwinięte w ślimak", "Łodyga z węzłami i drobne liście wyrastające okółkami", "Plecha bez zróżnicowania na organy", "Szyszki z nasionami"],
+    "answer": 1,
+    "explanation": "Skrzypy mają łodygę podzieloną na węzły i międzywęźla, a drobne, łuskowate liście wyrastają okółkami w węzłach. Zarodnie wytwarzają w kłosach zarodnionośnych."
+  },
+  {
+    "id": "pierscien-zarodni",
+    "type": "single",
+    "topic": "Paprotniki",
+    "prompt": "Jaką funkcję pełni pierścień (annulus) w zarodni paproci?",
+    "options": ["Rozrywa zarodnię i umożliwia uwolnienie zarodników", "Magazynuje wodę dla zarodników", "Odpowiada za zapłodnienie komórki jajowej", "Chroni zygotę przed wysychaniem"],
+    "answer": 0,
+    "explanation": "Komórki pierścienia wysychają i zmieniają kształt, co powoduje pęknięcie zarodni i wyrzucenie zarodników. Zarodniki są potem roznoszone przez wiatr."
+  },
+  {
+    "id": "watrobowce",
+    "type": "single",
+    "topic": "Mszaki",
+    "prompt": "Który z wymienionych organizmów należy do wątrobowców?",
+    "options": ["Porostnica wielokształtna", "Płonnik pospolity", "Torfowiec błotny", "Orlica pospolita"],
+    "answer": 0,
+    "explanation": "Porostnica wielokształtna to plechowaty wątrobowiec. Płonnik i torfowiec to mchy, a orlica pospolita jest paprocią."
+  },
+  {
+    "id": "mszaki-wilgoc",
+    "type": "single",
+    "topic": "Mszaki",
+    "prompt": "Dlaczego mszaki występują głównie w miejscach wilgotnych?",
+    "options": ["Ruchliwe plemniki potrzebują wody, by dotrzeć do komórki jajowej.", "Ich zarodniki kiełkują tylko w wodzie morskiej.", "Wytwarzają nasiona, które muszą być zalane wodą.", "Fotosynteza zachodzi u nich tylko w wodzie."],
+    "answer": 0,
+    "explanation": "Plemniki mszaków mają wici i pływają w wodzie do rodni. Bez filmu wodnego zapłodnienie nie jest możliwe, dlatego mszaki najlepiej rozwijają się w wilgotnych siedliskach."
+  },
+  {
+    "id": "mszaki-ogolne",
+    "type": "true-false",
+    "topic": "Mszaki",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących mszaków.",
+    "statements": [
+      {"text": "Gametofit mszaków jest zielony i samożywny.", "answer": true},
+      {"text": "Sporofit mchu rozwija się niezależnie od gametofitu i samodzielnie pobiera wodę z podłoża.", "answer": false},
+      {"text": "Plemniki mchów powstają w plemniach.", "answer": true},
+      {"text": "Mchy mają korzenie właściwe.", "answer": false}
+    ],
+    "explanation": "Sporofit mchu jest zależny od gametofitu, który dostarcza mu wodę i substancje odżywcze. Mchy nie mają korzeni, tylko chwytniki."
+  },
+  {
+    "id": "paprotniki-budowa",
+    "type": "true-false",
+    "topic": "Paprotniki",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących paprotników.",
+    "statements": [
+      {"text": "Młode liście wielu paproci są zwinięte ślimakowato.", "answer": true},
+      {"text": "Skrzypy i widłaki należą do paprotników.", "answer": true},
+      {"text": "Kłącze paproci jest częścią gametofitu.", "answer": false},
+      {"text": "Zarodniki paproci są diploidalne.", "answer": false}
+    ],
+    "explanation": "Kłącze należy do sporofitu, który jest diploidalny. Zarodniki powstają w wyniku mejozy, więc są haploidalne."
+  },
+  {
+    "id": "mchy-vs-paprocie",
+    "type": "true-false",
+    "topic": "Mszaki i paprotniki",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących różnic między mchami a paprociami.",
+    "statements": [
+      {"text": "W cyklu rozwojowym mchów dominuje gametofit, a paproci – sporofit.", "answer": true},
+      {"text": "Przedrośle paproci przez całe życie jest zależne od sporofitu.", "answer": false},
+      {"text": "Zarówno mchy, jak i paprocie wytwarzają zarodniki w wyniku mejozy.", "answer": true},
+      {"text": "Mchy wytwarzają nasiona.", "answer": false}
+    ],
+    "explanation": "Przedrośle paproci jest samodzielne i samożywne. Ani mchy, ani paprocie nie wytwarzają nasion, a rozmnażają się zarodnikami powstającymi przez mejozę."
+  },
+  {
+    "id": "torfowce-torf",
+    "type": "true-false",
+    "topic": "Mszaki",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących torfowców.",
+    "statements": [
+      {"text": "Torfowce zasiedlają głównie torfowiska i siedliska kwaśne.", "answer": true},
+      {"text": "Martwe komórki torfowców mogą magazynować wodę.", "answer": true},
+      {"text": "Torfowce są paprotnikami.", "answer": false},
+      {"text": "Torfowce przyczyniają się do zakwaszania środowiska.", "answer": true}
+    ],
+    "explanation": "Torfowce to mszaki, a nie paprotniki. Oddają do środowiska jony wodorowe, co zakwasza podłoże, a ich martwe szczątki, w warunkach niedoboru tlenu, tworzą torf."
+  },
+  {
+    "id": "rozmnazanie",
+    "type": "true-false",
+    "topic": "Mszaki i paprotniki",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących rozmnażania mszaków i paprotników.",
+    "statements": [
+      {"text": "Mszaki mogą rozmnażać się bezpłciowo za pomocą zarodników.", "answer": true},
+      {"text": "Zarodniki paproci są rozprzestrzeniane przez wiatr.", "answer": true},
+      {"text": "U paproci zapłodnienie zachodzi w rodni na przedroślu.", "answer": true},
+      {"text": "U mchów zygota rozwija się w gametofit.", "answer": false}
+    ],
+    "explanation": "Zygota mchu rozwija się w diploidalny sporofit, a gametofit powstaje z zarodnika. Zarodniki są roznoszone przez wiatr, a zapłodnienie u paproci zachodzi w rodni na przedroślu."
+  }
+]
