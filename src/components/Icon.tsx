@@ -22,6 +22,18 @@ const drawings = {
   cell: <><circle cx="12" cy="12" r="9"/><circle cx="10" cy="11" r="3"/><path d="M16 15.5h.01M15.5 8h.01"/></>,
   heart: <path d="M12 20s-8-5-8-11a4.5 4.5 0 0 1 8-2.6A4.5 4.5 0 0 1 20 9c0 6-8 11-8 11Z"/>,
   lock: <><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></>,
+  flask: <><path d="M9 3h6M10 3v6L5 19a1.5 1.5 0 0 0 1.3 2.2h11.4A1.5 1.5 0 0 0 19 19l-5-10V3"/><path d="M7.5 15h9"/></>,
+  bolt: <path d="M13 3 5 13.5h6L10 21l8-10.5h-6L13 3Z"/>,
+  split: <><ellipse cx="12" cy="12" rx="9" ry="6"/><path d="M12 6v12"/></>,
+  tree: <path d="M12 21v-6m0 0L6 9V4m6 11 6-6V4M12 15V9"/>,
+  bacteria: <><rect x="3" y="8" width="13" height="8" rx="4"/><path d="M16 12c1.8 0 2.2 2 4 2 .8 0 1.2-.4 1.5-.8M8 12h.01M11 12h.01"/></>,
+  mushroom: <><path d="M3.5 12a8.5 7 0 0 1 17 0Z"/><path d="M9.5 12v5.5a2.5 2.5 0 0 0 5 0V12"/></>,
+  protist: <><path d="M12 4c3 0 4 2 6 3s3 3 1 6-1 6-5 7-6-1-8-4-1-5 1-7 2-5 5-5Z"/><circle cx="12" cy="12" r="2"/></>,
+  paw: <><circle cx="7" cy="10" r="1.8"/><circle cx="10.5" cy="6" r="1.8"/><circle cx="15" cy="6" r="1.8"/><circle cx="18.5" cy="10" r="1.8"/><path d="M12.7 12c-3 0-6 3.5-5.2 6 .6 1.8 2.5 1.7 3.4 1.2.9-.5 1.7-.5 2.6 0 .9.5 2.8.6 3.4-1.2.8-2.5-1.2-6-4.2-6Z"/></>,
+  virus: <><circle cx="12" cy="12" r="5"/><path d="M12 7V3m0 18v-4M7 12H3m18 0h-4M8.5 8.5l-3-3m13 13-3-3m0-7 3-3m-13 13 3-3"/></>,
+  punnett: <><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 12h18M12 3v18"/></>,
+  scissors: <><circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><path d="M8 7.5 20 17M8 16.5 20 7"/></>,
+  evolution: <><path d="M3 21h5v-5h5v-5h5V6"/><path d="m15 6 3-3 3 3"/></>,
 } satisfies Record<string, ReactNode>
 
 export type IconName = keyof typeof drawings

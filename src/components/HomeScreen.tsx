@@ -5,6 +5,7 @@ import Icon from './Icon'
 
 type Props = { sections: Section[]; solved: string[]; errors: string[] }
 
+const roman = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV', 'XVI', 'XVII', 'XVIII', 'XIX', 'XX']
 const grid = 'linear-gradient(#a9c98a26 1px, transparent 1px), linear-gradient(90deg, #a9c98a26 1px, transparent 1px)'
 const fade = 'radial-gradient(ellipse at 78% 50%, #000 0%, transparent 72%)'
 
@@ -12,13 +13,16 @@ export default function HomeScreen({ sections, solved, errors }: Props) {
   const [photoUnavailable, setPhotoUnavailable] = useState(false)
   const solvedIds = new Set(solved)
   const errorIds = new Set(errors)
-  const stats = sections.map(section => ({
+  const stats = sections.map((section, i) => ({
     section,
+    number: roman[i] ?? String(i + 1),
     total: section.questions.length,
     done: section.questions.filter(question => solvedIds.has(question.id)).length,
     wrong: section.questions.filter(question => errorIds.has(question.id)).length,
   }))
-  const open = stats.filter(item => item.total > 0)
+  const available = stats.filter(item => item.total > 0)
+  const upcoming = stats.filter(item => item.total === 0)
+  const open = available
   const totalQuestions = open.reduce((sum, item) => sum + item.total, 0)
   const totalDone = open.reduce((sum, item) => sum + item.done, 0)
   const percent = totalQuestions ? Math.round(totalDone / totalQuestions * 100) : 0
@@ -69,25 +73,12 @@ export default function HomeScreen({ sections, solved, errors }: Props) {
     <section aria-labelledby="sections-title" className="mt-9">
       <div className="mb-4 flex flex-wrap items-baseline justify-between gap-x-5 gap-y-1.5">
         <h2 id="sections-title" className="font-display text-[2rem] leading-tight font-semibold tracking-tight sm:text-[2.15rem]">Działy</h2>
-        <p className="text-sm text-muted">Wybierz dział, aby zobaczyć tryby nauki.</p>
+        <p className="text-sm text-muted">Zgodne z podstawą programową do matury z biologii.</p>
       </div>
       <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 lg:gap-5">
-        {stats.map(({ section, total, done, wrong }, i) => {
-          const number = String(i + 1).padStart(2, '0')
-          const delay = { animationDelay: `${i * 70}ms` }
+        {available.map(({ section, total, done, wrong, number }, i) => {
           const title = `${section.title} ${section.accent}`
-          if (!total) return <li key={section.slug} className="screen-enter" style={delay}>
-            <div aria-disabled="true" className="flex h-full flex-col rounded-2xl border border-dashed border-line bg-quiet/60 p-5 sm:p-6">
-              <div className="flex items-start justify-between gap-2">
-                <span className="grid size-12 place-items-center rounded-xl bg-quiet text-muted"><Icon name={section.icon} className="size-6"/></span>
-                <span className="inline-flex items-center gap-1.5 rounded-full border border-line px-3 py-1 text-xs font-bold text-muted"><Icon name="lock" className="size-3.5"/> Wkrótce</span>
-              </div>
-              <p className="mt-4 font-mono text-xs font-bold tracking-[.16em] text-muted uppercase">Dział {number}</p>
-              <h3 className="mt-1 font-display text-[1.6rem] leading-tight font-semibold text-muted">{title}</h3>
-              <p className="mt-2 text-sm leading-6 text-muted">{section.description}</p>
-            </div>
-          </li>
-          return <li key={section.slug} className="screen-enter" style={delay}>
+          return <li key={section.slug} className="screen-enter" style={{ animationDelay: `${i * 70}ms` }}>
             <a href={`#/${section.slug}`} className="group flex h-full flex-col rounded-2xl border border-line bg-surface p-5 shadow-card sm:p-6 motion-safe:transition motion-safe:duration-200 motion-safe:hover:-translate-y-1 hover:border-accent hover:shadow-[0_0_0_1px_var(--accent),0_20px_40px_-24px_var(--accent)]">
               <div className="flex items-start justify-between gap-2">
                 <span className="grid size-12 place-items-center rounded-xl bg-wash text-accent transition-colors group-hover:bg-accent group-hover:text-surface"><Icon name={section.icon} className="size-6"/></span>
@@ -113,6 +104,21 @@ export default function HomeScreen({ sections, solved, errors }: Props) {
           </li>
         })}
       </ul>
+
+      {upcoming.length > 0 && <>
+        <h2 className="mt-10 mb-3 flex items-center gap-2 font-mono text-xs font-bold tracking-[.16em] text-muted uppercase"><Icon name="lock" className="size-3.5"/> Wkrótce <span className="tabular-nums">({upcoming.length})</span></h2>
+        <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {upcoming.map(({ section, number }, i) => <li key={section.slug} className="screen-enter" style={{ animationDelay: `${(available.length + i) * 40}ms` }}>
+            <div aria-disabled="true" className="flex h-full items-center gap-3.5 rounded-2xl border border-dashed border-line bg-quiet/60 p-4">
+              <span className="grid size-11 shrink-0 place-items-center rounded-xl bg-quiet text-muted"><Icon name={section.icon} className="size-5"/></span>
+              <div className="min-w-0 flex-1">
+                <p className="font-mono text-[.7rem] font-bold tracking-[.16em] text-muted uppercase">Dział {number}</p>
+                <h3 className="font-display text-lg leading-tight font-semibold text-muted">{section.title} {section.accent}</h3>
+              </div>
+            </div>
+          </li>)}
+        </ul>
+      </>}
     </section>
   </div>
 }
