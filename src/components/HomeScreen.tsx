@@ -1,3 +1,4 @@
+import { useState } from 'react'
 import type { Section } from '../data/sections'
 import { questionCount } from '../quiz'
 import Icon from './Icon'
@@ -8,6 +9,7 @@ const grid = 'linear-gradient(#a9c98a26 1px, transparent 1px), linear-gradient(9
 const fade = 'radial-gradient(ellipse at 78% 50%, #000 0%, transparent 72%)'
 
 export default function HomeScreen({ sections, solved, errors }: Props) {
+  const [photoUnavailable, setPhotoUnavailable] = useState(false)
   const solvedIds = new Set(solved)
   const errorIds = new Set(errors)
   const stats = sections.map(section => ({
@@ -54,6 +56,12 @@ export default function HomeScreen({ sections, solved, errors }: Props) {
             <span className="block font-display text-5xl leading-none font-semibold tabular-nums">{percent}<span className="text-2xl">%</span></span>
             <span className="mt-2 block font-mono text-[.68rem] font-bold tracking-[.16em] text-[#cfdcbc] uppercase">Twój postęp</span>
           </p>
+          <figure className="absolute -right-3 -bottom-6 w-28 rotate-6 rounded-lg bg-[#f8f9eb] p-1.5 text-[#1b3325] shadow-lg shadow-black/30 sm:-right-9 sm:-bottom-7 sm:w-36">
+            {photoUnavailable
+              ? <span className="grid aspect-square place-items-center rounded bg-[#e8f0e4] px-1 text-center text-sm leading-tight">Zdjęcie niedostępne</span>
+              : <img src={`${import.meta.env.BASE_URL}tosia.webp`} alt="Piesek Tosia z wystawionym językiem, leżący na kocu obok żółtej zabawki" width={560} height={560} className="aspect-square w-full rounded object-cover" onError={() => setPhotoUnavailable(true)}/>}
+            <figcaption className="pt-1.5 pb-0.5 text-center text-xs leading-tight font-semibold sm:text-sm">Biologia z Tosią</figcaption>
+          </figure>
         </div>
       </div>
     </section>
