@@ -2,7 +2,6 @@ import { useState, type FormEvent, type ReactNode } from 'react'
 import Icon from './Icon'
 
 const PASSWORD_HASH = 'a531b6201a28350890c7c0d3e9c94478388438a13fb5b7975d16159bfe79a258'
-const storageKey = 'zielnik-dostep'
 
 async function sha256(text: string) {
   const bytes = new TextEncoder().encode(text)
@@ -10,12 +9,8 @@ async function sha256(text: string) {
   return [...new Uint8Array(digest)].map(byte => byte.toString(16).padStart(2, '0')).join('')
 }
 
-function wasUnlocked() {
-  try { return localStorage.getItem(storageKey) === PASSWORD_HASH } catch { return false }
-}
-
 export default function PasswordGate({ children }: { children: ReactNode }) {
-  const [unlocked, setUnlocked] = useState(wasUnlocked)
+  const [unlocked, setUnlocked] = useState(false)
   const [password, setPassword] = useState('')
   const [error, setError] = useState('')
   const [checking, setChecking] = useState(false)
@@ -26,8 +21,7 @@ export default function PasswordGate({ children }: { children: ReactNode }) {
     setChecking(true)
     setError('')
     try {
-      if (await sha256(password) === PASSWORD_HASH) {
-        try { localStorage.setItem(storageKey, PASSWORD_HASH) } catch { /* Działa też bez zapisu. */ }
+      if (await sha256(password.trim()) === PASSWORD_HASH) {
         setUnlocked(true)
       } else {
         setError('Nieprawidłowe hasło. Spróbuj ponownie.')
@@ -53,7 +47,10 @@ export default function PasswordGate({ children }: { children: ReactNode }) {
           id="gate-password"
           type="password"
           autoFocus
-          autoComplete="current-password"
+          autoComplete="off"
+          autoCapitalize="off"
+          autoCorrect="off"
+          spellCheck={false}
           value={password}
           onChange={event => setPassword(event.target.value)}
           aria-invalid={error ? true : undefined}
