@@ -1,12 +1,8 @@
-import data from './data/questions.json'
-
 type BaseQuestion = { id: string; topic: string; prompt: string; explanation: string }
 export type SingleQuestion = BaseQuestion & { type: 'single'; options: string[]; answer: number }
 export type TrueFalseQuestion = BaseQuestion & { type: 'true-false'; statements: { text: string; answer: boolean }[] }
 export type Question = SingleQuestion | TrueFalseQuestion
 export type Result = { question: Question; correct: boolean }
-
-export const questions = data as Question[]
 
 export function shuffled<T>(items: T[]): T[] {
   const copy = [...items]

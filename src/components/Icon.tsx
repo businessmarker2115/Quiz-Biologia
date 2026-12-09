@@ -16,8 +16,16 @@ const drawings = {
   close: <path d="m6 6 12 12M18 6 6 18"/>,
   chevron: <path d="m6 9 6 6 6-6"/>,
   bulb: <><path d="M9 18h6m-5 3h4M8 14a6 6 0 1 1 8 0c-.8.6-1 1.3-1 2H9c0-.7-.2-1.4-1-2Z"/></>,
+  seed: <><path d="M12 21v-9"/><path d="M12 12c0-4-3-6-7-6 0 4 3 6 7 6Z"/><path d="M12 14c0-3 2.5-5 6-5 0 3-2.5 5-6 5Z"/></>,
+  dna: <><path d="M8 3c0 4.5 8 4.5 8 9s-8 4.5-8 9"/><path d="M16 3c0 4.5-8 4.5-8 9s8 4.5 8 9"/><path d="M9.6 6.4h4.8m-4.8 11.2h4.8"/></>,
+  globe: <><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3.4 3.2 3.4 14.8 0 18M12 3c-3.4 3.2-3.4 14.8 0 18"/></>,
+  cell: <><circle cx="12" cy="12" r="9"/><circle cx="10" cy="11" r="3"/><path d="M16 15.5h.01M15.5 8h.01"/></>,
+  heart: <path d="M12 20s-8-5-8-11a4.5 4.5 0 0 1 8-2.6A4.5 4.5 0 0 1 20 9c0 6-8 11-8 11Z"/>,
+  lock: <><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></>,
 } satisfies Record<string, ReactNode>
 
-export default function Icon({ name, className = 'size-5' }: { name: keyof typeof drawings; className?: string }) {
+export type IconName = keyof typeof drawings
+
+export default function Icon({ name, className = 'size-5' }: { name: IconName; className?: string }) {
   return <svg aria-hidden="true" className={`${className} shrink-0`} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">{drawings[name]}</svg>
 }

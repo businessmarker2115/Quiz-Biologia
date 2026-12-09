@@ -2,8 +2,11 @@ import { useRef, useState } from 'react'
 import { questionCount } from '../quiz'
 import BotanicalArt from './BotanicalArt'
 import Icon from './Icon'
+import type { Section } from '../data/sections'
 
 type Props = {
+  section: Pick<Section, 'title' | 'accent' | 'intro' | 'category'>
+  onHome: () => void
   total: number
   typeCount: number
   errors: number
@@ -14,15 +17,16 @@ type Props = {
   onReset: () => void
 }
 
-export default function StartScreen({ total, typeCount, errors, random, onRandom, onStart, onRetry, onReset }: Props) {
+export default function StartScreen({ section, onHome, total, typeCount, errors, random, onRandom, onStart, onRetry, onReset }: Props) {
   const resetDialog = useRef<HTMLDialogElement>(null)
   const [photoUnavailable, setPhotoUnavailable] = useState(false)
   return <div className="screen-enter">
+    <button type="button" onClick={onHome} className="mb-4 inline-flex min-h-11 items-center gap-2 rounded-lg px-2 text-sm font-semibold text-muted hover:bg-wash"><Icon name="back" className="size-4"/> Wszystkie działy</button>
     <section className="hero-plate relative isolate grid overflow-hidden rounded-[1.65rem] text-[#f8f9eb] shadow-card md:min-h-[398px] md:grid-cols-[1fr_.98fr]">
       <div className="z-10 flex flex-col items-start justify-center px-6 pt-8 sm:px-10 sm:pt-10 md:py-11 lg:px-12">
-        <div className="eyebrow inline-flex items-center gap-2 rounded-full border border-[#73936e] bg-[#234a34] px-3.5 py-2 text-[#e4efb8]"><Icon name="leaf" className="size-4"/> Botanika <span aria-hidden="true">·</span> Quiz maturalny</div>
-        <h1 id="screen-title" tabIndex={-1} className="mt-5 font-display text-[clamp(2.75rem,6.2vw,5rem)] leading-[.99] font-semibold tracking-[-.055em] outline-none">Mszaki i<br/><em className="font-semibold text-[#deeea7]">paprotniki</em><span className="sr-only"> – quiz maturalny</span></h1>
-        <p className="mt-5 max-w-[365px] text-base leading-relaxed text-[#eef2e1]">Przećwicz zadania w stylu maturalnym i sprawdź, jak dobrze znasz świat mszaków i paprotników.</p>
+        <div className="eyebrow inline-flex items-center gap-2 rounded-full border border-[#73936e] bg-[#234a34] px-3.5 py-2 text-[#e4efb8]"><Icon name="leaf" className="size-4"/> {section.category} <span aria-hidden="true">·</span> Quiz maturalny</div>
+        <h1 id="screen-title" tabIndex={-1} className="mt-5 font-display text-[clamp(2.75rem,6.2vw,5rem)] leading-[.99] font-semibold tracking-[-.055em] outline-none">{section.title}<br/><em className="font-semibold text-[#deeea7]">{section.accent}</em><span className="sr-only"> – quiz maturalny</span></h1>
+        <p className="mt-5 max-w-[365px] text-base leading-relaxed text-[#eef2e1]">{section.intro}</p>
         <div className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-2 border-t border-[#637e62] pt-4 text-sm font-semibold text-[#edf2dd]">
           <span className="inline-flex items-center gap-2"><Icon name="book" className="size-[18px] text-[#dbea9d]"/>{questionCount(total)} w bazie</span>
           <span className="hidden h-4 w-px bg-[#78906d] min-[365px]:block" aria-hidden="true"/>
