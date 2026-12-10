@@ -4,7 +4,12 @@
     "type": "single",
     "topic": "Mszaki",
     "prompt": "Które pokolenie dominuje w cyklu rozwojowym mchów?",
-    "options": ["Diploidalny sporofit", "Haploidalny gametofit", "Diploidalny gametofit", "Haploidalny sporofit"],
+    "options": [
+      "Diploidalny sporofit",
+      "Haploidalny gametofit",
+      "Diploidalny gametofit",
+      "Haploidalny sporofit"
+    ],
     "answer": 1,
     "explanation": "U mchów dominuje haploidalny gametofit – to zielona, ulistniona część rośliny. Diploidalny sporofit rozwija się na gametoficie i jest od niego zależny."
   },
@@ -14,9 +19,18 @@
     "topic": "Paprotniki",
     "prompt": "Oceń prawdziwość stwierdzeń dotyczących cyklu rozwojowego paproci.",
     "statements": [
-      {"text": "Dojrzała paproć z liśćmi i korzeniami to sporofit.", "answer": true},
-      {"text": "Przedrośle paproci rozwija się bezpośrednio z zygoty.", "answer": false},
-      {"text": "Zarodniki paproci powstają w wyniku mejozy.", "answer": true}
+      {
+        "text": "Dojrzała paproć z liśćmi i korzeniami to sporofit.",
+        "answer": true
+      },
+      {
+        "text": "Przedrośle paproci rozwija się bezpośrednio z zygoty.",
+        "answer": false
+      },
+      {
+        "text": "Zarodniki paproci powstają w wyniku mejozy.",
+        "answer": true
+      }
     ],
     "explanation": "U paproci dominuje sporofit. W jego zarodniach mejoza prowadzi do powstania haploidalnych zarodników. Z zarodnika rozwija się przedrośle, a z zygoty – młody sporofit."
   },
@@ -25,7 +39,12 @@
     "type": "single",
     "topic": "Mszaki i paprotniki",
     "prompt": "W której strukturze powstaje komórka jajowa mchów i paproci?",
-    "options": ["W plemni", "W zarodni", "W rodni", "W chwytniku"],
+    "options": [
+      "W plemni",
+      "W zarodni",
+      "W rodni",
+      "W chwytniku"
+    ],
     "answer": 2,
     "explanation": "Rodnia to żeńskie gametangium, w którym powstaje komórka jajowa. Plemnia wytwarza plemniki, a zarodnia – zarodniki."
   },
@@ -35,9 +54,18 @@
     "topic": "Mszaki",
     "prompt": "Oceń prawdziwość stwierdzeń dotyczących budowy mchów.",
     "statements": [
-      {"text": "Chwytniki mchów są właściwymi korzeniami.", "answer": false},
-      {"text": "Zarodnia mchu jest częścią sporofitu.", "answer": true},
-      {"text": "Sporofit mchu rozwija się na gametoficie.", "answer": true}
+      {
+        "text": "Chwytniki mchów są właściwymi korzeniami.",
+        "answer": false
+      },
+      {
+        "text": "Zarodnia mchu jest częścią sporofitu.",
+        "answer": true
+      },
+      {
+        "text": "Sporofit mchu rozwija się na gametoficie.",
+        "answer": true
+      }
     ],
     "explanation": "Chwytniki przytwierdzają gametofit do podłoża, ale nie są korzeniami. Sporofit, którego częścią jest zarodnia, rozwija się na gametoficie."
   },
@@ -46,7 +74,12 @@
     "type": "single",
     "topic": "Paprotniki",
     "prompt": "Dlaczego do zapłodnienia u paproci potrzebna jest woda?",
-    "options": ["W wodzie zachodzi mejoza w zarodniach.", "Woda przenosi komórkę jajową do plemni.", "Woda przekształca zarodniki w zygoty.", "Plemniki przepływają w wodzie do rodni."],
+    "options": [
+      "W wodzie zachodzi mejoza w zarodniach.",
+      "Woda przenosi komórkę jajową do plemni.",
+      "Woda przekształca zarodniki w zygoty.",
+      "Plemniki przepływają w wodzie do rodni."
+    ],
     "answer": 3,
     "explanation": "Ruchliwe plemniki paproci przemieszczają się w cienkiej warstwie wody z plemni do rodni. Tam jeden z nich łączy się z komórką jajową."
   },
@@ -56,10 +89,22 @@
     "topic": "Mszaki i paprotniki",
     "prompt": "Oceń prawdziwość stwierdzeń dotyczących przemiany pokoleń.",
     "statements": [
-      {"text": "Gametofit jest pokoleniem haploidalnym.", "answer": true},
-      {"text": "Zygota jest pierwszą komórką gametofitu.", "answer": false},
-      {"text": "U mchów i paproci do zapłodnienia nie jest potrzebna woda.", "answer": false},
-      {"text": "Z haploidalnego zarodnika paproci może rozwinąć się gametofit.", "answer": true}
+      {
+        "text": "Gametofit jest pokoleniem haploidalnym.",
+        "answer": true
+      },
+      {
+        "text": "Zygota jest pierwszą komórką gametofitu.",
+        "answer": false
+      },
+      {
+        "text": "U mchów i paproci do zapłodnienia nie jest potrzebna woda.",
+        "answer": false
+      },
+      {
+        "text": "Z haploidalnego zarodnika paproci może rozwinąć się gametofit.",
+        "answer": true
+      }
     ],
     "explanation": "Gametofit rozwija się z haploidalnego zarodnika. Z zapłodnionej komórki jajowej, czyli diploidalnej zygoty, rozwija się sporofit. U mchów i paproci woda umożliwia plemnikom dotarcie do komórki jajowej."
   },
@@ -68,7 +113,12 @@
     "type": "single",
     "topic": "Mszaki",
     "prompt": "Która cecha budowy torfowców umożliwia im magazynowanie dużych ilości wody?",
-    "options": ["Obecność martwych komórek zbiornikowych w liściach", "Obecność korzeni właściwych", "Gruba warstwa kutykuli", "Liczne aparaty szparkowe w liściach"],
+    "options": [
+      "Obecność martwych komórek zbiornikowych w liściach",
+      "Obecność korzeni właściwych",
+      "Gruba warstwa kutykuli",
+      "Liczne aparaty szparkowe w liściach"
+    ],
     "answer": 0,
     "explanation": "Liście torfowców zawierają martwe, puste komórki zbiornikowe, które chłoną wodę jak gąbka. Dzięki temu torfowiska są ważnym magazynem wody."
   },
@@ -77,7 +127,12 @@
     "type": "single",
     "topic": "Mszaki",
     "prompt": "Z czego rozwija się splątek (protonema) mchów?",
-    "options": ["Z zygoty", "Z zarodnika", "Z komórki jajowej", "Z plemnika"],
+    "options": [
+      "Z zygoty",
+      "Z zarodnika",
+      "Z komórki jajowej",
+      "Z plemnika"
+    ],
     "answer": 1,
     "explanation": "Haploidalny zarodnik kiełkuje i tworzy nitkowaty splątek. Z niego wyrastają ulistnione łodyżki gametofitu mchu."
   },
@@ -86,7 +141,12 @@
     "type": "single",
     "topic": "Mszaki",
     "prompt": "Gdzie w cyklu rozwojowym mchu zachodzi mejoza?",
-    "options": ["Podczas powstawania plemników w plemni", "W zarodni sporofitu, podczas tworzenia zarodników", "Podczas kiełkowania zarodnika", "Podczas zapłodnienia"],
+    "options": [
+      "Podczas powstawania plemników w plemni",
+      "W zarodni sporofitu, podczas tworzenia zarodników",
+      "Podczas kiełkowania zarodnika",
+      "Podczas zapłodnienia"
+    ],
     "answer": 1,
     "explanation": "Gametofit jest haploidalny, więc gamety powstają w nim przez mitozę. Mejoza zachodzi w zarodni diploidalnego sporofitu i prowadzi do powstania haploidalnych zarodników."
   },
@@ -95,7 +155,12 @@
     "type": "single",
     "topic": "Paprotniki",
     "prompt": "Gdzie u wielu paproci znajdują się zarodnie zebrane w kupki?",
-    "options": ["Na dolnej stronie liści", "W kłosie na szczycie pędu", "Na przedroślu", "Wewnątrz kłącza"],
+    "options": [
+      "Na dolnej stronie liści",
+      "W kłosie na szczycie pędu",
+      "Na przedroślu",
+      "Wewnątrz kłącza"
+    ],
     "answer": 0,
     "explanation": "U wielu paproci zarodnie tworzą kupki (sori) na spodniej stronie liści. Kłosy zarodnionośne są typowe dla skrzypów i niektórych widłaków."
   },
@@ -104,7 +169,12 @@
     "type": "single",
     "topic": "Paprotniki",
     "prompt": "Które stwierdzenie poprawnie opisuje przedrośle paproci?",
-    "options": ["Jest diploidalnym pokoleniem wytwarzającym zarodniki.", "Jest haploidalnym gametofitem wytwarzającym gamety.", "Jest diploidalnym gametofitem.", "Rozwija się z zygoty i wytwarza zarodniki."],
+    "options": [
+      "Jest diploidalnym pokoleniem wytwarzającym zarodniki.",
+      "Jest haploidalnym gametofitem wytwarzającym gamety.",
+      "Jest diploidalnym gametofitem.",
+      "Rozwija się z zygoty i wytwarza zarodniki."
+    ],
     "answer": 1,
     "explanation": "Przedrośle to mały, zielony, samożywny gametofit, który powstaje z zarodnika. Na nim rozwijają się plemnie i rodnie, w których powstają gamety."
   },
@@ -113,7 +183,12 @@
     "type": "single",
     "topic": "Paprotniki",
     "prompt": "Które grupy roślin dominowały w lasach karbońskich, z których powstały pokłady węgla kamiennego?",
-    "options": ["Drzewiaste widłaki, skrzypy i paprocie", "Mchy i wątrobowce", "Okrytozalążkowe drzewa liściaste", "Glony brunatne"],
+    "options": [
+      "Drzewiaste widłaki, skrzypy i paprocie",
+      "Mchy i wątrobowce",
+      "Okrytozalążkowe drzewa liściaste",
+      "Glony brunatne"
+    ],
     "answer": 0,
     "explanation": "W karbonie rozległe lasy tworzyły drzewiaste paprotniki, czyli widłaki, skrzypy i paprocie. Ich obumarłe szczątki, w warunkach niedoboru tlenu, dały początek węglowi kamiennemu."
   },
@@ -122,7 +197,12 @@
     "type": "single",
     "topic": "Mszaki i paprotniki",
     "prompt": "Która cecha odróżnia paprotniki od mszaków?",
-    "options": ["Paprotniki mają wykształcone tkanki przewodzące (ksylem i floem).", "Tylko paprotniki wytwarzają zarodniki.", "Tylko mszaki mają przemianę pokoleń.", "Tylko paprotniki potrzebują wody do zapłodnienia."],
+    "options": [
+      "Paprotniki mają wykształcone tkanki przewodzące (ksylem i floem).",
+      "Tylko paprotniki wytwarzają zarodniki.",
+      "Tylko mszaki mają przemianę pokoleń.",
+      "Tylko paprotniki potrzebują wody do zapłodnienia."
+    ],
     "answer": 0,
     "explanation": "Paprotniki mają tkanki przewodzące: ksylem i floem. Zarodniki i przemianę pokoleń mają obie grupy, a do zapłodnienia woda jest potrzebna obu."
   },
@@ -131,7 +211,12 @@
     "type": "single",
     "topic": "Paprotniki",
     "prompt": "Co jest charakterystyczne dla budowy skrzypów?",
-    "options": ["Duże, pierzaste liście zwinięte w ślimak", "Łodyga z węzłami i drobne liście wyrastające okółkami", "Plecha bez zróżnicowania na organy", "Szyszki z nasionami"],
+    "options": [
+      "Duże, pierzaste liście zwinięte w ślimak",
+      "Łodyga z węzłami i drobne liście wyrastające okółkami",
+      "Plecha bez zróżnicowania na organy",
+      "Szyszki z nasionami"
+    ],
     "answer": 1,
     "explanation": "Skrzypy mają łodygę podzieloną na węzły i międzywęźla, a drobne, łuskowate liście wyrastają okółkami w węzłach. Zarodnie wytwarzają w kłosach zarodnionośnych."
   },
@@ -140,7 +225,12 @@
     "type": "single",
     "topic": "Paprotniki",
     "prompt": "Jaką funkcję pełni pierścień (annulus) w zarodni paproci?",
-    "options": ["Rozrywa zarodnię i umożliwia uwolnienie zarodników", "Magazynuje wodę dla zarodników", "Odpowiada za zapłodnienie komórki jajowej", "Chroni zygotę przed wysychaniem"],
+    "options": [
+      "Rozrywa zarodnię i umożliwia uwolnienie zarodników",
+      "Magazynuje wodę dla zarodników",
+      "Odpowiada za zapłodnienie komórki jajowej",
+      "Chroni zygotę przed wysychaniem"
+    ],
     "answer": 0,
     "explanation": "Komórki pierścienia wysychają i zmieniają kształt, co powoduje pęknięcie zarodni i wyrzucenie zarodników. Zarodniki są potem roznoszone przez wiatr."
   },
@@ -149,7 +239,12 @@
     "type": "single",
     "topic": "Mszaki",
     "prompt": "Który z wymienionych organizmów należy do wątrobowców?",
-    "options": ["Porostnica wielokształtna", "Płonnik pospolity", "Torfowiec błotny", "Orlica pospolita"],
+    "options": [
+      "Porostnica wielokształtna",
+      "Płonnik pospolity",
+      "Torfowiec błotny",
+      "Orlica pospolita"
+    ],
     "answer": 0,
     "explanation": "Porostnica wielokształtna to plechowaty wątrobowiec. Płonnik i torfowiec to mchy, a orlica pospolita jest paprocią."
   },
@@ -158,7 +253,12 @@
     "type": "single",
     "topic": "Mszaki",
     "prompt": "Dlaczego mszaki występują głównie w miejscach wilgotnych?",
-    "options": ["Ruchliwe plemniki potrzebują wody, by dotrzeć do komórki jajowej.", "Ich zarodniki kiełkują tylko w wodzie morskiej.", "Wytwarzają nasiona, które muszą być zalane wodą.", "Fotosynteza zachodzi u nich tylko w wodzie."],
+    "options": [
+      "Ruchliwe plemniki potrzebują wody, by dotrzeć do komórki jajowej.",
+      "Ich zarodniki kiełkują tylko w wodzie morskiej.",
+      "Wytwarzają nasiona, które muszą być zalane wodą.",
+      "Fotosynteza zachodzi u nich tylko w wodzie."
+    ],
     "answer": 0,
     "explanation": "Plemniki mszaków mają wici i pływają w wodzie do rodni. Bez filmu wodnego zapłodnienie nie jest możliwe, dlatego mszaki najlepiej rozwijają się w wilgotnych siedliskach."
   },
@@ -168,10 +268,22 @@
     "topic": "Mszaki",
     "prompt": "Oceń prawdziwość stwierdzeń dotyczących mszaków.",
     "statements": [
-      {"text": "Gametofit mszaków jest zielony i samożywny.", "answer": true},
-      {"text": "Sporofit mchu rozwija się niezależnie od gametofitu i samodzielnie pobiera wodę z podłoża.", "answer": false},
-      {"text": "Plemniki mchów powstają w plemniach.", "answer": true},
-      {"text": "Mchy mają korzenie właściwe.", "answer": false}
+      {
+        "text": "Gametofit mszaków jest zielony i samożywny.",
+        "answer": true
+      },
+      {
+        "text": "Sporofit mchu rozwija się niezależnie od gametofitu i samodzielnie pobiera wodę z podłoża.",
+        "answer": false
+      },
+      {
+        "text": "Plemniki mchów powstają w plemniach.",
+        "answer": true
+      },
+      {
+        "text": "Mchy mają korzenie właściwe.",
+        "answer": false
+      }
     ],
     "explanation": "Sporofit mchu jest zależny od gametofitu, który dostarcza mu wodę i substancje odżywcze. Mchy nie mają korzeni, tylko chwytniki."
   },
@@ -181,10 +293,22 @@
     "topic": "Paprotniki",
     "prompt": "Oceń prawdziwość stwierdzeń dotyczących paprotników.",
     "statements": [
-      {"text": "Młode liście wielu paproci są zwinięte ślimakowato.", "answer": true},
-      {"text": "Skrzypy i widłaki należą do paprotników.", "answer": true},
-      {"text": "Kłącze paproci jest częścią gametofitu.", "answer": false},
-      {"text": "Zarodniki paproci są diploidalne.", "answer": false}
+      {
+        "text": "Młode liście wielu paproci są zwinięte ślimakowato.",
+        "answer": true
+      },
+      {
+        "text": "Skrzypy i widłaki należą do paprotników.",
+        "answer": true
+      },
+      {
+        "text": "Kłącze paproci jest częścią gametofitu.",
+        "answer": false
+      },
+      {
+        "text": "Zarodniki paproci są diploidalne.",
+        "answer": false
+      }
     ],
     "explanation": "Kłącze należy do sporofitu, który jest diploidalny. Zarodniki powstają w wyniku mejozy, więc są haploidalne."
   },
@@ -194,10 +318,22 @@
     "topic": "Mszaki i paprotniki",
     "prompt": "Oceń prawdziwość stwierdzeń dotyczących różnic między mchami a paprociami.",
     "statements": [
-      {"text": "W cyklu rozwojowym mchów dominuje gametofit, a paproci – sporofit.", "answer": true},
-      {"text": "Przedrośle paproci przez całe życie jest zależne od sporofitu.", "answer": false},
-      {"text": "Zarówno mchy, jak i paprocie wytwarzają zarodniki w wyniku mejozy.", "answer": true},
-      {"text": "Mchy wytwarzają nasiona.", "answer": false}
+      {
+        "text": "W cyklu rozwojowym mchów dominuje gametofit, a paproci – sporofit.",
+        "answer": true
+      },
+      {
+        "text": "Przedrośle paproci przez całe życie jest zależne od sporofitu.",
+        "answer": false
+      },
+      {
+        "text": "Zarówno mchy, jak i paprocie wytwarzają zarodniki w wyniku mejozy.",
+        "answer": true
+      },
+      {
+        "text": "Mchy wytwarzają nasiona.",
+        "answer": false
+      }
     ],
     "explanation": "Przedrośle paproci jest samodzielne i samożywne. Ani mchy, ani paprocie nie wytwarzają nasion, a rozmnażają się zarodnikami powstającymi przez mejozę."
   },
@@ -207,10 +343,22 @@
     "topic": "Mszaki",
     "prompt": "Oceń prawdziwość stwierdzeń dotyczących torfowców.",
     "statements": [
-      {"text": "Torfowce zasiedlają głównie torfowiska i siedliska kwaśne.", "answer": true},
-      {"text": "Martwe komórki torfowców mogą magazynować wodę.", "answer": true},
-      {"text": "Torfowce są paprotnikami.", "answer": false},
-      {"text": "Torfowce przyczyniają się do zakwaszania środowiska.", "answer": true}
+      {
+        "text": "Torfowce zasiedlają głównie torfowiska i siedliska kwaśne.",
+        "answer": true
+      },
+      {
+        "text": "Martwe komórki torfowców mogą magazynować wodę.",
+        "answer": true
+      },
+      {
+        "text": "Torfowce są paprotnikami.",
+        "answer": false
+      },
+      {
+        "text": "Torfowce przyczyniają się do zakwaszania środowiska.",
+        "answer": true
+      }
     ],
     "explanation": "Torfowce to mszaki, a nie paprotniki. Oddają do środowiska jony wodorowe, co zakwasza podłoże, a ich martwe szczątki, w warunkach niedoboru tlenu, tworzą torf."
   },
@@ -220,11 +368,615 @@
     "topic": "Mszaki i paprotniki",
     "prompt": "Oceń prawdziwość stwierdzeń dotyczących rozmnażania mszaków i paprotników.",
     "statements": [
-      {"text": "Mszaki mogą rozmnażać się bezpłciowo za pomocą zarodników.", "answer": true},
-      {"text": "Zarodniki paproci są rozprzestrzeniane przez wiatr.", "answer": true},
-      {"text": "U paproci zapłodnienie zachodzi w rodni na przedroślu.", "answer": true},
-      {"text": "U mchów zygota rozwija się w gametofit.", "answer": false}
+      {
+        "text": "Mszaki mogą rozmnażać się bezpłciowo za pomocą zarodników.",
+        "answer": true
+      },
+      {
+        "text": "Zarodniki paproci są rozprzestrzeniane przez wiatr.",
+        "answer": true
+      },
+      {
+        "text": "U paproci zapłodnienie zachodzi w rodni na przedroślu.",
+        "answer": true
+      },
+      {
+        "text": "U mchów zygota rozwija się w gametofit.",
+        "answer": false
+      }
     ],
     "explanation": "Zygota mchu rozwija się w diploidalny sporofit, a gametofit powstaje z zarodnika. Zarodniki są roznoszone przez wiatr, a zapłodnienie u paproci zachodzi w rodni na przedroślu."
+  },
+  {
+    "id": "ros-krasnorosty-barwnik",
+    "type": "single",
+    "topic": "Rośliny pierwotnie wodne",
+    "prompt": "Który barwnik odpowiada za czerwonawą barwę krasnorostów i pozwala im pochłaniać światło docierające na większe głębokości?",
+    "options": [
+      "Chlorofil b",
+      "Karoten",
+      "Fukoksantyna",
+      "Fikoerytryna"
+    ],
+    "answer": 3,
+    "explanation": "Krasnorosty zawierają fikoerytrynę, która pochłania światło niebieskie i zielone, docierające głębiej niż czerwone. Dzięki temu mogą rosnąć na większych głębokościach."
+  },
+  {
+    "id": "ros-zielenice-cechy",
+    "type": "single",
+    "topic": "Rośliny pierwotnie wodne",
+    "prompt": "Która cecha jest wspólna dla zielenic i roślin lądowych?",
+    "options": [
+      "Brak chloroplastów w komórkach",
+      "Obecność fikoerytryny jako głównego barwnika",
+      "Ściana komórkowa zbudowana z chityny",
+      "Obecność chlorofilu a i b oraz skrobi jako materiału zapasowego"
+    ],
+    "answer": 3,
+    "explanation": "Zielenice, podobnie jak rośliny lądowe, mają chlorofil a i b, a materiałem zapasowym jest u nich skrobia. Ich ściany komórkowe zawierają celulozę."
+  },
+  {
+    "id": "ros-kutykula",
+    "type": "single",
+    "topic": "Rośliny lądowe",
+    "prompt": "Która cecha budowy roślin lądowych ogranicza utratę wody z powierzchni ciała?",
+    "options": [
+      "Obecność chwytników",
+      "Kutykula pokrywająca skórkę",
+      "Ruchliwe plemniki z wiciami",
+      "Brak aparatów szparkowych w liściach"
+    ],
+    "answer": 1,
+    "explanation": "Kutykula to woskowa warstwa na skórce, która zmniejsza parowanie. Wymiana gazowa odbywa się przez regulowane aparaty szparkowe."
+  },
+  {
+    "id": "ros-merystem",
+    "type": "single",
+    "topic": "Tkanki roślinne",
+    "prompt": "Która tkanka roślinna składa się z komórek zdolnych do podziałów i odpowiada za wzrost rośliny?",
+    "options": [
+      "Kolenchyma",
+      "Miękisz zasadniczy",
+      "Tkanka twórcza (merystem)",
+      "Korek"
+    ],
+    "answer": 2,
+    "explanation": "Merystemy zbudowane są z małych komórek, które się dzielą. Merystemy wierzchołkowe odpowiadają za wzrost na długość, a boczne za przyrost na grubość."
+  },
+  {
+    "id": "ros-ksylem",
+    "type": "single",
+    "topic": "Tkanki roślinne",
+    "prompt": "Które elementy tkanki przewodzącej transportują wodę z solami mineralnymi z korzeni do liści?",
+    "options": [
+      "Cewki i naczynia ksylemu",
+      "Komórki towarzyszące",
+      "Komórki szparkowe",
+      "Rurki sitowe floemu"
+    ],
+    "answer": 0,
+    "explanation": "Ksylem (drewno) przewodzi wodę z solami mineralnymi. Jego elementy przewodzące, czyli cewki i naczynia, są w dojrzałej postaci martwe. Rurki sitowe należą do floemu."
+  },
+  {
+    "id": "ros-floem",
+    "type": "single",
+    "topic": "Tkanki roślinne",
+    "prompt": "Jaką funkcję pełni floem (łyko)?",
+    "options": [
+      "Wytwarza kutykulę na powierzchni liści",
+      "Transportuje wodę z solami mineralnymi z korzeni do liści",
+      "Wzmacnia pęd dzięki zdrewniałym ścianom",
+      "Transportuje produkty fotosyntezy, np. sacharozę, do miejsc zużycia i magazynowania"
+    ],
+    "answer": 3,
+    "explanation": "Floem przewodzi głównie produkty fotosyntezy. Jego elementami przewodzącymi są żywe rurki sitowe, którym towarzyszą komórki towarzyszące."
+  },
+  {
+    "id": "ros-kolenchyma",
+    "type": "single",
+    "topic": "Tkanki roślinne",
+    "prompt": "Czym różni się kolenchyma od sklerenchymy?",
+    "options": [
+      "Kolenchyma składa się wyłącznie z martwych komórek",
+      "Kolenchyma jest tkanką okrywającą, a sklerenchyma przewodzącą",
+      "Kolenchyma składa się z żywych komórek o nierównomiernie zgrubiałych ścianach, a sklerenchyma zwykle z martwych komórek o ścianach zdrewniałych",
+      "Sklerenchyma zawiera chloroplasty i prowadzi fotosyntezę"
+    ],
+    "answer": 2,
+    "explanation": "Obie tkanki mają funkcję wzmacniającą. Kolenchyma wzmacnia młode, rosnące organy, a sklerenchyma nadaje twardość organom, które zakończyły wzrost."
+  },
+  {
+    "id": "ros-szparka-otwieranie",
+    "type": "single",
+    "topic": "Gospodarka wodna roślin",
+    "prompt": "Co powoduje otwarcie szparki?",
+    "options": [
+      "Wydzielanie kutykuli przez komórki szparkowe",
+      "Napływ jonów potasu i wody do komórek szparkowych, w wyniku którego rośnie ich turgor",
+      "Spadek turgoru w komórkach szparkowych",
+      "Podział komórek szparkowych"
+    ],
+    "answer": 1,
+    "explanation": "Gdy do komórek szparkowych napływają jony K⁺, maleje ich potencjał wody, więc wnika do nich woda. Turgor rośnie, komórki wyginają się i szparka się otwiera."
+  },
+  {
+    "id": "ros-transpiracja-czynniki",
+    "type": "single",
+    "topic": "Gospodarka wodna roślin",
+    "prompt": "Który zestaw czynników zwiększa intensywność transpiracji?",
+    "options": [
+      "Niska wilgotność powietrza, wiatr i wysoka temperatura",
+      "Wysoka wilgotność powietrza i niska temperatura",
+      "Niska temperatura i zamknięte szparki",
+      "Wysoka wilgotność powietrza i brak wiatru"
+    ],
+    "answer": 0,
+    "explanation": "Transpiracja nasila się, gdy powietrze jest suche, wieje wiatr, a temperatura jest wysoka. Wilgotne, nieruchome i chłodne powietrze ją ogranicza."
+  },
+  {
+    "id": "ros-ssanie-transpiracyjne",
+    "type": "single",
+    "topic": "Gospodarka wodna roślin",
+    "prompt": "Co jest główną siłą unoszącą wodę w ksylemie wysokich drzew?",
+    "options": [
+      "Ciśnienie atmosferyczne wpychające wodę do korzeni",
+      "Parcie korzeniowe",
+      "Ssanie transpiracyjne w połączeniu ze spójnością cząsteczek wody",
+      "Skurcze komórek towarzyszących"
+    ],
+    "answer": 2,
+    "explanation": "Parowanie wody z liści wytwarza podciśnienie, a kohezja i adhezja cząsteczek wody utrzymują ciągłość słupa wody. Parcie korzeniowe odgrywa mniejszą rolę, głównie u niskich roślin."
+  },
+  {
+    "id": "ros-susza-fizjologiczna",
+    "type": "single",
+    "topic": "Gospodarka wodna roślin",
+    "prompt": "Na czym polega susza fizjologiczna?",
+    "options": [
+      "Roślina zamyka szparki z powodu nadmiaru wody w glebie",
+      "Woda jest w glebie, ale roślina nie może jej pobrać, np. z powodu zasolenia lub zamarznięcia gleby",
+      "Gleba całkowicie wysycha z powodu braku opadów",
+      "Roślina nie może wykonywać fotosyntezy z powodu braku dwutlenku węgla"
+    ],
+    "answer": 1,
+    "explanation": "W glebie zasolonej lub zamarzniętej potencjał wody jest tak niski, że korzenie nie mogą jej pobrać mimo jej obecności. Roślina więdnie, choć woda jest w otoczeniu."
+  },
+  {
+    "id": "ros-azot-formy",
+    "type": "single",
+    "topic": "Odżywianie roślin",
+    "prompt": "W jakich formach rośliny pobierają azot z gleby?",
+    "options": [
+      "Jako jony amonowe i azotanowe",
+      "Jako tlenek azotu(IV) z powietrza glebowego",
+      "Jako cząsteczkowy azot N₂",
+      "Wyłącznie jako białka rozkładane przez korzenie"
+    ],
+    "answer": 0,
+    "explanation": "Rośliny pobierają azot głównie jako jony NH₄⁺ i NO₃⁻. Azot cząsteczkowy mogą wykorzystać tylko pośrednio, dzięki symbiozie z bakteriami wiążącymi azot."
+  },
+  {
+    "id": "ros-rhizobium",
+    "type": "single",
+    "topic": "Odżywianie roślin",
+    "prompt": "Jaką rolę pełnią bakterie brodawkowe w życiu roślin motylkowatych?",
+    "options": [
+      "Rozkładają celulozę w korzeniach",
+      "Prowadzą fotosyntezę w brodawkach",
+      "Zwiększają intensywność transpiracji",
+      "Wiążą azot atmosferyczny i dostarczają roślinie związków azotu"
+    ],
+    "answer": 3,
+    "explanation": "Bakterie żyjące w brodawkach korzeniowych wiążą N₂ do form dostępnych dla rośliny, a w zamian otrzymują od niej produkty fotosyntezy. To przykład mutualizmu."
+  },
+  {
+    "id": "ros-mikoryza",
+    "type": "single",
+    "topic": "Odżywianie roślin",
+    "prompt": "Jaką korzyść ma roślina z mikoryzy?",
+    "options": [
+      "Lepsze pobieranie wody i soli mineralnych dzięki strzępkom grzyba",
+      "Ochronę przed utratą wody przez liście",
+      "Przeprowadzanie fotosyntezy przez grzyba",
+      "Wiązanie azotu atmosferycznego przez korzenie"
+    ],
+    "answer": 0,
+    "explanation": "Strzępki grzyba zwiększają powierzchnię chłonną korzenia. W zamian grzyb otrzymuje od rośliny związki organiczne powstałe w fotosyntezie."
+  },
+  {
+    "id": "ros-cam",
+    "type": "single",
+    "topic": "Odżywianie roślin",
+    "prompt": "Na czym polega przystosowanie roślin typu CAM do życia w suchych warunkach?",
+    "options": [
+      "Fotosynteza zachodzi wyłącznie w nocy",
+      "CO₂ jest wiązany wyłącznie w korzeniach",
+      "Szparki są otwarte przez cały dzień, aby zwiększyć pobieranie CO₂",
+      "Szparki otwierają się nocą, CO₂ jest wtedy wiązany i magazynowany, a fotosynteza przebiega w dzień przy zamkniętych szparkach"
+    ],
+    "answer": 3,
+    "explanation": "Dzięki otwieraniu szparek w chłodniejszej nocy rośliny CAM (np. sukulenty) tracą mniej wody. W dzień uwalniany z magazynowanych kwasów CO₂ jest wykorzystywany w fotosyntezie. U roślin C4 wiązanie CO₂ i cykl Calvina rozdzielone są natomiast w przestrzeni."
+  },
+  {
+    "id": "ros-modyfikacje-korzen",
+    "type": "single",
+    "topic": "Organy wegetatywne",
+    "prompt": "Który z wymienionych organów jest przekształconym korzeniem?",
+    "options": [
+      "Bulwa ziemniaka",
+      "Spichrzowy korzeń marchwi",
+      "Cebula tulipana",
+      "Kolec berberysu"
+    ],
+    "answer": 1,
+    "explanation": "Bulwa ziemniaka i cebula to przekształcone pędy, a kolec berberysu to przekształcony liść. Korzeń marchwi magazynuje substancje zapasowe."
+  },
+  {
+    "id": "ros-gametofit-redukcja",
+    "type": "single",
+    "topic": "Rozmnażanie roślin",
+    "prompt": "Jak zmienia się rola gametofitu w ewolucji roślin od mchów do roślin nasiennych?",
+    "options": [
+      "Gametofit staje się diploidalny",
+      "Gametofit ulega stopniowej redukcji, a dominującym pokoleniem staje się sporofit",
+      "Sporofit zanika na rzecz gametofitu",
+      "Gametofit powiększa się i staje się pokoleniem dominującym"
+    ],
+    "answer": 1,
+    "explanation": "U mchów dominuje gametofit, u paproci przewagę ma sporofit, a u roślin nasiennych gametofity są bardzo małe i rozwijają się na sporoficie."
+  },
+  {
+    "id": "ros-kwiat-pylnik",
+    "type": "single",
+    "topic": "Rozmnażanie roślin",
+    "prompt": "Która część kwiatu okrytonasiennych wytwarza ziarna pyłku?",
+    "options": [
+      "Znamię słupka",
+      "Zalążnia słupka",
+      "Szyjka słupka",
+      "Pylnik pręcika"
+    ],
+    "answer": 3,
+    "explanation": "Pręcik składa się z nitki i pylnika, w którym powstają ziarna pyłku. Słupek tworzą zalążnia, szyjka i znamię."
+  },
+  {
+    "id": "ros-podwojne-zaplodnienie",
+    "type": "single",
+    "topic": "Rozmnażanie roślin",
+    "prompt": "Jakie struktury powstają w wyniku podwójnego zapłodnienia u okrytonasiennych?",
+    "options": [
+      "Haploidalna zygota i diploidalne bielmo",
+      "Diploidalna zygota i haploidalne bielmo",
+      "Dwie diploidalne zygoty",
+      "Diploidalna zygota i triploidalne bielmo"
+    ],
+    "answer": 3,
+    "explanation": "Jedna komórka plemnikowa łączy się z komórką jajową i powstaje zygota (2n). Druga łączy się z komórką centralną woreczka zalążkowego i powstaje bielmo (3n)."
+  },
+  {
+    "id": "ros-owoc-pochodzenie",
+    "type": "single",
+    "topic": "Rozmnażanie roślin",
+    "prompt": "Z których części kwiatu powstają nasienie i owoc okrytonasiennych?",
+    "options": [
+      "Nasienie z płatków korony, a owoc z kielicha",
+      "Nasienie z zalążni, a owoc z zalążka",
+      "Nasienie powstaje z zalążka, a owoc ze ścianek zalążni",
+      "Nasienie ze znamienia, a owoc z pylnika"
+    ],
+    "answer": 2,
+    "explanation": "Po zapłodnieniu zalążek przekształca się w nasienie, a zalążnia w owoc. Owoc chroni nasiona i ułatwia ich rozprzestrzenianie."
+  },
+  {
+    "id": "ros-wiatropylnosc",
+    "type": "single",
+    "topic": "Rozmnażanie roślin",
+    "prompt": "Które cechy kwiatu wskazują na zapylanie przez wiatr?",
+    "options": [
+      "Duże, jaskrawe płatki i nektarniki",
+      "Drobne, niepozorne kwiaty i duża ilość lekkiego, suchego pyłku",
+      "Kwiaty z ostrogami wypełnionymi nektarem",
+      "Lepki pyłek i intensywny zapach"
+    ],
+    "answer": 1,
+    "explanation": "Rośliny wiatropylne nie muszą przyciągać zapylaczy, więc mają niepozorne kwiaty, ale wytwarzają dużo pyłku i mają duże, często pierzaste znamiona. Rośliny owadopylne mają barwne płatki, zapach i nektar."
+  },
+  {
+    "id": "ros-kielkowanie",
+    "type": "single",
+    "topic": "Wzrost i rozwój roślin",
+    "prompt": "Które czynniki są niezbędne do kiełkowania większości nasion?",
+    "options": [
+      "Światło słoneczne i nawozy mineralne",
+      "Wyłącznie światło",
+      "Dwutlenek węgla i wysokie stężenie soli",
+      "Woda, tlen i odpowiednia temperatura"
+    ],
+    "answer": 3,
+    "explanation": "Nasiona muszą pobrać wodę (pęcznienie), mieć dostęp do tlenu potrzebnego do oddychania i odpowiednią temperaturę. Światło jest konieczne tylko u niektórych gatunków."
+  },
+  {
+    "id": "ros-nasienie-bielmo",
+    "type": "single",
+    "topic": "Wzrost i rozwój roślin",
+    "prompt": "Która część nasienia bielmowego zawiera substancje zapasowe wykorzystywane przez rozwijający się zarodek?",
+    "options": [
+      "Bielmo",
+      "Korzeń zarodkowy",
+      "Pąk zarodkowy",
+      "Łupina nasienna"
+    ],
+    "answer": 0,
+    "explanation": "W nasieniu bielmowym zapasy (np. skrobię) magazynuje bielmo. W nasionach bezbielmowych zapasy gromadzą liścienie."
+  },
+  {
+    "id": "ros-auksyny",
+    "type": "single",
+    "topic": "Wzrost i rozwój roślin",
+    "prompt": "Jaką rolę pełnią auksyny w rozwoju roślin?",
+    "options": [
+      "Przyspieszają dojrzewanie owoców i opadanie liści",
+      "Są głównym składnikiem ścian komórkowych",
+      "Hamują wydłużanie komórek we wszystkich organach",
+      "Pobudzają wydłużanie komórek i warunkują m.in. dominację wierzchołkową oraz ruchy wzrostowe"
+    ],
+    "answer": 3,
+    "explanation": "Auksyny powstają głównie w stożku wzrostu pędu. Wpływają na dominację wierzchołkową i na ruchy wzrostowe, np. fototropizm. Dojrzewanie owoców przyspiesza etylen."
+  },
+  {
+    "id": "ros-etylen",
+    "type": "single",
+    "topic": "Wzrost i rozwój roślin",
+    "prompt": "Który hormon roślinny przyspiesza dojrzewanie owoców?",
+    "options": [
+      "Cytokinina",
+      "Auksyna",
+      "Giberelina",
+      "Etylen"
+    ],
+    "answer": 3,
+    "explanation": "Etylen jest gazowym hormonem roślinnym. Przyspiesza dojrzewanie owoców i opadanie liści, dlatego niedojrzałe owoce dojrzewają szybciej w sąsiedztwie dojrzałych."
+  },
+  {
+    "id": "ros-tropizm-nastia",
+    "type": "single",
+    "topic": "Reakcja na bodźce",
+    "prompt": "Czym różni się tropizm od nastii?",
+    "options": [
+      "Kierunek ruchu w tropizmie zależy od kierunku działania bodźca, a w nastii nie zależy",
+      "Tropizm jest zawsze ruchem turgorowym, a nastia ruchem wzrostowym",
+      "Tropizmy dotyczą wyłącznie korzeni",
+      "Nastie występują tylko u roślin zarodnikowych"
+    ],
+    "answer": 0,
+    "explanation": "Tropizm (np. fototropizm) polega na wygięciu organu w stronę bodźca lub od niego. W nastii (np. zamykanie kwiatów) kierunek ruchu wyznacza budowa organu, a nie kierunek bodźca."
+  },
+  {
+    "id": "ros-geotropizm",
+    "type": "single",
+    "topic": "Reakcja na bodźce",
+    "prompt": "Jak na grawitację reaguje korzeń główny, a jak pęd?",
+    "options": [
+      "Korzeń wykazuje geotropizm dodatni (rośnie w dół), a pęd ujemny (rośnie w górę)",
+      "Obie części wykazują geotropizm dodatni",
+      "Korzeń wykazuje geotropizm ujemny, a pęd dodatni",
+      "Ani korzeń, ani pęd nie reagują na grawitację"
+    ],
+    "answer": 0,
+    "explanation": "Geotropizm to reakcja wzrostowa na grawitację. Korzeń rośnie zgodnie z kierunkiem siły ciężkości, a pęd przeciwnie do niego."
+  },
+  {
+    "id": "ros-nago-okryto",
+    "type": "single",
+    "topic": "Rośliny nasienne",
+    "prompt": "Która cecha odróżnia okrytonasienne od nagonasiennych?",
+    "options": [
+      "Zalążki są ukryte w zalążni słupka, a nasiona znajdują się w owocach",
+      "Ich gametofit jest dużym, samodzielnym organizmem",
+      "Nie wytwarzają nasion",
+      "Rozmnażają się wyłącznie zarodnikami"
+    ],
+    "answer": 0,
+    "explanation": "U nagonasiennych zalążki leżą nagie na łuskach (np. szyszki), a u okrytonasiennych są ukryte w zalążni. Obie grupy wytwarzają nasiona i mają silnie zredukowany gametofit."
+  },
+  {
+    "id": "ros-tkanki-tf",
+    "type": "true-false",
+    "topic": "Tkanki roślinne",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących tkanek roślinnych.",
+    "statements": [
+      {
+        "text": "Elementy przewodzące ksylemu są w dojrzałej postaci martwe.",
+        "answer": true
+      },
+      {
+        "text": "Rurki sitowe floemu są martwymi komórkami.",
+        "answer": false
+      },
+      {
+        "text": "Miękisz asymilacyjny zawiera chloroplasty.",
+        "answer": true
+      },
+      {
+        "text": "Skórka wytwarza kutykulę ograniczającą utratę wody.",
+        "answer": true
+      }
+    ],
+    "explanation": "Rurki sitowe są żywe, choć w dojrzałej postaci nie mają jądra, i współpracują z komórkami towarzyszącymi. Pozostałe stwierdzenia są prawdziwe."
+  },
+  {
+    "id": "ros-woda-tf",
+    "type": "true-false",
+    "topic": "Gospodarka wodna roślin",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących gospodarki wodnej roślin.",
+    "statements": [
+      {
+        "text": "Przez aparaty szparkowe zachodzi wymiana gazowa i transpiracja.",
+        "answer": true
+      },
+      {
+        "text": "Wzrost wilgotności powietrza zwiększa intensywność transpiracji.",
+        "answer": false
+      },
+      {
+        "text": "Woda w ksylemie płynie od korzeni do liści.",
+        "answer": true
+      },
+      {
+        "text": "Parcie korzeniowe jest jedyną siłą unoszącą wodę w wysokich drzewach.",
+        "answer": false
+      }
+    ],
+    "explanation": "Wilgotne powietrze ogranicza parowanie, więc transpiracja maleje. W wysokich drzewach decyduje ssanie transpiracyjne, a nie parcie korzeniowe."
+  },
+  {
+    "id": "ros-nasienne-tf",
+    "type": "true-false",
+    "topic": "Rośliny nasienne",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących roślin nasiennych.",
+    "statements": [
+      {
+        "text": "Ziarno pyłku jest bardzo zredukowanym gametofitem męskim.",
+        "answer": true
+      },
+      {
+        "text": "Nasienie okrytonasiennych powstaje z zalążka.",
+        "answer": true
+      },
+      {
+        "text": "Bielmo wtórne okrytonasiennych jest diploidalne.",
+        "answer": false
+      },
+      {
+        "text": "U nagonasiennych zalążki znajdują się wewnątrz zalążni.",
+        "answer": false
+      }
+    ],
+    "explanation": "Bielmo wtórne jest triploidalne (3n). Nagonasienne nie mają zalążni, a ich zalążki leżą nagie na łuskach."
+  },
+  {
+    "id": "ros-zapylenie-tf",
+    "type": "true-false",
+    "topic": "Rozmnażanie roślin",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących zapylania.",
+    "statements": [
+      {
+        "text": "Rośliny zapylane przez owady często mają barwne płatki i nektar.",
+        "answer": true
+      },
+      {
+        "text": "Pyłek roślin wiatropylnych jest zwykle lepki i ciężki.",
+        "answer": false
+      },
+      {
+        "text": "Zapylenie to przeniesienie pyłku na znamię słupka.",
+        "answer": true
+      },
+      {
+        "text": "Zapylenie i zapłodnienie to ten sam proces.",
+        "answer": false
+      }
+    ],
+    "explanation": "Pyłek roślin wiatropylnych jest lekki i suchy. Po zapyleniu ziarno pyłku kiełkuje na znamieniu, a dopiero potem dochodzi do zapłodnienia."
+  },
+  {
+    "id": "ros-owoce-tf",
+    "type": "true-false",
+    "topic": "Rozmnażanie roślin",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących owoców i rozprzestrzeniania roślin.",
+    "statements": [
+      {
+        "text": "Owoce z haczykami mogą być przenoszone na sierści zwierząt.",
+        "answer": true
+      },
+      {
+        "text": "Skrzydlaki, np. owoce klonu, są rozprzestrzeniane przez wiatr.",
+        "answer": true
+      },
+      {
+        "text": "Mięsiste owoce jagodowe są zwykle rozsiewane przez wiatr.",
+        "answer": false
+      },
+      {
+        "text": "Owoc okrytonasiennych powstaje z zalążka.",
+        "answer": false
+      }
+    ],
+    "explanation": "Owoce mięsiste są zwykle zjadane przez zwierzęta, które rozsiewają nasiona. Owoc powstaje z zalążni, a z zalążka powstaje nasienie."
+  },
+  {
+    "id": "ros-hormony-tf",
+    "type": "true-false",
+    "topic": "Reakcja na bodźce",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących regulacji wzrostu i reakcji roślin na bodźce.",
+    "statements": [
+      {
+        "text": "Auksyny uczestniczą w ruchach wzrostowych roślin.",
+        "answer": true
+      },
+      {
+        "text": "Etylen opóźnia dojrzewanie owoców.",
+        "answer": false
+      },
+      {
+        "text": "Usunięcie wierzchołka pędu osłabia dominację wierzchołkową.",
+        "answer": true
+      },
+      {
+        "text": "Korzeń główny wykazuje dodatni geotropizm.",
+        "answer": true
+      }
+    ],
+    "explanation": "Etylen przyspiesza dojrzewanie owoców. Pozostałe stwierdzenia są prawdziwe."
+  },
+  {
+    "id": "ros-algi-tf",
+    "type": "true-false",
+    "topic": "Rośliny pierwotnie wodne",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących zielenic i krasnorostów.",
+    "statements": [
+      {
+        "text": "Krasnorosty zawierają fikoerytrynę.",
+        "answer": true
+      },
+      {
+        "text": "Zielenice mają chlorofil a i b.",
+        "answer": true
+      },
+      {
+        "text": "Wszystkie krasnorosty żyją wyłącznie w wodach słodkich.",
+        "answer": false
+      },
+      {
+        "text": "Zielenice i krasnorosty zaliczane są do roślin pierwotnie wodnych.",
+        "answer": true
+      }
+    ],
+    "explanation": "Większość krasnorostów żyje w morzach. Pozostałe stwierdzenia są prawdziwe."
+  },
+  {
+    "id": "ros-adaptacje-tf",
+    "type": "true-false",
+    "topic": "Odżywianie roślin",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących adaptacji roślin.",
+    "statements": [
+      {
+        "text": "Kutykula ogranicza utratę wody przez skórkę.",
+        "answer": true
+      },
+      {
+        "text": "U roślin C4 wstępne wiązanie CO₂ zachodzi w komórkach mezofilu.",
+        "answer": true
+      },
+      {
+        "text": "Rośliny CAM otwierają szparki głównie w ciągu dnia.",
+        "answer": false
+      },
+      {
+        "text": "Bulwa ziemniaka jest przekształconym korzeniem.",
+        "answer": false
+      }
+    ],
+    "explanation": "Rośliny CAM otwierają szparki nocą. Bulwa ziemniaka to przekształcona łodyga, czyli pęd podziemny."
   }
 ]

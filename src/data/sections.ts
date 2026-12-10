@@ -1,6 +1,7 @@
 import type { IconName } from '../components/Icon'
 import type { Question } from '../quiz'
 import chemizmZycia from './chemizm-zycia.json'
+import komorka from './komorka.json'
 import mszakiPaprotniki from './questions.json'
 
 export type Section = {
@@ -40,9 +41,9 @@ export const sections: Section[] = [
     accent: 'komórki',
     category: 'Biologia komórki',
     description: 'Błony i transport, jądro, organelle oraz różnice między typami komórek.',
-    intro: 'Zadania maturalne o budowie komórki.',
+    intro: 'Przećwicz zadania w stylu maturalnym o budowie komórki: błonach, organellach, transporcie i różnicach między typami komórek.',
     icon: 'cell',
-    questions: [],
+    questions: komorka as Question[],
   },
   {
     slug: 'energia-metabolizm',

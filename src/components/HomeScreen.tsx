@@ -30,7 +30,7 @@ export default function HomeScreen({ sections, solved, errors }: Props) {
   return <div className="screen-enter">
     <section className="hero-plate relative isolate overflow-hidden rounded-[1.65rem] text-[#f8f9eb] shadow-card">
       <div aria-hidden="true" className="absolute inset-0 -z-10 opacity-60" style={{ backgroundImage: grid, backgroundSize: '34px 34px', maskImage: fade, WebkitMaskImage: fade }}/>
-      <div className="grid items-center gap-8 px-6 py-9 sm:px-10 md:grid-cols-[1.25fr_.75fr] md:py-12 lg:px-12">
+      <div className="grid items-center gap-8 px-6 py-9 sm:px-10 md:grid-cols-[1.25fr_.75fr] lg:grid-cols-[1.1fr_.9fr] md:py-12 lg:px-12">
         <div className="flex flex-col items-start">
           <div className="eyebrow inline-flex items-center gap-2 rounded-full border border-[#73936e] bg-[#234a34] px-3.5 py-2 text-[#e4efb8]"><Icon name="leaf" className="size-4"/> Biologia <span aria-hidden="true">·</span> Matura</div>
           <h1 id="screen-title" tabIndex={-1} className="mt-5 font-display text-[clamp(2.6rem,6vw,4.6rem)] leading-[1] font-semibold tracking-[-.05em] outline-none">Wybierz dział,<br/><em className="font-semibold text-[#deeea7]">zacznij naukę</em></h1>
@@ -46,7 +46,14 @@ export default function HomeScreen({ sections, solved, errors }: Props) {
             </div>)}
           </dl>
         </div>
-        <div className="relative mx-auto grid size-52 place-items-center sm:size-60">
+        <div className="flex flex-col items-center gap-7 lg:flex-row lg:justify-center lg:gap-5">
+        <figure className="order-2 w-32 shrink-0 -rotate-6 rounded-lg bg-[#f8f9eb] p-1.5 text-[#1b3325] shadow-lg shadow-black/30 lg:order-1 lg:mt-10 xl:w-36">
+          {photoUnavailable
+            ? <span className="grid aspect-square place-items-center rounded bg-[#e8f0e4] px-1 text-center text-sm leading-tight">Zdjęcie niedostępne</span>
+            : <img src={`${import.meta.env.BASE_URL}tosia.webp`} alt="Piesek Tosia z wystawionym językiem, leżący na kocu obok żółtej zabawki" width={560} height={560} className="aspect-square w-full rounded object-cover" onError={() => setPhotoUnavailable(true)}/>}
+          <figcaption className="pt-1.5 pb-0.5 text-center text-xs leading-tight font-semibold sm:text-sm">Biologia z Tosią</figcaption>
+        </figure>
+        <div className="relative order-1 grid size-52 shrink-0 place-items-center sm:size-60 lg:order-2 lg:size-52 xl:size-60">
           <svg aria-hidden="true" viewBox="0 0 240 240" className="absolute inset-0 size-full" fill="none">
             <circle cx="120" cy="120" r="116" stroke="#c3d4a0" strokeOpacity=".35" strokeDasharray="2 6" className="origin-center motion-safe:animate-[spin_90s_linear_infinite]"/>
             <circle cx="120" cy="120" r="98" stroke="#c3d4a0" strokeOpacity=".22"/>
@@ -60,12 +67,7 @@ export default function HomeScreen({ sections, solved, errors }: Props) {
             <span className="block font-display text-5xl leading-none font-semibold tabular-nums">{percent}<span className="text-2xl">%</span></span>
             <span className="mt-2 block font-mono text-[.68rem] font-bold tracking-[.16em] text-[#cfdcbc] uppercase">Twój postęp</span>
           </p>
-          <figure className="absolute -right-3 -bottom-6 w-28 rotate-6 rounded-lg bg-[#f8f9eb] p-1.5 text-[#1b3325] shadow-lg shadow-black/30 sm:-right-9 sm:-bottom-7 sm:w-36">
-            {photoUnavailable
-              ? <span className="grid aspect-square place-items-center rounded bg-[#e8f0e4] px-1 text-center text-sm leading-tight">Zdjęcie niedostępne</span>
-              : <img src={`${import.meta.env.BASE_URL}tosia.webp`} alt="Piesek Tosia z wystawionym językiem, leżący na kocu obok żółtej zabawki" width={560} height={560} className="aspect-square w-full rounded object-cover" onError={() => setPhotoUnavailable(true)}/>}
-            <figcaption className="pt-1.5 pb-0.5 text-center text-xs leading-tight font-semibold sm:text-sm">Biologia z Tosią</figcaption>
-          </figure>
+        </div>
         </div>
       </div>
     </section>
