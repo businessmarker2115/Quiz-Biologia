@@ -1,5 +1,6 @@
 import type { IconName } from '../components/Icon'
 import type { Question } from '../quiz'
+import chemizmZycia from './chemizm-zycia.json'
 import mszakiPaprotniki from './questions.json'
 
 export type Section = {
@@ -29,9 +30,9 @@ export const sections: Section[] = [
     accent: 'życia',
     category: 'Biochemia',
     description: 'Składniki nieorganiczne i organiczne: woda, węglowodany, białka, lipidy, DNA i RNA.',
-    intro: 'Zadania maturalne o chemicznych podstawach życia.',
+    intro: 'Przećwicz zadania w stylu maturalnym o składnikach nieorganicznych i organicznych budujących organizmy.',
     icon: 'flask',
-    questions: [],
+    questions: chemizmZycia as Question[],
   },
   {
     slug: 'komorka',

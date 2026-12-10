@@ -1,0 +1,622 @@
+[
+  {
+    "id": "chem-biogenne",
+    "type": "single",
+    "topic": "Makroelementy i mikroelementy",
+    "prompt": "Które pierwiastki są głównymi pierwiastkami biogennymi budującymi związki organiczne w organizmach?",
+    "options": [
+      "Magnez, krzem, glin i bor",
+      "Węgiel, wodór, tlen i azot",
+      "Żelazo, jod, fluor i cynk",
+      "Wapń, sód, potas i chlor"
+    ],
+    "answer": 1,
+    "explanation": "Pierwiastki biogenne (C, H, O, N, a także P i S) są podstawą budowy związków organicznych. Wapń, sód, potas i chlor pełnią inne role, np. w przewodzeniu impulsów i gospodarce wodno-mineralnej, a żelazo, jod i fluor to mikroelementy."
+  },
+  {
+    "id": "chem-fosfor",
+    "type": "single",
+    "topic": "Makroelementy i mikroelementy",
+    "prompt": "Który makroelement wchodzi w skład ATP, kwasów nukleinowych i fosfolipidów?",
+    "options": [
+      "Magnez",
+      "Siarka",
+      "Fosfor",
+      "Wapń"
+    ],
+    "answer": 2,
+    "explanation": "Fosfor występuje w tych związkach w postaci reszt fosforanowych. Jest także składnikiem kości i zębów."
+  },
+  {
+    "id": "chem-magnez",
+    "type": "single",
+    "topic": "Makroelementy i mikroelementy",
+    "prompt": "Który makroelement jest składnikiem chlorofilu?",
+    "options": [
+      "Magnez",
+      "Wapń",
+      "Żelazo",
+      "Potas"
+    ],
+    "answer": 0,
+    "explanation": "Atom magnezu znajduje się w centrum pierścienia porfirynowego chlorofilu. Żelazo jest natomiast składnikiem hemu w hemoglobinie."
+  },
+  {
+    "id": "chem-jod",
+    "type": "single",
+    "topic": "Makroelementy i mikroelementy",
+    "prompt": "Jaką rolę pełni jod w organizmie człowieka?",
+    "options": [
+      "Wzmacnia szkliwo zębów",
+      "Jest składnikiem kolagenu",
+      "Wchodzi w skład hormonów tarczycy (tyroksyny i trijodotyroniny)",
+      "Jest składnikiem hemoglobiny"
+    ],
+    "answer": 2,
+    "explanation": "Niedobór jodu może prowadzić do powstania wola tarczycowego i zaburzeń pracy tarczycy. Żelazo jest składnikiem hemoglobiny, a fluor wzmacnia szkliwo."
+  },
+  {
+    "id": "chem-woda-dipol",
+    "type": "single",
+    "topic": "Woda",
+    "prompt": "Dzięki jakiej cesze budowy cząsteczki wody mogą tworzyć między sobą wiązania wodorowe?",
+    "options": [
+      "Cząsteczka wody ma wyłącznie ładunek dodatni",
+      "Wiązania między atomami wodoru i tlenu mają charakter jonowy",
+      "Cząsteczka wody jest liniowa i niepolarna",
+      "Cząsteczka wody jest dipolem: ma częściowy ładunek dodatni przy atomach wodoru i ujemny przy atomie tlenu"
+    ],
+    "answer": 3,
+    "explanation": "Atom tlenu silniej przyciąga elektrony niż atomy wodoru, więc powstają dwa bieguny. Biegun dodatni jednej cząsteczki przyciąga biegun ujemny drugiej, co tworzy wiązanie wodorowe."
+  },
+  {
+    "id": "chem-woda-cieplo-wlasciwe",
+    "type": "single",
+    "topic": "Woda",
+    "prompt": "Dlaczego wysokie ciepło właściwe wody ma znaczenie dla organizmów?",
+    "options": [
+      "Woda dobrze przewodzi prąd elektryczny",
+      "Woda szybko się nagrzewa, więc organizm szybko osiąga temperaturę optymalną",
+      "Woda nie bierze udziału w reakcjach chemicznych",
+      "Woda wolno się nagrzewa i wolno stygnie, co stabilizuje temperaturę komórek i organizmu"
+    ],
+    "answer": 3,
+    "explanation": "Do ogrzania wody potrzeba dużo energii, bo część jest zużywana na zrywanie wiązań wodorowych. Dzięki temu temperatura organizmów i zbiorników wodnych zmienia się powoli."
+  },
+  {
+    "id": "chem-woda-parowanie",
+    "type": "single",
+    "topic": "Woda",
+    "prompt": "Dlaczego pocenie się obniża temperaturę ciała?",
+    "options": [
+      "Pot jest zimniejszy od ciała, więc ochładza skórę przez kontakt",
+      "Parowanie wody z powierzchni skóry pochłania duże ilości ciepła, bo woda ma wysokie ciepło parowania",
+      "Sole zawarte w pocie pochłaniają ciepło",
+      "Woda w pocie reaguje z tlenem i pochłania ciepło"
+    ],
+    "answer": 1,
+    "explanation": "Aby cząsteczki wody przeszły w stan gazowy, trzeba zerwać wiązania wodorowe, co wymaga dużo energii. Energia ta pobierana jest z ciała, więc skóra się ochładza."
+  },
+  {
+    "id": "chem-woda-kohezja",
+    "type": "single",
+    "topic": "Woda",
+    "prompt": "Które właściwości wody umożliwiają transport wody w naczyniach roślin w postaci ciągłych słupów?",
+    "options": [
+      "Zdolność do rozpuszczania tłuszczów",
+      "Niska gęstość w stanie ciekłym",
+      "Niska lepkość i brak polarności",
+      "Kohezja i adhezja wynikające z wiązań wodorowych"
+    ],
+    "answer": 3,
+    "explanation": "Kohezja to przyciąganie cząsteczek wody do siebie, a adhezja do ścian naczyń. Dzięki temu woda tworzy w ksylemie ciągłe słupy."
+  },
+  {
+    "id": "chem-wiazanie-glikozydowe",
+    "type": "single",
+    "topic": "Węglowodany",
+    "prompt": "Jak powstaje wiązanie glikozydowe między dwiema cząsteczkami monosacharydów?",
+    "options": [
+      "W reakcji hydrolizy, z przyłączeniem cząsteczki wody",
+      "W reakcji utleniania, z wydzieleniem tlenu",
+      "W reakcji redukcji, z przyłączeniem wodoru",
+      "W reakcji kondensacji, z odłączeniem cząsteczki wody"
+    ],
+    "answer": 3,
+    "explanation": "Wiązanie glikozydowe powstaje, gdy dwie grupy hydroksylowe cukrów łączą się z odłączeniem wody. Odwrotna reakcja, czyli rozerwanie tego wiązania, to hydroliza."
+  },
+  {
+    "id": "chem-sacharoza",
+    "type": "single",
+    "topic": "Węglowodany",
+    "prompt": "Z jakich monosacharydów zbudowana jest sacharoza?",
+    "options": [
+      "Z glukozy i galaktozy",
+      "Z glukozy i fruktozy",
+      "Z dwóch cząsteczek glukozy",
+      "Z fruktozy i galaktozy"
+    ],
+    "answer": 1,
+    "explanation": "Laktoza (cukier mleczny) składa się z glukozy i galaktozy, a maltoza z dwóch reszt glukozy."
+  },
+  {
+    "id": "chem-celuloza-skrobia",
+    "type": "single",
+    "topic": "Węglowodany",
+    "prompt": "Czym różni się celuloza od skrobi pod względem budowy?",
+    "options": [
+      "Celuloza składa się z fruktozy, a skrobia z glukozy",
+      "W celulozie reszty glukozy połączone są wiązaniami β-glikozydowymi, a w skrobi wiązaniami α-glikozydowymi",
+      "Celuloza ma wiązania peptydowe, a skrobia glikozydowe",
+      "Skrobia jest zbudowana z N-acetyloglukozaminy"
+    ],
+    "answer": 1,
+    "explanation": "Wiązania β sprawiają, że łańcuchy celulozy są proste i tworzą wytrzymałe włókna ścian komórkowych roślin. Człowiek nie trawi celulozy, bo nie ma enzymu rozkładającego wiązania β-glikozydowe."
+  },
+  {
+    "id": "chem-glikogen",
+    "type": "single",
+    "topic": "Węglowodany",
+    "prompt": "Który polisacharyd jest materiałem zapasowym zwierząt i grzybów?",
+    "options": [
+      "Glikogen",
+      "Celuloza",
+      "Chityna",
+      "Skrobia"
+    ],
+    "answer": 0,
+    "explanation": "Glikogen magazynowany jest u zwierząt głównie w wątrobie i mięśniach. Skrobia jest zapasem roślin, a celuloza i chityna pełnią funkcję budulcową."
+  },
+  {
+    "id": "chem-chityna",
+    "type": "single",
+    "topic": "Węglowodany",
+    "prompt": "Gdzie chityna pełni funkcję budulcową?",
+    "options": [
+      "W błonach komórkowych zwierząt",
+      "W ścianach komórkowych grzybów i w oskórku stawonogów",
+      "W jądrze komórkowym eukariontów",
+      "W ścianach komórkowych roślin"
+    ],
+    "answer": 1,
+    "explanation": "Chityna to polisacharyd zbudowany z pochodnej glukozy (N-acetyloglukozaminy). Ściany komórkowe roślin zawierają natomiast celulozę."
+  },
+  {
+    "id": "chem-skrobia-doswiadczenie",
+    "type": "single",
+    "topic": "Węglowodany",
+    "prompt": "Jakiego odczynnika użyjesz, aby wykazać obecność skrobi w materiale biologicznym, i jaki wynik potwierdzi jej obecność?",
+    "options": [
+      "Płynu Lugola; granatowe lub fioletowe zabarwienie",
+      "Wody utlenionej; wydzielanie pęcherzyków gazu",
+      "Płynu Lugola; odbarwienie roztworu",
+      "Odczynnika biuretowego; fioletowe zabarwienie"
+    ],
+    "answer": 0,
+    "explanation": "Jod z płynu Lugola tworzy ze skrobią kompleks o ciemnogranatowej barwie. Odczynnik biuretowy służy do wykrywania białek, a woda utleniona do wykrywania katalazy."
+  },
+  {
+    "id": "chem-wiazanie-peptydowe",
+    "type": "single",
+    "topic": "Białka",
+    "prompt": "Między którymi grupami powstaje wiązanie peptydowe?",
+    "options": [
+      "Między dwiema grupami aminowymi",
+      "Między resztami bocznymi dwóch cystein",
+      "Między dwiema grupami karboksylowymi",
+      "Między grupą karboksylową jednego aminokwasu a grupą aminową drugiego"
+    ],
+    "answer": 3,
+    "explanation": "Wiązanie peptydowe (−CO−NH−) powstaje w reakcji kondensacji z odłączeniem wody i łączy aminokwasy w łańcuch polipeptydowy. Mostki disiarczkowe między cysteinami stabilizują strukturę III-rzędową."
+  },
+  {
+    "id": "chem-struktura-I",
+    "type": "single",
+    "topic": "Białka",
+    "prompt": "Co określa strukturę pierwszorzędową białka?",
+    "options": [
+      "Kolejność aminokwasów w łańcuchu polipeptydowym",
+      "Połączenie kilku łańcuchów polipeptydowych w jeden kompleks",
+      "Przestrzenne ułożenie całego łańcucha polipeptydowego",
+      "Ułożenie łańcucha w α-helisę lub harmonijkę β"
+    ],
+    "answer": 0,
+    "explanation": "Struktura I-rzędowa to sekwencja aminokwasów połączonych wiązaniami peptydowymi. α-helisa i harmonijka β to struktura II-rzędowa, ułożenie całego łańcucha to III-rzędowa, a połączenie kilku łańcuchów to IV-rzędowa."
+  },
+  {
+    "id": "chem-hemoglobina-mioglobina",
+    "type": "single",
+    "topic": "Białka",
+    "prompt": "Czym różni się hemoglobina od mioglobiny pod względem budowy?",
+    "options": [
+      "Mioglobina ma strukturę IV-rzędową, a hemoglobina tylko III-rzędową",
+      "Mioglobina zawiera hem, a hemoglobina nie",
+      "Hemoglobina jest białkiem prostym, a mioglobina złożonym",
+      "Hemoglobina składa się z czterech łańcuchów polipeptydowych, a mioglobina z jednego"
+    ],
+    "answer": 3,
+    "explanation": "Obie są białkami złożonymi, bo zawierają grupę prostetyczną, czyli hem z atomem żelaza. Hemoglobina ma strukturę IV-rzędową i transportuje tlen we krwi, a mioglobina magazynuje go w mięśniach."
+  },
+  {
+    "id": "chem-bialka-zlozone",
+    "type": "single",
+    "topic": "Białka",
+    "prompt": "Które z wymienionych białek jest białkiem złożonym?",
+    "options": [
+      "Albumina",
+      "Hemoglobina",
+      "Histon",
+      "Keratyna"
+    ],
+    "answer": 1,
+    "explanation": "Białka proste zbudowane są wyłącznie z aminokwasów, a białka złożone mają dodatkową część niebiałkową. W hemoglobinie jest to hem."
+  },
+  {
+    "id": "chem-histony",
+    "type": "single",
+    "topic": "Białka",
+    "prompt": "Jaką funkcję pełnią histony?",
+    "options": [
+      "Wiążą DNA i uczestniczą w jego upakowaniu w chromatynie",
+      "Wchodzą w skład przeciwciał",
+      "Transportują tlen we krwi",
+      "Budują włókna ścięgien"
+    ],
+    "answer": 0,
+    "explanation": "Histony to zasadowe białka, na których nawinięty jest DNA. Tlen transportuje hemoglobina, a włókna ścięgien tworzy kolagen."
+  },
+  {
+    "id": "chem-denaturacja",
+    "type": "single",
+    "topic": "Białka",
+    "prompt": "Co dzieje się z białkiem podczas denaturacji?",
+    "options": [
+      "Zostają zerwane wiązania peptydowe i białko rozpada się na aminokwasy",
+      "Zostaje zniszczona jego struktura przestrzenna, a sekwencja aminokwasów pozostaje bez zmian",
+      "Zmienia się kolejność aminokwasów w łańcuchu",
+      "Białko zyskuje dodatkowe łańcuchy polipeptydowe"
+    ],
+    "answer": 1,
+    "explanation": "Denaturację wywołują m.in. wysoka temperatura, zmiana pH i sole metali ciężkich. Białko traci zwykle strukturę II-, III- i IV-rzędową, a więc także funkcję biologiczną, ale wiązania peptydowe nie są zrywane."
+  },
+  {
+    "id": "chem-koagulacja",
+    "type": "single",
+    "topic": "Białka",
+    "prompt": "Które zdanie poprawnie opisuje zjawisko koagulacji białek?",
+    "options": [
+      "Wiązania peptydowe zostają zerwane pod wpływem temperatury",
+      "Białko rozpada się na pojedyncze aminokwasy",
+      "Cząsteczki białka zlepiają się i wytrącają z roztworu w postaci osadu lub skrzepu",
+      "Białko zyskuje strukturę czwartorzędową"
+    ],
+    "answer": 2,
+    "explanation": "Przykładem jest ścinanie się białka jaja podczas gotowania albo ścinanie mleka pod wpływem kwasu. Koagulacja często towarzyszy denaturacji."
+  },
+  {
+    "id": "chem-tluszcze-budowa",
+    "type": "single",
+    "topic": "Lipidy",
+    "prompt": "Z jakich składników zbudowany jest tłuszcz właściwy (trójacyloglicerol)?",
+    "options": [
+      "Z glicerolu i trzech aminokwasów połączonych wiązaniami peptydowymi",
+      "Z glicerolu i trzech reszt kwasów tłuszczowych połączonych wiązaniami estrowymi",
+      "Z trzech cząsteczek glukozy połączonych wiązaniami glikozydowymi",
+      "Z cholesterolu i trzech reszt fosforanowych"
+    ],
+    "answer": 1,
+    "explanation": "Wiązanie estrowe powstaje między grupą hydroksylową glicerolu a grupą karboksylową kwasu tłuszczowego, w reakcji kondensacji z odłączeniem wody."
+  },
+  {
+    "id": "chem-lipidy-zlozone",
+    "type": "single",
+    "topic": "Lipidy",
+    "prompt": "Które z wymienionych lipidów zaliczamy do lipidów złożonych?",
+    "options": [
+      "Fosfolipidy",
+      "Woski",
+      "Oleje roślinne",
+      "Tłuszcze właściwe"
+    ],
+    "answer": 0,
+    "explanation": "Lipidy proste to estry kwasów tłuszczowych i alkoholi, czyli tłuszcze właściwe (w tym oleje) i woski. Lipidy złożone zawierają dodatkowe składniki, np. resztę fosforanową w fosfolipidach albo cukier w glikolipidach."
+  },
+  {
+    "id": "chem-nienasycone",
+    "type": "single",
+    "topic": "Lipidy",
+    "prompt": "Dlaczego oleje roślinne są w temperaturze pokojowej płynne, a tłuszcze zwierzęce zwykle stałe?",
+    "options": [
+      "Tłuszcze zwierzęce zawierają więcej wody",
+      "Oleje roślinne zbudowane są z węglowodanów",
+      "Oleje zawierają głównie reszty nasyconych kwasów tłuszczowych",
+      "Oleje zawierają więcej reszt nienasyconych kwasów tłuszczowych, a wiązania podwójne powodują zagięcia łańcuchów"
+    ],
+    "answer": 3,
+    "explanation": "Zagięte łańcuchy kwasów nienasyconych nie układają się ciasno, więc tłuszcz pozostaje płynny. Proste łańcuchy kwasów nasyconych układają się ciasno, co daje tłuszcz stały."
+  },
+  {
+    "id": "chem-fosfolipid",
+    "type": "single",
+    "topic": "Lipidy",
+    "prompt": "Dlaczego cząsteczki fosfolipidów tworzą w wodzie dwuwarstwę?",
+    "options": [
+      "Mają hydrofilową główkę i hydrofobowe ogony, więc główki kierują się ku wodzie, a ogony chowają się do wnętrza",
+      "Mają ładunek dodatni i odpychają wodę",
+      "Są całkowicie hydrofobowe i zbijają się w kulę",
+      "Są całkowicie hydrofilowe i rozpuszczają się w wodzie"
+    ],
+    "answer": 0,
+    "explanation": "Taka budowa amfipatyczna jest podstawą budowy błon komórkowych. Hydrofobowy środek błony ogranicza przenikanie substancji polarnych."
+  },
+  {
+    "id": "chem-lipidy-znaczenie",
+    "type": "single",
+    "topic": "Lipidy",
+    "prompt": "Która funkcja jest typowa dla lipidów?",
+    "options": [
+      "Transport tlenu we krwi",
+      "Magazynowanie energii i izolacja termiczna",
+      "Przechowywanie informacji genetycznej",
+      "Katalizowanie reakcji metabolicznych w komórce"
+    ],
+    "answer": 1,
+    "explanation": "Tłuszcze są najbardziej kalorycznym materiałem zapasowym (ok. 38 kJ/g, ponad dwa razy więcej niż węglowodany czy białka). Warstwa tłuszczu chroni też narządy i izoluje ciało."
+  },
+  {
+    "id": "chem-nukleotyd",
+    "type": "single",
+    "topic": "Kwasy nukleinowe",
+    "prompt": "Z jakich elementów zbudowany jest nukleotyd?",
+    "options": [
+      "Z zasady azotowej, heksozy i dwóch kwasów tłuszczowych",
+      "Z aminokwasu, glicerolu i reszty fosforanowej",
+      "Z zasady azotowej, pentozy i reszty fosforanowej",
+      "Z trzech reszt fosforanowych i glukozy"
+    ],
+    "answer": 2,
+    "explanation": "W DNA pentozą jest deoksyryboza, a w RNA ryboza. Zasada azotowa połączona jest z cukrem wiązaniem N-glikozydowym."
+  },
+  {
+    "id": "chem-dna-rna-roznice",
+    "type": "single",
+    "topic": "Kwasy nukleinowe",
+    "prompt": "Która cecha odróżnia cząsteczkę DNA od RNA?",
+    "options": [
+      "DNA zawiera rybozę i uracyl, a RNA deoksyrybozę i tyminę",
+      "DNA zawiera deoksyrybozę i tyminę, a RNA rybozę i uracyl",
+      "DNA nie zawiera zasad azotowych",
+      "RNA zawiera tyminę zamiast cytozyny"
+    ],
+    "answer": 1,
+    "explanation": "Poza tym DNA tworzy zwykle dwuniciową helisę, a RNA jest zwykle jednoniciowy."
+  },
+  {
+    "id": "chem-wiazania-nici",
+    "type": "single",
+    "topic": "Kwasy nukleinowe",
+    "prompt": "Jakie wiązanie łączy nukleotydy w obrębie jednej nici DNA?",
+    "options": [
+      "Wiązanie glikozydowe α-1,4",
+      "Wiązanie fosfodiestrowe między cukrem jednego nukleotydu a resztą fosforanową kolejnego",
+      "Wiązanie peptydowe",
+      "Wiązanie wodorowe między zasadami"
+    ],
+    "answer": 1,
+    "explanation": "Wiązania wodorowe łączą zasady komplementarne dwóch nici (A–T i G–C). Wiązanie N-glikozydowe łączy zasadę azotową z cukrem."
+  },
+  {
+    "id": "chem-znaczenie-kwasow",
+    "type": "single",
+    "topic": "Kwasy nukleinowe",
+    "prompt": "Które zdanie poprawnie opisuje znaczenie biologiczne DNA i RNA?",
+    "options": [
+      "DNA katalizuje reakcje, a RNA przechowuje zapas energii",
+      "DNA jest źródłem energii, a RNA budulcem błon",
+      "RNA przechowuje informację genetyczną wszystkich organizmów komórkowych",
+      "DNA przechowuje informację genetyczną, a RNA uczestniczy w jej odczytywaniu i wykorzystaniu do syntezy białek"
+    ],
+    "answer": 3,
+    "explanation": "U organizmów komórkowych informację genetyczną przechowuje DNA. Do RNA należą m.in. mRNA, tRNA i rRNA, a niektóre wirusy mają genom zbudowany z RNA."
+  },
+  {
+    "id": "chem-pierwiastki-tf",
+    "type": "true-false",
+    "topic": "Makroelementy i mikroelementy",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących pierwiastków w organizmach.",
+    "statements": [
+      {
+        "text": "Żelazo jest składnikiem hemoglobiny i mioglobiny.",
+        "answer": true
+      },
+      {
+        "text": "Fluor wchodzi w skład szkliwa zębów i zmniejsza ryzyko próchnicy.",
+        "answer": true
+      },
+      {
+        "text": "Jod jest składnikiem chlorofilu.",
+        "answer": false
+      },
+      {
+        "text": "Fosfor jest składnikiem ATP i kwasów nukleinowych.",
+        "answer": true
+      }
+    ],
+    "explanation": "Składnikiem chlorofilu jest magnez, a jod wchodzi w skład hormonów tarczycy."
+  },
+  {
+    "id": "chem-woda-tf",
+    "type": "true-false",
+    "topic": "Woda",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących wody.",
+    "statements": [
+      {
+        "text": "Wysokie ciepło parowania wody sprzyja termoregulacji przez pocenie się.",
+        "answer": true
+      },
+      {
+        "text": "Lód ma większą gęstość niż woda ciekła.",
+        "answer": false
+      },
+      {
+        "text": "Woda jest dobrym rozpuszczalnikiem substancji polarnych i jonowych.",
+        "answer": true
+      },
+      {
+        "text": "Woda nie bierze udziału w reakcjach hydrolizy.",
+        "answer": false
+      }
+    ],
+    "explanation": "Lód jest mniej gęsty niż woda ciekła, dlatego pływa po jej powierzchni. Woda jest substratem hydrolizy, czyli rozpadu związków z jej udziałem."
+  },
+  {
+    "id": "chem-wegle-tf",
+    "type": "true-false",
+    "topic": "Węglowodany",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących węglowodanów.",
+    "statements": [
+      {
+        "text": "Glukoza i fruktoza są monosacharydami.",
+        "answer": true
+      },
+      {
+        "text": "Sacharoza jest disacharydem zbudowanym z dwóch reszt glukozy.",
+        "answer": false
+      },
+      {
+        "text": "Celuloza zbudowana jest z reszt glukozy połączonych wiązaniami β-glikozydowymi.",
+        "answer": true
+      },
+      {
+        "text": "Skrobia jest materiałem zapasowym zwierząt.",
+        "answer": false
+      }
+    ],
+    "explanation": "Sacharoza składa się z glukozy i fruktozy. Skrobia jest zapasem roślin, a u zwierząt funkcję zapasową pełni glikogen."
+  },
+  {
+    "id": "chem-wegle-tf2",
+    "type": "true-false",
+    "topic": "Węglowodany",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących cukrów.",
+    "statements": [
+      {
+        "text": "Ryboza i deoksyryboza są pentozami.",
+        "answer": true
+      },
+      {
+        "text": "Laktoza zbudowana jest z glukozy i galaktozy.",
+        "answer": true
+      },
+      {
+        "text": "Chityna występuje w ścianach komórkowych roślin.",
+        "answer": false
+      },
+      {
+        "text": "Glikogen jest magazynowany m.in. w wątrobie i mięśniach.",
+        "answer": true
+      }
+    ],
+    "explanation": "Chityna buduje ściany komórkowe grzybów i pancerze stawonogów, a ściany roślin zawierają celulozę."
+  },
+  {
+    "id": "chem-bialka-tf",
+    "type": "true-false",
+    "topic": "Białka",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących budowy białek.",
+    "statements": [
+      {
+        "text": "Wiązania peptydowe łączą aminokwasy w łańcuchu polipeptydowym.",
+        "answer": true
+      },
+      {
+        "text": "Denaturacja prowadzi do zerwania wiązań peptydowych.",
+        "answer": false
+      },
+      {
+        "text": "Struktura pierwszorzędowa białka to sekwencja aminokwasów.",
+        "answer": true
+      },
+      {
+        "text": "Hemoglobina jest białkiem prostym.",
+        "answer": false
+      }
+    ],
+    "explanation": "Podczas denaturacji niszczona jest struktura przestrzenna, ale wiązania peptydowe zostają. Hemoglobina jest białkiem złożonym, bo ma hem."
+  },
+  {
+    "id": "chem-bialka-tf2",
+    "type": "true-false",
+    "topic": "Białka",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących funkcji białek.",
+    "statements": [
+      {
+        "text": "Keratyna jest składnikiem włosów i paznokci.",
+        "answer": true
+      },
+      {
+        "text": "Kolagen jest białkiem strukturalnym tkanki łącznej.",
+        "answer": true
+      },
+      {
+        "text": "Mioglobina magazynuje tlen w mięśniach.",
+        "answer": true
+      },
+      {
+        "text": "Histony uczestniczą w transporcie tlenu we krwi.",
+        "answer": false
+      }
+    ],
+    "explanation": "Tlen we krwi transportuje hemoglobina. Histony wiążą DNA w jądrze komórkowym."
+  },
+  {
+    "id": "chem-lipidy-tf",
+    "type": "true-false",
+    "topic": "Lipidy",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących lipidów.",
+    "statements": [
+      {
+        "text": "Fosfolipidy należą do lipidów złożonych.",
+        "answer": true
+      },
+      {
+        "text": "Woski należą do lipidów prostych.",
+        "answer": true
+      },
+      {
+        "text": "Tłuszcze są mniej kaloryczne niż węglowodany w przeliczeniu na gram.",
+        "answer": false
+      },
+      {
+        "text": "Reszty nasyconych kwasów tłuszczowych mają wiązania podwójne między atomami węgla.",
+        "answer": false
+      }
+    ],
+    "explanation": "Tłuszcze dostarczają ponad dwa razy więcej energii na gram niż węglowodany. Wiązania podwójne występują w kwasach nienasyconych."
+  },
+  {
+    "id": "chem-kwasy-tf",
+    "type": "true-false",
+    "topic": "Kwasy nukleinowe",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących kwasów nukleinowych.",
+    "statements": [
+      {
+        "text": "Nukleotydy RNA zawierają rybozę.",
+        "answer": true
+      },
+      {
+        "text": "DNA zawiera zasadę azotową uracyl.",
+        "answer": false
+      },
+      {
+        "text": "Nici DNA są połączone wiązaniami wodorowymi między zasadami komplementarnymi.",
+        "answer": true
+      },
+      {
+        "text": "Wiązanie fosfodiestrowe łączy zasadę azotową z pentozą.",
+        "answer": false
+      }
+    ],
+    "explanation": "W DNA występuje tymina, a uracyl jest zasadą RNA. Zasadę z pentozą łączy wiązanie N-glikozydowe, a wiązanie fosfodiestrowe łączy kolejne nukleotydy w nici."
+  }
+]
