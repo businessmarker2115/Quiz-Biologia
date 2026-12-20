@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import { Analytics } from '@vercel/analytics/react'
 import HomeScreen from './components/HomeScreen'
 import Landing from './components/Landing'
 import PasswordGate, { isUnlocked } from './components/PasswordGate'
@@ -72,5 +73,6 @@ export default function App() {
         <span className="flex items-center gap-2 font-semibold"><Icon name="leaf" className="size-4 text-accent"/> Zielnik Maturzysty</span><span>Postępy zapisywane w tej przeglądarce.</span>
       </div>
     </footer>
+    <Analytics />
   </div>
 }
