@@ -3,6 +3,11 @@ import type { Question } from '../quiz'
 import chemizmZycia from './chemizm-zycia.json'
 import komorka from './komorka.json'
 import mszakiPaprotniki from './questions.json'
+import energiaMetabolizm from './energia-metabolizm.json'
+import podzialyKomorkowe from './podzialy-komorkowe.json'
+import funkcjonowanieZwierzat from './funkcjonowanie-zwierzat.json'
+import ekspresjaGenow from './ekspresja-genow.json'
+import genetykaKlasyczna from './genetyka-klasyczna.json'
 
 export type Section = {
   slug: string
@@ -53,7 +58,7 @@ export const sections: Section[] = [
     description: 'Enzymy, ATP, fotosynteza, oddychanie komórkowe i fermentacje.',
     intro: 'Zadania maturalne o energii i metabolizmie.',
     icon: 'bolt',
-    questions: [],
+    questions: energiaMetabolizm as Question[],
   },
   {
     slug: 'podzialy-komorkowe',
@@ -63,7 +68,7 @@ export const sections: Section[] = [
     description: 'Replikacja DNA, cykl komórkowy, mitoza, mejoza i apoptoza.',
     intro: 'Zadania maturalne o podziałach komórkowych.',
     icon: 'split',
-    questions: [],
+    questions: podzialyKomorkowe as Question[],
   },
   {
     slug: 'klasyfikacja',
@@ -133,7 +138,7 @@ export const sections: Section[] = [
     description: 'Układy narządów człowieka, homeostaza, odporność, hormony, nerwy i rozmnażanie.',
     intro: 'Zadania maturalne o funkcjonowaniu organizmów zwierząt i człowieka.',
     icon: 'heart',
-    questions: [],
+    questions: funkcjonowanieZwierzat as Question[],
   },
   {
     slug: 'wirusy',
@@ -153,7 +158,7 @@ export const sections: Section[] = [
     description: 'Transkrypcja, translacja, kod genetyczny i regulacja ekspresji genów.',
     intro: 'Zadania maturalne o ekspresji informacji genetycznej.',
     icon: 'dna',
-    questions: [],
+    questions: ekspresjaGenow as Question[],
   },
   {
     slug: 'genetyka-klasyczna',
@@ -163,7 +168,7 @@ export const sections: Section[] = [
     description: 'Krzyżówki, geny sprzężone, rodowody, mutacje i zmienność.',
     intro: 'Zadania maturalne z genetyki klasycznej.',
     icon: 'punnett',
-    questions: [],
+    questions: genetykaKlasyczna as Question[],
   },
   {
     slug: 'biotechnologia',

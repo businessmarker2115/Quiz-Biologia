@@ -9,8 +9,14 @@ async function sha256(text: string) {
   return [...new Uint8Array(digest)].map(byte => byte.toString(16).padStart(2, '0')).join('')
 }
 
-export default function PasswordGate({ children }: { children: ReactNode }) {
-  const [unlocked, setUnlocked] = useState(false)
+export const UNLOCK_KEY = 'zielnik-maturzysty-unlocked'
+
+export function isUnlocked() {
+  try { return sessionStorage.getItem(UNLOCK_KEY) === '1' } catch { return false }
+}
+
+export default function PasswordGate({ children, onUnlock }: { children: ReactNode; onUnlock?: () => void }) {
+  const [unlocked, setUnlocked] = useState(isUnlocked)
   const [password, setPassword] = useState('')
   const [error, setError] = useState('')
   const [checking, setChecking] = useState(false)
@@ -22,7 +28,9 @@ export default function PasswordGate({ children }: { children: ReactNode }) {
     setError('')
     try {
       if (await sha256(password.trim()) === PASSWORD_HASH) {
+        try { sessionStorage.setItem(UNLOCK_KEY, '1') } catch { /* gate still works for this view */ }
         setUnlocked(true)
+        onUnlock?.()
       } else {
         setError('Nieprawidłowe hasło. Spróbuj ponownie.')
         setPassword('')
@@ -41,7 +49,7 @@ export default function PasswordGate({ children }: { children: ReactNode }) {
       <form role="dialog" aria-modal="true" aria-labelledby="gate-title" onSubmit={submit} className="screen-enter w-full max-w-sm rounded-[1.65rem] border border-line bg-surface p-6 shadow-card sm:p-8">
         <span className="grid size-11 place-items-center rounded-xl bg-[#23583c] text-[#e2efa6]"><Icon name="leaf" className="size-6"/></span>
         <h1 id="gate-title" className="mt-4 font-display text-3xl leading-tight font-semibold tracking-tight">Zielnik Maturzysty</h1>
-        <p className="mt-1.5 text-sm leading-6 text-muted">Wpisz hasło, aby odblokować quiz.</p>
+        <p className="mt-1.5 text-sm leading-6 text-muted">Wpisz hasło z wiadomości po zakupie, aby odblokować pełną wersję. Dział I Chemizm życia jest darmowy na stronie głównej.</p>
         <label htmlFor="gate-password" className="mt-5 block text-sm font-bold">Hasło</label>
         <input
           id="gate-password"
