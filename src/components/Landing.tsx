@@ -7,7 +7,7 @@ import Icon from './Icon'
   Wpisz np. link do Instagrama/Messengera i tekst przycisku.
   Przykład: CONTACT_HREF = 'https://instagram.com/twoj.profil'
 */
-const CONTACT_HREF = 'https://www.instagram.com/d.kapolka'
+const CONTACT_HREF = 'https://ig.me/m/zielnik.maturzysty'
 const CONTACT_LABEL = 'Napisz wiadomość i kup dostęp'
 
 const roman = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV', 'XVI', 'XVII', 'XVIII']
