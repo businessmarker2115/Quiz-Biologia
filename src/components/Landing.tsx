@@ -111,6 +111,7 @@ export default function Landing({ sections, unlocked }: Props) {
         <div className="rounded-2xl bg-wash p-6 text-center">
           <p className="font-display text-6xl leading-none font-semibold tabular-nums">49 <span className="text-3xl">zł</span></p>
           <p className="mt-2 text-sm font-semibold text-muted">jednorazowo, do matury</p>
+          <p className="mt-3 text-sm font-semibold text-muted">albo <span className="text-base font-bold text-ink">19 zł / miesiąc</span> — tańszy start, płacisz BLIK-iem co miesiąc</p>
           {CONTACT_HREF
             ? <a href={CONTACT_HREF} target="_blank" rel="noreferrer" className="button button-primary mt-5 w-full">{CONTACT_LABEL}</a>
             : <p className="mt-5 rounded-xl border border-dashed border-line bg-surface px-4 py-3 text-sm font-semibold text-muted">Sprzedaż rusza wkrótce — najpierw wypróbuj darmowy dział.</p>}
@@ -126,6 +127,7 @@ export default function Landing({ sections, unlocked }: Props) {
           ['Czy to zastąpi podręcznik?', 'Nie. Zielnik to trening pytań i wyłapywanie braków: robisz dział, widzisz wyjaśnienia i wracasz do błędów. Teorię doczytujesz z podręcznika albo notatek.'],
           ['Czy działa na telefonie?', 'Tak, w przeglądarce, bez instalowania aplikacji. Postępy zapisują się na urządzeniu, na którym rozwiązujesz quiz.'],
           ['Jak dostanę dostęp po zakupie?', 'Płacisz BLIK-iem, a w wiadomości zwrotnej dostajesz hasło do pełnej wersji. Wpisujesz je raz na tej stronie i wszystkie działy są otwarte.'],
+          ['Czy mogę płacić miesięcznie?', 'Tak. Zamiast 49 zł jednorazowo do matury możesz wybrać 19 zł za miesiąc. Płacisz BLIK-iem co miesiąc i dostajesz aktualne hasło; jak przestajesz płacić, dostęp wygasa po opłaconym miesiącu.'],
           ['Czy wszystkie działy są już gotowe?', `Obecnie gotowych jest ${available.length} z ${sections.length} działów (${totalQuestions} pytań). Kolejne dokładamy w cenie pełnego dostępu, więc nie płacisz drugi raz.`],
           ['Czy gwarantujecie wynik na maturze?', 'Nie obiecujemy wyniku — żaden quiz tego uczciwie nie zrobi. Dajemy pytania w stylu maturalnym, wyjaśnienia i powtórki błędów, żebyś systematycznie domykał braki.'],
         ].map(([question, answer]) => <details key={question} className="rounded-2xl border border-line bg-surface p-5 shadow-card">
