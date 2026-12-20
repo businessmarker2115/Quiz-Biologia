@@ -1,0 +1,548 @@
+[
+  {
+    "id": "eks-promotor",
+    "type": "single",
+    "topic": "Budowa genu",
+    "prompt": "Czym jest promotor genu?",
+    "options": [
+      "Fragmentem mRNA kodującym pierwszy aminokwas białka",
+      "Miejscem wycinania intronów z pre-mRNA",
+      "Sekwencją regulatorową DNA, do której przyłączają się czynniki transkrypcyjne i polimeraza RNA, wyznaczającą miejsce rozpoczęcia transkrypcji",
+      "Sekwencją DNA kodującą aminokwasy N-końca białka"
+    ],
+    "answer": 2,
+    "explanation": "Promotor nie koduje aminokwasów – jest sekwencją regulatorową DNA rozpoznawaną przez aparat transkrypcyjny. Pułapka CKE: promotor nie jest częścią dojrzałego mRNA."
+  },
+  {
+    "id": "eks-nic-kodujaca",
+    "type": "single",
+    "topic": "Budowa genu",
+    "prompt": "Sekwencja nici kodującej genu (czytana 5'→3') jest:",
+    "options": [
+      "Taka sama jak sekwencja mRNA, z tym że w DNA zamiast uracylu występuje tymina",
+      "Komplementarna do sekwencji mRNA",
+      "Taka sama jak sekwencja antykodonów tRNA",
+      "Odwrotna i komplementarna do sekwencji mRNA"
+    ],
+    "answer": 0,
+    "explanation": "Transkrypcji ulega nić matrycowa, komplementarna do mRNA, dlatego nić kodująca ma sekwencję zgodną z mRNA (poza zamianą T na U). Pułapka CKE: uczniowie często wskazują nić kodującą jako matrycę."
+  },
+  {
+    "id": "eks-polimeraza-rna",
+    "type": "single",
+    "topic": "Transkrypcja",
+    "prompt": "Geny kodujące białka u eukariotów są transkrybowane przez:",
+    "options": [
+      "Polimerazę DNA III",
+      "Polimerazę RNA II",
+      "Ligazę DNA",
+      "Odwrotną transkryptazę"
+    ],
+    "answer": 1,
+    "explanation": "Polimeraza RNA II syntetyzuje pre-mRNA na matrycy DNA. Polimerazy DNA biorą udział w replikacji, a odwrotna transkryptaza występuje m.in. u retrowirusów."
+  },
+  {
+    "id": "eks-kierunek-transkrypcji",
+    "type": "single",
+    "topic": "Transkrypcja",
+    "prompt": "Podczas transkrypcji polimeraza RNA:",
+    "options": [
+      "Porusza się wzdłuż nici matrycowej w kierunku 5'→3', syntetyzując RNA w kierunku 3'→5'",
+      "Syntetyzuje obie nici RNA jednocześnie, podobnie jak w replikacji DNA",
+      "Dołącza nukleotydy do końca 5' rosnącego łańcucha RNA",
+      "Porusza się wzdłuż nici matrycowej w kierunku 3'→5', syntetyzując RNA w kierunku 5'→3'"
+    ],
+    "answer": 3,
+    "explanation": "Nowe nukleotydy są zawsze dołączane do wolnej grupy 3'-OH rosnącego łańcucha, więc synteza kwasów nukleinowych zachodzi w kierunku 5'→3'."
+  },
+  {
+    "id": "eks-splicing",
+    "type": "single",
+    "topic": "Obróbka mRNA",
+    "prompt": "Na czym polega splicing pre-mRNA u eukariotów?",
+    "options": [
+      "Na wycinaniu intronów i łączeniu eksonów przez spliceosom",
+      "Na wycinaniu eksonów i łączeniu intronów przez rybosom",
+      "Na dołączaniu ogona poli-A do końca 5' cząsteczki",
+      "Na przepisywaniu sekwencji DNA na sekwencję RNA"
+    ],
+    "answer": 0,
+    "explanation": "Spliceosom (zbudowany z małych jądrowych rybonukleoprotein) usuwa introny, a eksony łączy w ciągłą sekwencję dojrzałego mRNA."
+  },
+  {
+    "id": "eks-eksony",
+    "type": "single",
+    "topic": "Obróbka mRNA",
+    "prompt": "Które stwierdzenie o eksonach jest prawdziwe?",
+    "options": [
+      "Wszystkie eksony w całości kodują aminokwasy białka",
+      "Eksony są wycinane podczas splicingu",
+      "Eksony występują tylko w genach prokariotów",
+      "Są sekwencjami zachowanymi w dojrzałym mRNA, ale nie wszystkie ich fragmenty kodują aminokwasy"
+    ],
+    "answer": 3,
+    "explanation": "Części eksonów mogą tworzyć niekodujące rejony 5' i 3' UTR mRNA. Pułapka CKE: ekson to nie synonim sekwencji kodującej aminokwasy."
+  },
+  {
+    "id": "eks-czapeczka",
+    "type": "single",
+    "topic": "Obróbka mRNA",
+    "prompt": "Czapeczka (kap) na końcu 5' mRNA:",
+    "options": [
+      "Koduje pierwszy aminokwas białka",
+      "Chroni mRNA przed degradacją i ułatwia jego rozpoznanie przez rybosom",
+      "Jest ogonem złożonym z nukleotydów adeninowych",
+      "Łączy mRNA z nicią matrycową DNA"
+    ],
+    "answer": 1,
+    "explanation": "Czapeczka to zmodyfikowany nukleotyd guaninowy dołączany do końca 5' pre-mRNA; chroni cząsteczkę i bierze udział w inicjacji translacji. Ogon poli-A znajduje się na końcu 3'."
+  },
+  {
+    "id": "eks-ogon-poli-a",
+    "type": "single",
+    "topic": "Obróbka mRNA",
+    "prompt": "Ogon poli-A mRNA:",
+    "options": [
+      "Jest dołączany do końca 3' pre-mRNA po transkrypcji i zwiększa stabilność mRNA oraz ułatwia jego eksport z jądra",
+      "Jest przepisywany z długiego ciągu tymin w genie i koduje lizyny na końcu białka",
+      "Znajduje się na końcu 5' i chroni mRNA przed rybosomami",
+      "Powstaje w wyniku splicingu intronów"
+    ],
+    "answer": 0,
+    "explanation": "Ogon poli-A jest syntetyzowany enzymatycznie na końcu 3' cząsteczki, a nie przepisywany z DNA. Pułapka CKE: ogon poli-A nie koduje aminokwasów."
+  },
+  {
+    "id": "eks-splicing-alternatywny",
+    "type": "single",
+    "topic": "Obróbka mRNA",
+    "prompt": "Dzięki alternatywnemu splicingowi:",
+    "options": [
+      "Jeden kodon może kodować kilka różnych aminokwasów",
+      "Z jednego genu mogą powstać różne cząsteczki mRNA i różne białka",
+      "Introny zamieniają się w eksony w dojrzałym mRNA",
+      "Bakterie mogą usuwać introny ze swoich genów"
+    ],
+    "answer": 1,
+    "explanation": "Różne kombinacje eksonów łączonych w dojrzałe mRNA dają odmienne białka, co zwiększa różnorodność proteomu bez zwiększania liczby genów."
+  },
+  {
+    "id": "eks-liczba-aminokwasow",
+    "type": "single",
+    "topic": "Kod genetyczny",
+    "prompt": "Fragment mRNA od kodonu start do kodonu stop włącznie ma długość 99 nukleotydów. Ile aminokwasów będzie zawierać powstały polipeptyd?",
+    "options": [
+      "33",
+      "32",
+      "99",
+      "30"
+    ],
+    "answer": 1,
+    "explanation": "99 nukleotydów to 33 kodony, ale kodon stop nie koduje aminokwasa, więc polipeptyd ma 32 aminokwasy. Pułapka CKE: zapominanie o odjęciu kodonu stop."
+  },
+  {
+    "id": "eks-kod-zdegenerowany",
+    "type": "single",
+    "topic": "Kod genetyczny",
+    "prompt": "Kod genetyczny jest zdegenerowany, co oznacza, że:",
+    "options": [
+      "Jeden kodon może kodować kilka różnych aminokwasów",
+      "Kodony są czytane bez przerw między nimi",
+      "Te same kodony występują u wszystkich organizmów",
+      "Większość aminokwasów jest kodowana przez więcej niż jeden kodon"
+    ],
+    "answer": 3,
+    "explanation": "Degeneracja kodu sprawia, że niektóre mutacje punktowe nie zmieniają aminokwasa. Wyjątkami są metionina i tryptofan, kodowane przez jeden kodon."
+  },
+  {
+    "id": "eks-kod-jednoznaczny",
+    "type": "single",
+    "topic": "Kod genetyczny",
+    "prompt": "Jednoznaczność kodu genetycznego oznacza, że:",
+    "options": [
+      "Każdy aminokwas jest określany tylko przez jeden kodon",
+      "Kod genetyczny jest taki sam u wszystkich organizmów",
+      "Każdy kodon określa tylko jeden aminokwas (albo sygnał stop)",
+      "Między kodonami nie ma żadnych przerw"
+    ],
+    "answer": 2,
+    "explanation": "Pułapka CKE: jednoznaczny nie znaczy, że aminokwas ma jeden kodon – większość aminokwasów ma ich kilka (kod jest zdegenerowany), ale jeden kodon nigdy nie koduje dwóch różnych aminokwasów."
+  },
+  {
+    "id": "eks-kod-bezprzecinkowy",
+    "type": "single",
+    "topic": "Kod genetyczny",
+    "prompt": "Bezprzecinkowość kodu genetycznego oznacza, że:",
+    "options": [
+      "Kodony mogą się na siebie nakładać, więc jeden nukleotyd należy do kilku kodonów",
+      "Między genami nie ma sekwencji niekodujących",
+      "Kodony nie zawierają uracylu",
+      "Kodony są odczytywane kolejno, bez przerw i bez nakładania się na siebie, w ustalonej ramce odczytu"
+    ],
+    "answer": 3,
+    "explanation": "Brak „przecinków” między kodonami sprawia, że wstawienie lub usunięcie jednego nukleotydu przesuwa ramkę odczytu i zmienia wszystkie dalsze kodony."
+  },
+  {
+    "id": "eks-kod-uniwersalny",
+    "type": "single",
+    "topic": "Kod genetyczny",
+    "prompt": "Uniwersalność kodu genetycznego umożliwia:",
+    "options": [
+      "Przepisywanie białka z powrotem na DNA w każdej komórce",
+      "Ekspresję genu człowieka w komórce bakteryjnej, bo te same kodony oznaczają te same aminokwasy",
+      "Odczytywanie kodonów w dowolnej kolejności",
+      "Powstawanie różnych aminokwasów z tego samego kodonu w różnych tkankach"
+    ],
+    "answer": 1,
+    "explanation": "Kod genetyczny jest niemal identyczny u wszystkich organizmów (nieliczne wyjątki dotyczą m.in. mitochondriów), co wykorzystuje inżynieria genetyczna."
+  },
+  {
+    "id": "eks-kodon-start",
+    "type": "single",
+    "topic": "Translacja",
+    "prompt": "Kodonem start jest zwykle:",
+    "options": [
+      "UAA, kodujący metioninę",
+      "AUG, niekodujący żadnego aminokwasa",
+      "UGG, kodujący tryptofan",
+      "AUG, kodujący metioninę"
+    ],
+    "answer": 3,
+    "explanation": "Translacja rozpoczyna się od kodonu AUG, więc pierwszym aminokwasem polipeptydu jest metionina (u prokariotów formylometionina)."
+  },
+  {
+    "id": "eks-kodony-stop",
+    "type": "single",
+    "topic": "Translacja",
+    "prompt": "Kodony UAA, UAG i UGA:",
+    "options": [
+      "Kodują metioninę i rozpoczynają translację",
+      "Są rozpoznawane przez specjalne cząsteczki tRNA przenoszące glicynę",
+      "Występują tylko w intronach",
+      "Nie kodują aminokwasów – po ich rozpoznaniu przez czynnik uwalniający translacja się kończy"
+    ],
+    "answer": 3,
+    "explanation": "Dla kodonów stop nie ma komplementarnych tRNA; w miejscu A rybosomu wiąże się czynnik uwalniający, który powoduje odłączenie polipeptydu."
+  },
+  {
+    "id": "eks-trna",
+    "type": "single",
+    "topic": "Translacja",
+    "prompt": "Cząsteczka tRNA:",
+    "options": [
+      "Ma kodon komplementarny do antykodonu mRNA i przenosi nukleotydy",
+      "Przenosi aminokwas przyłączony do antykodonu",
+      "Ma antykodon komplementarny do kodonu mRNA i przenosi aminokwas przyłączony do jej końca 3'",
+      "Jest zbudowana z DNA i występuje tylko w jądrze komórkowym"
+    ],
+    "answer": 2,
+    "explanation": "Specyficzność tRNA zapewniają: antykodon rozpoznający kodon oraz syntetaza aminoacylo-tRNA przyłączająca właściwy aminokwas do końca 3' (CCA)."
+  },
+  {
+    "id": "eks-rybosom",
+    "type": "single",
+    "topic": "Translacja",
+    "prompt": "Wiązanie peptydowe między aminokwasami w rybosomie jest katalizowane przez:",
+    "options": [
+      "Cząsteczkę rRNA dużej podjednostki rybosomu (rybozym)",
+      "Białko enzymatyczne polimerazy RNA",
+      "Cząsteczkę tRNA znajdującą się w miejscu E",
+      "Czynnik uwalniający"
+    ],
+    "answer": 0,
+    "explanation": "Rybosom jest rybozymem – katalizatorem jest rRNA, a białka rybosomowe pełnią głównie funkcje strukturalne."
+  },
+  {
+    "id": "eks-polisom",
+    "type": "single",
+    "topic": "Translacja",
+    "prompt": "Polisom (polirybosom) to:",
+    "options": [
+      "Wiele cząsteczek mRNA tłumaczonych przez jeden rybosom w tym samym czasie",
+      "Zespół genów kodujących jedno białko",
+      "Wiele rybosomów jednocześnie tłumaczących tę samą cząsteczkę mRNA",
+      "Rybosom zbudowany z wielu małych podjednostek"
+    ],
+    "answer": 2,
+    "explanation": "Dzięki polisomom z jednej cząsteczki mRNA powstaje jednocześnie wiele kopii białka, co przyspiesza syntezę."
+  },
+  {
+    "id": "eks-sekwencja-mrna",
+    "type": "single",
+    "topic": "Transkrypcja",
+    "prompt": "Nić matrycowa DNA ma sekwencję 3'-TAC GGA TTT-5'. Sekwencja powstałego mRNA to:",
+    "options": [
+      "5'-UAC GGA UUU-3'",
+      "3'-AUG CCU AAA-5'",
+      "5'-ATG CCT AAA-3'",
+      "5'-AUG CCU AAA-3'"
+    ],
+    "answer": 3,
+    "explanation": "mRNA jest komplementarne do nici matrycowej i syntetyzowane w kierunku 5'→3', a zamiast tyminy zawiera uracyl. Pułapka CKE: kierunki końców 5' i 3' trzeba zapisać poprawnie."
+  },
+  {
+    "id": "eks-antykodon",
+    "type": "single",
+    "topic": "Translacja",
+    "prompt": "Kodon mRNA ma sekwencję 5'-GAA-3'. Antykodon komplementarnego tRNA, zapisany w kierunku 5'→3', to:",
+    "options": [
+      "5'-CUU-3'",
+      "5'-GAA-3'",
+      "5'-UUC-3'",
+      "5'-CTT-3'"
+    ],
+    "answer": 2,
+    "explanation": "Antykodon jest komplementarny i antyrównoległy do kodonu: naprzeciw 5'-GAA-3' znajduje się 3'-CUU-5', czyli zapisany 5'→3' jako UUC. Pułapka CKE: kolejność zasad antykodonu zależy od kierunku zapisu."
+  },
+  {
+    "id": "eks-operon-sklad",
+    "type": "single",
+    "topic": "Regulacja ekspresji",
+    "prompt": "Operon laktozowy bakterii E. coli składa się z:",
+    "options": [
+      "Promotora, intronów i eksonów kodujących enzymy rozkładu laktozy",
+      "Promotora, operatora i genów struktury kodujących enzymy rozkładu laktozy",
+      "Genów struktury oraz ogona poli-A",
+      "Operatora i cząsteczek tRNA przenoszących laktozę"
+    ],
+    "answer": 1,
+    "explanation": "Gen regulatorowy lacI leży poza operonem i ma własny promotor; koduje białko represorowe. U prokariotów nie ma intronów ani obróbki mRNA jak u eukariotów."
+  },
+  {
+    "id": "eks-operon-brak-laktozy",
+    "type": "single",
+    "topic": "Regulacja ekspresji",
+    "prompt": "Gdy w środowisku bakterii E. coli nie ma laktozy:",
+    "options": [
+      "Aktywny represor wiąże się z operatorem i blokuje transkrypcję genów operonu laktozowego",
+      "Represor wiąże się z laktozą i aktywuje polimerazę RNA",
+      "Polimeraza RNA wiąże się z operatorem i rozpoczyna transkrypcję",
+      "Geny struktury są wycinane z DNA bakterii"
+    ],
+    "answer": 0,
+    "explanation": "Bez laktozy produkcja enzymów jej rozkładu byłaby marnotrawstwem energii, więc operon jest wyłączony przez represor."
+  },
+  {
+    "id": "eks-operon-laktoza",
+    "type": "single",
+    "topic": "Regulacja ekspresji",
+    "prompt": "Po pojawieniu się laktozy w środowisku E. coli transkrypcja operonu laktozowego rusza, ponieważ:",
+    "options": [
+      "Laktoza wiąże się bezpośrednio z operatorem i przyciąga polimerazę RNA",
+      "Laktoza niszczy gen regulatorowy lacI",
+      "Allolaktoza (pochodna laktozy) wiąże się z represorem, zmienia jego kształt i powoduje jego odłączenie od operatora",
+      "Represor zaczyna kodować enzymy rozkładu laktozy"
+    ],
+    "answer": 2,
+    "explanation": "Induktorem operonu jest allolaktoza, która inaktywuje represor. Pułapka CKE: laktoza nie wiąże się z DNA, tylko z białkiem represorowym."
+  },
+  {
+    "id": "eks-operon-glukoza",
+    "type": "single",
+    "topic": "Regulacja ekspresji",
+    "prompt": "Bakteria E. coli rośnie w środowisku zawierającym jednocześnie glukozę i laktozę. Transkrypcja operonu laktozowego będzie:",
+    "options": [
+      "Słaba, bo przy obecności glukozy stężenie cAMP jest niskie i kompleks CAP–cAMP nie aktywuje promotora",
+      "Bardzo silna, bo laktoza i glukoza wzajemnie wzmacniają transkrypcję",
+      "Całkowicie zablokowana przez represor związany z operatorem",
+      "Silna, bo glukoza inaktywuje represor"
+    ],
+    "answer": 0,
+    "explanation": "Bakteria najpierw zużywa glukozę, „łatwiejsze” źródło energii. Dopiero po jej wyczerpaniu rośnie stężenie cAMP i operon laktozowy jest w pełni włączany."
+  },
+  {
+    "id": "eks-enhancer",
+    "type": "single",
+    "topic": "Regulacja ekspresji",
+    "prompt": "Sekwencje wzmacniające (enhancery) u eukariotów:",
+    "options": [
+      "Mogą leżeć daleko od promotora, a wiążące się z nimi czynniki transkrypcyjne aktywują transkrypcję dzięki zapętleniu DNA",
+      "Muszą leżeć tuż przed kodonem start i kodują aktywatory",
+      "Są fragmentami mRNA wzmacniającymi translację",
+      "Występują tylko w operonach bakteryjnych"
+    ],
+    "answer": 0,
+    "explanation": "Zapętlenie DNA zbliża enhancer z związanymi aktywatorami do kompleksu inicjacji transkrypcji przy promotorze."
+  },
+  {
+    "id": "eks-chromatyna",
+    "type": "single",
+    "topic": "Regulacja ekspresji",
+    "prompt": "Która para modyfikacji poprawnie opisuje ich wpływ na ekspresję genów u eukariotów?",
+    "options": [
+      "Acetylacja histonów zagęszcza chromatynę i blokuje transkrypcję, a metylacja promotora aktywuje gen",
+      "Obie modyfikacje zmieniają sekwencję zasad w DNA",
+      "Acetylacja histonów rozluźnia chromatynę i ułatwia transkrypcję, a metylacja promotora zwykle wycisza gen",
+      "Obie modyfikacje zachodzą wyłącznie w cytoplazmie"
+    ],
+    "answer": 2,
+    "explanation": "Modyfikacje epigenetyczne nie zmieniają sekwencji DNA, lecz dostępność genów dla aparatu transkrypcyjnego. Geny w silnie skondensowanej heterochromatynie są zwykle nieaktywne."
+  },
+  {
+    "id": "eks-mutacja-cicha",
+    "type": "single",
+    "topic": "Mutacje genowe",
+    "prompt": "Mutacja synonimiczna (cicha) to substytucja, która:",
+    "options": [
+      "Zamienia kodon aminokwasa na kodon stop",
+      "Zmienia kodon na inny kodon tego samego aminokwasa, więc sekwencja białka się nie zmienia",
+      "Przesuwa ramkę odczytu całego genu",
+      "Usuwa jeden aminokwas z białka"
+    ],
+    "answer": 1,
+    "explanation": "Mutacje ciche są możliwe dzięki degeneracji kodu genetycznego. Zwykle nie zmieniają białka, choć czasem mogą wpływać np. na splicing."
+  },
+  {
+    "id": "eks-mutacja-nonsensowna",
+    "type": "single",
+    "topic": "Mutacje genowe",
+    "prompt": "Mutacja nonsensowna polega na:",
+    "options": [
+      "Zamianie kodonu aminokwasa na przedwczesny kodon stop, co daje skrócone, zwykle niefunkcjonalne białko",
+      "Zamianie jednego aminokwasa na inny o podobnych właściwościach",
+      "Wstawieniu dodatkowego nukleotydu do sekwencji kodującej",
+      "Zmianie kodonu na kodon tego samego aminokwasa"
+    ],
+    "answer": 0,
+    "explanation": "Pułapka CKE: mutacja nonsensowna (kodon stop) to nie to samo co mutacja zmiany sensu (missense – inny aminokwas) ani mutacja cicha."
+  },
+  {
+    "id": "eks-mutacja-ramka",
+    "type": "single",
+    "topic": "Mutacje genowe",
+    "prompt": "Insercja jednego nukleotydu w sekwencji kodującej genu najczęściej powoduje:",
+    "options": [
+      "Dodanie dokładnie jednego aminokwasa bez wpływu na pozostałe",
+      "Przesunięcie ramki odczytu i zmianę wszystkich kolejnych aminokwasów, często z przedwczesnym kodonem stop",
+      "Usunięcie jednego aminokwasa z białka",
+      "Brak jakichkolwiek zmian, bo kod jest zdegenerowany"
+    ],
+    "answer": 1,
+    "explanation": "Kod jest trójkowy i bezprzecinkowy, więc wstawienie 1 nukleotydu zmienia podział na kodony od miejsca mutacji. Dopiero insercja 3 nukleotydów dodaje jeden aminokwas bez przesunięcia ramki."
+  },
+  {
+    "id": "eks-transkrypcja-tf",
+    "type": "true-false",
+    "topic": "Transkrypcja",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących transkrypcji i translacji.",
+    "statements": [
+      {
+        "text": "U eukariotów transkrypcja zachodzi w jądrze komórkowym, a translacja w cytoplazmie.",
+        "answer": true
+      },
+      {
+        "text": "U prokariotów translacja może rozpocząć się jeszcze przed zakończeniem transkrypcji tej samej cząsteczki mRNA.",
+        "answer": true
+      },
+      {
+        "text": "Polimeraza RNA do rozpoczęcia syntezy wymaga startera z wolną grupą 3'-OH, tak jak polimeraza DNA.",
+        "answer": false
+      }
+    ],
+    "explanation": "U prokariotów brak jądra pozwala na sprzężenie transkrypcji z translacją. Polimeraza RNA w odróżnieniu od polimerazy DNA nie potrzebuje startera."
+  },
+  {
+    "id": "eks-obrobka-tf",
+    "type": "true-false",
+    "topic": "Obróbka mRNA",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących obróbki mRNA u eukariotów.",
+    "statements": [
+      {
+        "text": "Introny są usuwane z pre-mRNA w jądrze komórkowym.",
+        "answer": true
+      },
+      {
+        "text": "Dojrzałe mRNA zawiera introny, które są pomijane przez rybosom.",
+        "answer": false
+      },
+      {
+        "text": "Czapeczka i ogon poli-A chronią mRNA przed degradacją.",
+        "answer": true
+      }
+    ],
+    "explanation": "Rybosom tłumaczy już dojrzałe mRNA pozbawione intronów – splicing zachodzi wcześniej, w jądrze."
+  },
+  {
+    "id": "eks-kod-tf",
+    "type": "true-false",
+    "topic": "Kod genetyczny",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących kodu genetycznego.",
+    "statements": [
+      {
+        "text": "Kod genetyczny jest trójkowy: jeden kodon składa się z trzech nukleotydów.",
+        "answer": true
+      },
+      {
+        "text": "Każdy aminokwas jest kodowany przez dokładnie jeden kodon.",
+        "answer": false
+      },
+      {
+        "text": "Kodony stop nie kodują żadnego aminokwasa.",
+        "answer": true
+      }
+    ],
+    "explanation": "Większość aminokwasów ma kilka kodonów (kod zdegenerowany); tylko metionina i tryptofan mają po jednym."
+  },
+  {
+    "id": "eks-translacja-tf",
+    "type": "true-false",
+    "topic": "Translacja",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących translacji.",
+    "statements": [
+      {
+        "text": "Energia do translacji jest dostarczana m.in. przez hydrolizę GTP.",
+        "answer": true
+      },
+      {
+        "text": "Aminokwas jest przyłączany do tRNA przez rybosom.",
+        "answer": false
+      },
+      {
+        "text": "Kolejność aminokwasów w białku jest wyznaczona przez kolejność kodonów w mRNA.",
+        "answer": true
+      }
+    ],
+    "explanation": "Aminokwasy przyłączają do tRNA syntetazy aminoacylo-tRNA w cytoplazmie, jeszcze przed wejściem tRNA do rybosomu."
+  },
+  {
+    "id": "eks-operon-tf",
+    "type": "true-false",
+    "topic": "Regulacja ekspresji",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących operonu laktozowego.",
+    "statements": [
+      {
+        "text": "Geny struktury operonu laktozowego są transkrybowane na jedną wspólną cząsteczkę mRNA.",
+        "answer": true
+      },
+      {
+        "text": "Represor operonu laktozowego jest kodowany przez gen leżący w obrębie operonu, między genami struktury.",
+        "answer": false
+      },
+      {
+        "text": "Operon laktozowy jest przykładem regulacji ekspresji genów u prokariotów.",
+        "answer": true
+      }
+    ],
+    "explanation": "Gen regulatorowy lacI leży poza operonem i ulega ekspresji niezależnie, w niewielkim stopniu przez cały czas."
+  },
+  {
+    "id": "eks-mutacje-tf",
+    "type": "true-false",
+    "topic": "Mutacje genowe",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących mutacji genowych.",
+    "statements": [
+      {
+        "text": "Delecja trzech nukleotydów w sekwencji kodującej usuwa jeden aminokwas i nie przesuwa ramki odczytu.",
+        "answer": true
+      },
+      {
+        "text": "Każda substytucja w sekwencji kodującej zmienia aminokwas w białku.",
+        "answer": false
+      },
+      {
+        "text": "Mutacja w promotorze może zmienić ilość produkowanego białka bez zmiany jego sekwencji aminokwasowej.",
+        "answer": true
+      }
+    ],
+    "explanation": "Substytucja może być cicha dzięki degeneracji kodu. Mutacje w sekwencjach regulatorowych zmieniają poziom ekspresji, a nie budowę białka."
+  }
+]

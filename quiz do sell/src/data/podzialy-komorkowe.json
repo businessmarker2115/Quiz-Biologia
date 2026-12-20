@@ -1,0 +1,572 @@
+[
+  {
+    "answer": 0,
+    "explanation": "Każda nić macierzysta służy jako matryca dla nowej nici komplementarnej. Dzięki temu obie cząsteczki potomne mają identyczną sekwencję nukleotydów.",
+    "id": "pod-replikacja-semikonserwatywna",
+    "options": [
+      "Każda nowa cząsteczka DNA składa się z jednej nici starej i jednej nici nowo zsyntetyzowanej",
+      "Jedna cząsteczka DNA zachowuje obie stare nici, a druga składa się z dwóch nowych",
+      "Nowe nici DNA powstają z fragmentów starych nici połączonych ligazą",
+      "W każdej nowej cząsteczce DNA obie nici są mieszaniną starych i nowych fragmentów"
+    ],
+    "prompt": "Replikacja DNA ma charakter semikonserwatywny, co oznacza, że:",
+    "topic": "Replikacja DNA",
+    "type": "single"
+  },
+  {
+    "answer": 2,
+    "explanation": "Helikaza tworzy widełki replikacyjne, rozdzielając nici DNA. Starter RNA syntetyzuje primaza, fragmenty Okazaki łączy ligaza, a poprawność sprawdza polimeraza DNA.",
+    "id": "pod-replikacja-helikaza",
+    "options": [
+      "Łączy fragmenty Okazaki w ciągłą nić",
+      "Syntetyzuje starter RNA potrzebny polimerazie DNA",
+      "Rozplata podwójną helisę, zrywając wiązania wodorowe między zasadami komplementarnymi",
+      "Sprawdza poprawność nowo wstawionych nukleotydów"
+    ],
+    "prompt": "Jaka jest rola helikazy w replikacji DNA?",
+    "topic": "Replikacja DNA",
+    "type": "single"
+  },
+  {
+    "answer": 0,
+    "explanation": "Nici DNA są antyrównoległe, więc tylko jedna nowa nić może rosnąć ciągle w stronę widełek. Druga powstaje we fragmentach Okazaki, które potem łączy ligaza DNA.",
+    "id": "pod-replikacja-kierunek",
+    "options": [
+      "Jedna nić powstaje w sposób ciągły (nić wiodąca), a druga we fragmentach Okazaki (nić opóźniona)",
+      "Obie nowe nici powstają w sposób ciągły, zgodnie z ruchem widełek replikacyjnych",
+      "Replikacja może zachodzić tylko na jednej nici matrycowej",
+      "Nowe nici są syntetyzowane od końca 3′ do 5′, odwrotnie niż RNA"
+    ],
+    "prompt": "Polimeraza DNA syntetyzuje nową nić wyłącznie w kierunku 5′→3′, dlatego:",
+    "topic": "Replikacja DNA",
+    "type": "single"
+  },
+  {
+    "answer": 1,
+    "explanation": "Primaza syntetyzuje krótki starter RNA, od którego polimeraza DNA kontynuuje syntezę; starter jest potem usuwany i zastępowany DNA. Pułapka CKE: primaza, w odróżnieniu od polimerazy DNA, potrafi zaczynać syntezę bez startera.",
+    "id": "pod-replikacja-starter",
+    "options": [
+      "Starter dostarcza energii potrzebnej polimerazie DNA",
+      "Polimeraza DNA nie potrafi rozpocząć syntezy od zera i może jedynie wydłużać istniejącą nić z wolną grupą 3′-OH",
+      "Starter chroni DNA przed działaniem helikazy",
+      "Starter określa, które geny zostaną powielone"
+    ],
+    "prompt": "Dlaczego do rozpoczęcia syntezy nowej nici DNA potrzebny jest starter (primer) RNA?",
+    "topic": "Replikacja DNA",
+    "type": "single"
+  },
+  {
+    "answer": 3,
+    "explanation": "Ligaza DNA tworzy wiązania fosfodiestrowe między sąsiadującymi fragmentami Okazaki po usunięciu starterów RNA i uzupełnieniu luk przez polimerazę DNA.",
+    "id": "pod-replikacja-ligaza",
+    "options": [
+      "Helikaza",
+      "Primaza",
+      "Polimeraza RNA",
+      "Ligaza DNA"
+    ],
+    "prompt": "Który enzym łączy fragmenty Okazaki w ciągłą nić opóźnioną?",
+    "topic": "Replikacja DNA",
+    "type": "single"
+  },
+  {
+    "answer": 1,
+    "explanation": "Faza S (syntezy) to etap interfazy, w którym ilość DNA w jądrze podwaja się z 2c do 4c. W fazach G1 i G2 komórka rośnie i przygotowuje się odpowiednio do replikacji i do podziału.",
+    "id": "pod-replikacja-faza",
+    "options": [
+      "W fazie G1",
+      "W fazie S interfazy",
+      "W profazie mitozy",
+      "W fazie G2"
+    ],
+    "prompt": "W której fazie cyklu komórkowego zachodzi replikacja DNA?",
+    "topic": "Replikacja DNA",
+    "type": "single"
+  },
+  {
+    "answer": 1,
+    "explanation": "Telomery skracają się przy kolejnych podziałach większości komórek somatycznych, co wiąże się ze starzeniem komórkowym. Enzymem wydłużającym telomery jest telomeraza, aktywna m.in. w komórkach macierzystych i wielu komórkach nowotworowych.",
+    "id": "pod-telomery",
+    "options": [
+      "Miejsca przyczepu włókien wrzeciona podziałowego do chromosomu",
+      "Powtarzalne sekwencje DNA na końcach chromosomów, chroniące je przed skracaniem i łączeniem się ze sobą",
+      "Enzymy wydłużające końce chromosomów w komórkach nowotworowych",
+      "Fragmenty nici opóźnionej powstające podczas replikacji"
+    ],
+    "prompt": "Telomery to:",
+    "topic": "Replikacja DNA",
+    "type": "single"
+  },
+  {
+    "answer": 2,
+    "explanation": "Interfaza obejmuje fazy G1, S i G2, po których następuje podział jądra (mitoza) i podział cytoplazmy (cytokineza). Pułapka CKE: interfaza nie jest „fazą spoczynku” — komórka intensywnie rośnie i replikuje DNA.",
+    "id": "pod-cykl-komorkowy-kolejnosc",
+    "options": [
+      "G1 → G2 → S → mitoza → cytokineza",
+      "S → G1 → G2 → cytokineza → mitoza",
+      "G1 → S → G2 → mitoza → cytokineza",
+      "Mitoza → S → G1 → G2 → cytokineza"
+    ],
+    "prompt": "Która kolejność etapów cyklu komórkowego jest poprawna?",
+    "topic": "Cykl komórkowy",
+    "type": "single"
+  },
+  {
+    "answer": 0,
+    "explanation": "W fazie G0 znajdują się m.in. dojrzałe neurony i komórki mięśniowe. Niektóre komórki, np. hepatocyty, mogą z G0 wrócić do cyklu po odpowiednim sygnale.",
+    "id": "pod-faza-g0",
+    "options": [
+      "Wyszły z cyklu komórkowego i nie dzielą się, pełniąc swoje funkcje, np. neurony",
+      "Przechodzą właśnie replikację DNA",
+      "Są w trakcie podziału mejotycznego",
+      "Zawsze ulegają apoptozie w ciągu kilku godzin"
+    ],
+    "prompt": "Komórki w fazie G0 to komórki, które:",
+    "topic": "Cykl komórkowy",
+    "type": "single"
+  },
+  {
+    "answer": 3,
+    "explanation": "Punkty kontrolne (m.in. w G1, przed mitozą i w metafazie) zapobiegają przekazywaniu uszkodzonego DNA komórkom potomnym. Ich awaria sprzyja powstawaniu nowotworów.",
+    "id": "pod-punkty-kontrolne",
+    "options": [
+      "Przyspieszają podział, gdy komórka ma dużo składników odżywczych",
+      "Decydują o kształcie komórki po podziale",
+      "Wytwarzają ATP potrzebne do podziału",
+      "Sprawdzają m.in. integralność DNA i prawidłowe przyłączenie chromosomów do wrzeciona, zatrzymując cykl w razie błędów"
+    ],
+    "prompt": "Jaka jest rola punktów kontrolnych cyklu komórkowego?",
+    "topic": "Cykl komórkowy",
+    "type": "single"
+  },
+  {
+    "answer": 1,
+    "explanation": "Stężenie cyklin zmienia się cyklicznie, a po połączeniu z kinazami CDK aktywują one białka potrzebne do przejścia do kolejnej fazy, np. rozpoczęcia mitozy.",
+    "id": "pod-cykliny-cdk",
+    "options": [
+      "Hormony tarczycy działające bezpośrednio na chromosomy",
+      "Kompleksy cyklin i kinaz zależnych od cyklin (CDK)",
+      "Zmiany stężenia glukozy w cytozolu",
+      "Ruchy chromosomów wywołane przez wrzeciono podziałowe"
+    ],
+    "prompt": "Przechodzenie komórki przez kolejne fazy cyklu jest sterowane głównie przez:",
+    "topic": "Cykl komórkowy",
+    "type": "single"
+  },
+  {
+    "answer": 2,
+    "explanation": "W profazie chromosomy stają się widoczne dzięki kondensacji chromatyny. Ustawienie w płaszczyźnie równikowej to metafaza, rozdzielenie chromatyd to anafaza, a odtworzenie otoczki jądrowej to telofaza.",
+    "id": "pod-mitoza-profaza",
+    "options": [
+      "Chromatydy siostrzane rozdzielają się i wędrują do przeciwległych biegunów komórki",
+      "Chromosomy ustawiają się w płaszczyźnie równikowej komórki",
+      "Chromatyna ulega kondensacji w widoczne chromosomy, a wrzeciono podziałowe zaczyna się formować",
+      "Odtwarza się otoczka jądrowa wokół rozdzielonych zestawów chromosomów"
+    ],
+    "prompt": "Które zdarzenie zachodzi w profazie mitozy?",
+    "topic": "Mitoza",
+    "type": "single"
+  },
+  {
+    "answer": 0,
+    "explanation": "Płytka metafazowa umożliwia równy podział chromatyd siostrzanych w anafazie. Crossing-over zachodzi tylko w profazie I mejozy, a rozdzielanie chromosomów homologicznych w anafazie I mejozy.",
+    "id": "pod-mitoza-metafaza",
+    "options": [
+      "Ustawiają się w płaszczyźnie równikowej komórki, przyłączone włóknami wrzeciona do kinetochorów",
+      "Rozdzielają się na chromosomy homologiczne wędrujące do biegunów",
+      "Ulegają dekondensacji i tworzą chromatynę",
+      "Wymieniają odcinki w procesie crossing-over"
+    ],
+    "prompt": "W metafazie mitozy chromosomy:",
+    "topic": "Mitoza",
+    "type": "single"
+  },
+  {
+    "answer": 0,
+    "explanation": "Po rozdzieleniu każda chromatydy staje się chromosomem potomnym, więc przejściowo komórka ma podwojoną liczbę chromosomów. Pułapka CKE: w anafazie mitozy rozdzielają się chromatydy siostrzane, a w anafazie I mejozy — chromosomy homologiczne.",
+    "id": "pod-mitoza-anafaza",
+    "options": [
+      "Chromatydy siostrzane rozdzielają się, stają się samodzielnymi chromosomami i wędrują do przeciwległych biegunów",
+      "Chromosomy homologiczne rozdzielają się i wędrują do biegunów komórki",
+      "Powstaje płytka komórkowa dzieląca komórkę roślinną",
+      "Chromatyna kondensuje w chromosomy"
+    ],
+    "prompt": "Co dzieje się w anafazie mitozy?",
+    "topic": "Mitoza",
+    "type": "single"
+  },
+  {
+    "answer": 2,
+    "explanation": "Sztywna ściana komórkowa uniemożliwia zaciskanie bruzdy, dlatego komórka roślinna buduje od środka nową ścianę. W komórkach zwierzęcych bruzda podziałowa powstaje dzięki kurczeniu pierścienia z aktyny i miozyny.",
+    "id": "pod-cytokineza",
+    "options": [
+      "W komórkach roślinnych nie dochodzi do podziału cytoplazmy",
+      "W komórkach zwierzęcych powstaje płytka komórkowa, a w roślinnych bruzda podziałowa",
+      "W komórkach roślinnych powstaje fragmoplast i płytka komórkowa, a w zwierzęcych bruzda podziałowa zaciskana pierścieniem aktynowo-miozynowym",
+      "W komórkach roślinnych cytokineza zachodzi przed mitozą"
+    ],
+    "prompt": "Czym różni się cytokineza komórek roślinnych od cytokinezy komórek zwierzęcych?",
+    "topic": "Mitoza",
+    "type": "single"
+  },
+  {
+    "answer": 3,
+    "explanation": "Gamety powstają w wyniku mejozy, która redukuje liczbę chromosomów o połowę. Mitoza zachowuje liczbę chromosomów i daje komórki potomne genetycznie identyczne z macierzystą.",
+    "id": "pod-mitoza-znaczenie",
+    "options": [
+      "Wzrost organizmu wielokomórkowego",
+      "Regeneracja tkanek i gojenie ran",
+      "Rozmnażanie bezpłciowe organizmów jednokomórkowych",
+      "Wytwarzanie gamet o zredukowanej liczbie chromosomów"
+    ],
+    "prompt": "Która funkcja NIE jest związana z mitozą?",
+    "topic": "Mitoza",
+    "type": "single"
+  },
+  {
+    "answer": 0,
+    "explanation": "Crossing-over zachodzi w profazie I mejozy, gdy chromosomy homologiczne tworzą biwalenty; miejsca wymian widać jako chiazmy. Powstają nowe kombinacje alleli na chromosomach, co zwiększa różnorodność gamet.",
+    "id": "pod-mejoza-crossing-over",
+    "options": [
+      "Wymianie odpowiadających sobie odcinków między chromatydami niesiostrzanymi chromosomów homologicznych w profazie I mejozy",
+      "Wymianie odcinków między chromatydami siostrzanymi w metafazie mitozy",
+      "Losowym ustawianiu się chromosomów w płaszczyźnie równikowej",
+      "Łączeniu się chromosomów homologicznych w pary podczas zapłodnienia"
+    ],
+    "prompt": "Crossing-over polega na:",
+    "topic": "Mejoza",
+    "type": "single"
+  },
+  {
+    "answer": 1,
+    "explanation": "Losowe ustawienie biwalentów w metafazie I sprawia, że gameta otrzymuje losową mieszankę chromosomów pochodzenia matczynego i ojcowskiego. U człowieka daje to 2²³ możliwych kombinacji samych chromosomów.",
+    "id": "pod-mejoza-niezalezna-segregacja",
+    "options": [
+      "Każdy chromosom dzieli się niezależnie od pozostałych na chromatydy",
+      "Ustawienie każdej pary chromosomów homologicznych w metafazie I jest losowe i niezależne od innych par",
+      "Chromosomy homologiczne nigdy nie występują w tej samej komórce",
+      "Geny na tym samym chromosomie dziedziczą się niezależnie od siebie"
+    ],
+    "prompt": "Niezależna segregacja chromosomów homologicznych oznacza, że:",
+    "topic": "Mejoza",
+    "type": "single"
+  },
+  {
+    "answer": 2,
+    "explanation": "Pierwszy podział mejotyczny jest redukcyjny: rozdzielają się chromosomy homologiczne, więc komórki potomne mają haploidalną liczbę chromosomów, ale każdy chromosom ma jeszcze dwie chromatydy (ilość DNA 2c).",
+    "id": "pod-mejoza-anafaza-I",
+    "options": [
+      "Chromatydy siostrzane rozdzielone w centromerach",
+      "Pojedyncze geny chromosomów homologicznych",
+      "Chromosomy homologiczne, z których każdy składa się nadal z dwóch chromatyd siostrzanych",
+      "Całe jądra komórkowe komórek potomnych"
+    ],
+    "prompt": "W anafazie I mejozy do przeciwległych biegunów komórki wędrują:",
+    "topic": "Mejoza",
+    "type": "single"
+  },
+  {
+    "answer": 3,
+    "explanation": "Między mejozą I a II nie ma fazy S, więc DNA nie jest replikowane ponownie. W anafazie II rozdzielają się chromatydy siostrzane, jak w mitozie.",
+    "id": "pod-mejoza-II",
+    "options": [
+      "Zachodzi w nim crossing-over między chromosomami homologicznymi",
+      "Poprzedza go replikacja DNA w fazie S",
+      "Liczba chromosomów ulega w nim ponownej redukcji o połowę",
+      "Rozdzielają się w nim chromatydy siostrzane, a liczba chromosomów w komórkach potomnych się nie zmienia"
+    ],
+    "prompt": "Drugi podział mejotyczny przypomina mitozę, ponieważ:",
+    "topic": "Mejoza",
+    "type": "single"
+  },
+  {
+    "answer": 3,
+    "explanation": "Dwa kolejne podziały przy jednej replikacji DNA dają cztery komórki haploidalne. Różnią się one genetycznie wskutek crossing-over i niezależnej segregacji chromosomów.",
+    "id": "pod-mejoza-produkty",
+    "options": [
+      "Dwie komórki diploidalne genetycznie identyczne",
+      "Cztery komórki diploidalne różniące się genetycznie",
+      "Dwie komórki haploidalne genetycznie identyczne",
+      "Cztery komórki haploidalne, zwykle różniące się genetycznie"
+    ],
+    "prompt": "Z jednej diploidalnej komórki macierzystej w wyniku mejozy powstają:",
+    "topic": "Mejoza",
+    "type": "single"
+  },
+  {
+    "answer": 0,
+    "explanation": "Mitoza zachowuje liczbę chromosomów i tożsamość genetyczną komórek. Mejoza redukuje liczbę chromosomów o połowę i wytwarza zróżnicowane genetycznie gamety lub zarodniki.",
+    "id": "pod-porownanie-mitoza-mejoza",
+    "options": [
+      "Mitoza: jeden podział, komórki potomne diploidalne; mejoza: dwa podziały, komórki potomne haploidalne",
+      "Mitoza: dwa podziały, komórki potomne haploidalne; mejoza: jeden podział, komórki potomne diploidalne",
+      "W obu procesach zachodzi crossing-over i powstają komórki haploidalne",
+      "W obu procesach komórki potomne są genetycznie identyczne z macierzystą"
+    ],
+    "prompt": "Które porównanie mitozy i mejozy jest poprawne?",
+    "topic": "Porównanie mitozy i mejozy",
+    "type": "single"
+  },
+  {
+    "answer": 2,
+    "explanation": "Replikacja podwaja ilość DNA (2c → 4c) i liczbę chromatyd, ale liczba chromosomów liczona po centromerach pozostaje 46. Pułapka CKE: podwojenie DNA nie oznacza podwojenia liczby chromosomów.",
+    "id": "pod-liczby-chromosomow-czlowiek",
+    "options": [
+      "92 chromosomy i 4c DNA",
+      "46 chromosomów i 2c DNA",
+      "46 chromosomów i 4c DNA",
+      "23 chromosomy i 2c DNA"
+    ],
+    "prompt": "Komórka somatyczna człowieka w fazie G1 ma 46 chromosomów. Ile chromosomów i ile DNA (w jednostkach c) ma komórka po zakończeniu fazy S, przed podziałem?",
+    "topic": "Liczby chromosomów i DNA",
+    "type": "single"
+  },
+  {
+    "answer": 1,
+    "explanation": "Po mejozie I liczba chromosomów jest haploidalna (n = 23), ale każdy chromosom składa się z dwóch chromatyd siostrzanych, więc ilość DNA wynosi 2c. Dopiero po mejozie II komórka ma n i 1c.",
+    "id": "pod-liczby-po-mejozie-I",
+    "options": [
+      "46 chromosomów i 4c DNA",
+      "23 chromosomy, każdy z dwóch chromatyd, i 2c DNA",
+      "23 chromosomy jednochromatydowe i 1c DNA",
+      "46 chromosomów jednochromatydowych i 2c DNA"
+    ],
+    "prompt": "Komórka człowieka po pierwszym podziale mejotycznym ma:",
+    "topic": "Liczby chromosomów i DNA",
+    "type": "single"
+  },
+  {
+    "answer": 3,
+    "explanation": "Mikrotubule wrzeciona przyczepione do kinetochorów ustawiają chromosomy w metafazie i ciągną chromatydy do biegunów w anafazie. Punktem kontrolnym metafazy jest sprawdzenie przyłączenia wszystkich kinetochorów.",
+    "id": "pod-centromer-kinetochor",
+    "options": [
+      "Łączy chromosomy homologiczne w biwalent",
+      "Syntetyzuje włókna wrzeciona podziałowego",
+      "Przechowuje informację genetyczną komórki",
+      "Powstaje w okolicy centromeru i jest miejscem przyczepu mikrotubul wrzeciona podziałowego"
+    ],
+    "prompt": "Kinetochor to struktura, która:",
+    "topic": "Mitoza",
+    "type": "single"
+  },
+  {
+    "answer": 1,
+    "explanation": "W apoptozie komórka kurczy się, chromatyna ulega kondensacji, a ciałka apoptotyczne są fagocytowane. Nekroza to niekontrolowana śmierć, np. po urazie lub niedokrwieniu, zwykle z odczynem zapalnym.",
+    "id": "pod-apoptoza",
+    "options": [
+      "Zawsze jest wywołana urazem mechanicznym komórki",
+      "Jest programowaną, kontrolowaną śmiercią komórki, a jej fragmenty są usuwane bez wywoływania stanu zapalnego",
+      "Prowadzi do pęcznienia i rozerwania komórki oraz zapalenia tkanek",
+      "Zachodzi wyłącznie w komórkach nowotworowych"
+    ],
+    "prompt": "Apoptoza różni się od martwicy (nekrozy) tym, że:",
+    "topic": "Apoptoza",
+    "type": "single"
+  },
+  {
+    "answer": 0,
+    "explanation": "Apoptoza kształtuje narządy w rozwoju zarodkowym, usuwa zbędne lub uszkodzone komórki i pomaga utrzymać stałą liczbę komórek w tkankach. Jej zaburzenie może sprzyjać nowotworzeniu.",
+    "id": "pod-apoptoza-znaczenie",
+    "options": [
+      "Usuwanie błony między palcami zarodka, dzięki czemu palce stają się rozdzielone",
+      "Podział komórek macierzystych szpiku kostnego",
+      "Replikacja DNA przed podziałem komórki",
+      "Wytwarzanie przeciwciał przez limfocyty B"
+    ],
+    "prompt": "Który przykład najlepiej ilustruje znaczenie apoptozy w rozwoju organizmu?",
+    "topic": "Apoptoza",
+    "type": "single"
+  },
+  {
+    "answer": 1,
+    "explanation": "Protoonkogeny prawidłowo regulują wzrost i podziały komórki. Ich mutacje aktywujące (onkogeny) działają jak „zablokowany pedał gazu”, a utrata genów supresorowych — jak awaria hamulców.",
+    "id": "pod-nowotwory-onkogeny",
+    "options": [
+      "W zdrowych komórkach hamują podziały i naprawiają DNA",
+      "Po mutacji zamieniają się w onkogeny i mogą nadmiernie stymulować podziały komórkowe",
+      "Występują wyłącznie w komórkach nowotworowych",
+      "Odpowiadają za wytwarzanie telomerazy w komórkach somatycznych"
+    ],
+    "prompt": "Protoonkogeny to geny, które:",
+    "topic": "Nowotwory",
+    "type": "single"
+  },
+  {
+    "answer": 2,
+    "explanation": "p53 jest genem supresorowym, nazywanym „strażnikiem genomu”. Jego mutacje należą do najczęstszych w nowotworach człowieka i pozwalają komórkom z uszkodzonym DNA dalej się dzielić.",
+    "id": "pod-nowotwory-p53",
+    "options": [
+      "Przyspiesza wejście komórki w mitozę, aby szybciej naprawić DNA",
+      "Zamienia uszkodzone komórki w komórki macierzyste",
+      "Zatrzymuje cykl komórkowy w celu naprawy DNA, a przy rozległych uszkodzeniach kieruje komórkę na drogę apoptozy",
+      "Wydłuża telomery, umożliwiając komórce nieograniczone podziały"
+    ],
+    "prompt": "Gen TP53 koduje białko p53, które w komórce z uszkodzonym DNA:",
+    "topic": "Nowotwory",
+    "type": "single"
+  },
+  {
+    "answer": 3,
+    "explanation": "Komórki nowotworu złośliwego tracą m.in. hamowanie kontaktowe, mogą stymulować powstawanie naczyń krwionośnych (angiogeneza) i wędrować do odległych narządów, tworząc przerzuty.",
+    "id": "pod-nowotwory-przerzuty",
+    "options": [
+      "Nowotwór złośliwy rośnie wolniej i jest otoczony torebką",
+      "Nowotwór łagodny daje przerzuty, a złośliwy rośnie tylko miejscowo",
+      "Nowotwór złośliwy powstaje wyłącznie z komórek nabłonkowych",
+      "Nowotwór złośliwy nacieka okoliczne tkanki i może dawać przerzuty drogą krwi lub limfy"
+    ],
+    "prompt": "Czym nowotwór złośliwy różni się od łagodnego?",
+    "topic": "Nowotwory",
+    "type": "single"
+  },
+  {
+    "explanation": "Polimeraza DNA syntetyzuje nić w kierunku 5′→3′, czytając matrycę 3′→5′. Helisę rozplata helikaza, a ligaza łączy fragmenty Okazaki.",
+    "id": "pod-replikacja-tf",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących replikacji DNA.",
+    "statements": [
+      {
+        "answer": true,
+        "text": "Replikacja DNA zachodzi w fazie S interfazy."
+      },
+      {
+        "answer": false,
+        "text": "Polimeraza DNA syntetyzuje nową nić w kierunku 3′→5′."
+      },
+      {
+        "answer": true,
+        "text": "Fragmenty Okazaki powstają na nici opóźnionej."
+      },
+      {
+        "answer": false,
+        "text": "Ligaza DNA rozplata podwójną helisę DNA."
+      }
+    ],
+    "topic": "Replikacja DNA",
+    "type": "true-false"
+  },
+  {
+    "explanation": "W fazie G1 ilość DNA wynosi 2c; podwaja się do 4c dopiero w fazie S. Punkty kontrolne chronią przed przekazywaniem uszkodzonego DNA komórkom potomnym.",
+    "id": "pod-cykl-tf",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących cyklu komórkowego.",
+    "statements": [
+      {
+        "answer": true,
+        "text": "Interfaza obejmuje fazy G1, S i G2."
+      },
+      {
+        "answer": false,
+        "text": "W fazie G1 ilość DNA w jądrze komórkowym wynosi 4c."
+      },
+      {
+        "answer": true,
+        "text": "Komórki nerwowe człowieka znajdują się głównie w fazie G0."
+      },
+      {
+        "answer": true,
+        "text": "Punkty kontrolne cyklu mogą zatrzymać podział komórki z uszkodzonym DNA."
+      }
+    ],
+    "topic": "Cykl komórkowy",
+    "type": "true-false"
+  },
+  {
+    "explanation": "W anafazie mitozy rozdzielają się chromatydy siostrzane. Rozdzielenie chromosomów homologicznych zachodzi w anafazie I mejozy.",
+    "id": "pod-mitoza-tf",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących mitozy.",
+    "statements": [
+      {
+        "answer": true,
+        "text": "W metafazie chromosomy ustawiają się w płaszczyźnie równikowej komórki."
+      },
+      {
+        "answer": false,
+        "text": "W anafazie mitozy rozdzielają się chromosomy homologiczne."
+      },
+      {
+        "answer": true,
+        "text": "Komórki potomne po mitozie mają taką samą liczbę chromosomów jak komórka macierzysta."
+      },
+      {
+        "answer": true,
+        "text": "Cytokineza komórek roślinnych zachodzi z udziałem płytki komórkowej."
+      }
+    ],
+    "topic": "Mitoza",
+    "type": "true-false"
+  },
+  {
+    "explanation": "Między podziałami mejotycznymi nie ma fazy S. Po mejozie I każdy chromosom składa się jeszcze z dwóch chromatyd, więc ilość DNA to 2c.",
+    "id": "pod-mejoza-tf",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących mejozy.",
+    "statements": [
+      {
+        "answer": true,
+        "text": "Crossing-over zachodzi w profazie I mejozy między chromatydami niesiostrzanymi chromosomów homologicznych."
+      },
+      {
+        "answer": false,
+        "text": "Przed drugim podziałem mejotycznym zachodzi replikacja DNA."
+      },
+      {
+        "answer": true,
+        "text": "Niezależna segregacja chromosomów zwiększa różnorodność genetyczną gamet."
+      },
+      {
+        "answer": true,
+        "text": "Po mejozie I komórki mają haploidalną liczbę chromosomów, ale ilość DNA 2c."
+      }
+    ],
+    "topic": "Mejoza",
+    "type": "true-false"
+  },
+  {
+    "explanation": "W fazie G2 komórka ma 46 chromosomów, ale każdy z dwóch chromatyd, czyli 4c DNA. Liczbę chromosomów liczy się po centromerach.",
+    "id": "pod-liczby-tf",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących liczb chromosomów i ilości DNA u człowieka.",
+    "statements": [
+      {
+        "answer": true,
+        "text": "Gameta człowieka zawiera 23 chromosomy i 1c DNA."
+      },
+      {
+        "answer": false,
+        "text": "Komórka somatyczna w fazie G2 zawiera 92 chromosomy."
+      },
+      {
+        "answer": true,
+        "text": "Zygota zawiera 46 chromosomów i 2c DNA."
+      },
+      {
+        "answer": true,
+        "text": "Po mitozie komórki potomne zawierają 2n chromosomów i 2c DNA."
+      }
+    ],
+    "topic": "Liczby chromosomów i DNA",
+    "type": "true-false"
+  },
+  {
+    "explanation": "Komórki nowotworowe tracą hamowanie kontaktowe i dzielą się mimo zetknięcia z sąsiednimi komórkami. Apoptoza usuwa m.in. komórki uszkodzone, chroniąc organizm przed nowotworzeniem.",
+    "id": "pod-apoptoza-nowotwory-tf",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących apoptozy i nowotworów.",
+    "statements": [
+      {
+        "answer": true,
+        "text": "Apoptoza jest programowaną śmiercią komórki zachodzącą bez stanu zapalnego."
+      },
+      {
+        "answer": true,
+        "text": "Mutacje genów supresorowych, np. TP53, mogą sprzyjać powstawaniu nowotworów."
+      },
+      {
+        "answer": false,
+        "text": "Komórki nowotworowe zachowują hamowanie kontaktowe podziałów."
+      },
+      {
+        "answer": true,
+        "text": "Aktywacja telomerazy może umożliwiać komórkom nowotworowym nieograniczoną liczbę podziałów."
+      }
+    ],
+    "topic": "Apoptoza i nowotwory",
+    "type": "true-false"
+  }
+]

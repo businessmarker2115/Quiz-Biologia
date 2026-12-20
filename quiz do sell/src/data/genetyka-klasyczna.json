@@ -1,0 +1,548 @@
+[
+  {
+    "id": "gen-prawo-mendla-1",
+    "type": "single",
+    "topic": "Prawa Mendla",
+    "prompt": "Pierwsze prawo Mendla (prawo czystości gamet) mówi, że:",
+    "options": [
+      "Allele różnych genów zawsze dziedziczą się razem",
+      "Każda gameta zawiera oba allele genu, a rozdzielają się one dopiero w zygocie",
+      "Allele tego samego genu rozdzielają się podczas tworzenia gamet, więc każda gameta zawiera tylko jeden allel z pary",
+      "Cecha dominująca zawsze występuje u wszystkich potomków"
+    ],
+    "answer": 2,
+    "explanation": "Segregacja alleli zachodzi w mejozie (rozdzielenie chromosomów homologicznych). Dlatego heterozygota Aa wytwarza gamety A i a w równych proporcjach."
+  },
+  {
+    "id": "gen-krzyzowka-aa-aa",
+    "type": "single",
+    "topic": "Krzyżówki jednogenowe",
+    "prompt": "W krzyżówce Aa × Aa (pełna dominacja) stosunek fenotypów potomstwa wynosi:",
+    "options": [
+      "1 : 1",
+      "3 : 1 (fenotyp dominujący : fenotyp recesywny)",
+      "1 : 2 : 1",
+      "9 : 3 : 3 : 1"
+    ],
+    "answer": 1,
+    "explanation": "Genotypy potomstwa to 1 AA : 2 Aa : 1 aa, ale AA i Aa mają ten sam fenotyp dominujący. Pułapka CKE: stosunek 1:2:1 dotyczy genotypów, nie fenotypów."
+  },
+  {
+    "id": "gen-krzyzowka-testowa",
+    "type": "single",
+    "topic": "Krzyżówki jednogenowe",
+    "prompt": "Krzyżówka testowa heterozygoty Aa z homozygotą recesywną aa daje potomstwo o fenotypach w stosunku:",
+    "options": [
+      "3 : 1",
+      "1 : 1",
+      "1 : 2 : 1",
+      "100% fenotyp dominujący"
+    ],
+    "answer": 1,
+    "explanation": "Krzyżówkę testową stosuje się, aby ustalić genotyp osobnika o fenotypie dominującym: pojawienie się potomstwa recesywnego dowodzi, że badany osobnik jest heterozygotą."
+  },
+  {
+    "id": "gen-aa-x-aa",
+    "type": "single",
+    "topic": "Krzyżówki jednogenowe",
+    "prompt": "Homozygota dominująca AA krzyżowana jest z heterozygotą Aa. Prawdopodobieństwo urodzenia potomka o fenotypie recesywnym wynosi:",
+    "options": [
+      "25%",
+      "0%",
+      "50%",
+      "75%"
+    ],
+    "answer": 1,
+    "explanation": "Wszystkie potomki otrzymają allel A od homozygoty dominującej, więc żaden nie będzie miał genotypu aa. Połowa potomstwa będzie heterozygotami Aa."
+  },
+  {
+    "id": "gen-prawo-mendla-2",
+    "type": "single",
+    "topic": "Prawa Mendla",
+    "prompt": "Drugie prawo Mendla (niezależnej segregacji) dotyczy genów:",
+    "options": [
+      "Leżących blisko siebie na tym samym chromosomie",
+      "Sprzężonych z chromosomem X",
+      "Leżących na różnych chromosomach (lub daleko od siebie na tym samym chromosomie)",
+      "Kodujących tę samą cechę"
+    ],
+    "answer": 2,
+    "explanation": "Allele genów z różnych chromosomów trafiają do gamet niezależnie, bo chromosomy homologiczne rozdzielają się w mejozie niezależnie od siebie. Geny blisko siebie na jednym chromosomie dziedziczą się głównie razem (sprzężenie)."
+  },
+  {
+    "id": "gen-dwugenowa-9331",
+    "type": "single",
+    "topic": "Krzyżówki dwugenowe",
+    "prompt": "W krzyżówce AaBb × AaBb, przy niezależnym dziedziczeniu genów i pełnej dominacji, stosunek fenotypów potomstwa wynosi:",
+    "options": [
+      "3 : 1",
+      "9 : 3 : 3 : 1",
+      "1 : 1 : 1 : 1",
+      "1 : 2 : 1"
+    ],
+    "answer": 1,
+    "explanation": "Stosunek 9:3:3:1 to połączenie dwóch niezależnych stosunków 3:1. Pojawienie się fenotypów rekombinowanych (3 i 3) świadczy o niezależnej segregacji."
+  },
+  {
+    "id": "gen-dwugenowa-testowa",
+    "type": "single",
+    "topic": "Krzyżówki dwugenowe",
+    "prompt": "W krzyżówce testowej AaBb × aabb (geny dziedziczą się niezależnie) fenotypy potomstwa wystąpią w stosunku:",
+    "options": [
+      "9 : 3 : 3 : 1",
+      "3 : 1",
+      "1 : 2 : 1",
+      "1 : 1 : 1 : 1"
+    ],
+    "answer": 3,
+    "explanation": "Heterozygota wytwarza cztery rodzaje gamet (AB, Ab, aB, ab) w równych proporcjach, a homozygota recesywna tylko gamety ab, więc fenotyp potomstwa odzwierciedla gamety heterozygoty."
+  },
+  {
+    "id": "gen-prawdopodobienstwo-aabb",
+    "type": "single",
+    "topic": "Krzyżówki dwugenowe",
+    "prompt": "W krzyżówce AaBb × Aabb prawdopodobieństwo uzyskania potomka o genotypie aabb wynosi:",
+    "options": [
+      "1/16",
+      "1/8",
+      "1/4",
+      "3/8"
+    ],
+    "answer": 1,
+    "explanation": "Liczymy osobno dla każdego genu: aa z krzyżówki Aa × Aa ma prawdopodobieństwo 1/4, a bb z krzyżówki Bb × bb – 1/2. Razem 1/4 × 1/2 = 1/8."
+  },
+  {
+    "id": "gen-dominacja-niepelna",
+    "type": "single",
+    "topic": "Dominacja niepełna i kodominacja",
+    "prompt": "U wyżlinu (lwiej paszczy) kwiaty heterozygot Rr są różowe, a homozygot RR czerwone i rr białe. Po skrzyżowaniu dwóch roślin różowych potomstwo będzie miało kwiaty:",
+    "options": [
+      "Wyłącznie różowe",
+      "Czerwone i białe w stosunku 3 : 1",
+      "Czerwone, różowe i białe w stosunku 1 : 2 : 1",
+      "Różowe i białe w stosunku 1 : 1"
+    ],
+    "answer": 2,
+    "explanation": "Przy dominacji niepełnej heterozygota ma fenotyp pośredni, więc stosunek fenotypów pokrywa się ze stosunkiem genotypów 1:2:1."
+  },
+  {
+    "id": "gen-kodominacja-ab",
+    "type": "single",
+    "topic": "Dominacja niepełna i kodominacja",
+    "prompt": "Osoba o grupie krwi AB ma genotyp I^A I^B. Jest to przykład kodominacji, ponieważ:",
+    "options": [
+      "Oba allele są w pełni wyrażone – na erytrocytach występują zarówno antygeny A, jak i B",
+      "Fenotyp jest pośredni między grupą A a grupą B",
+      "Allel I^A całkowicie dominuje nad allelem I^B",
+      "Żaden z alleli nie ulega ekspresji"
+    ],
+    "answer": 0,
+    "explanation": "Pułapka CKE: kodominacja to jednoczesna pełna ekspresja obu alleli, a dominacja niepełna daje fenotyp pośredni (np. różowe kwiaty)."
+  },
+  {
+    "id": "gen-grupy-krwi-krzyzowka",
+    "type": "single",
+    "topic": "Grupy krwi",
+    "prompt": "Rodzice mają genotypy I^A i oraz I^B i. Jakie grupy krwi mogą mieć ich dzieci?",
+    "options": [
+      "Tylko AB i 0",
+      "A, B, AB i 0 – każda z prawdopodobieństwem 25%",
+      "Tylko A i B",
+      "A, B i AB, ale nigdy 0"
+    ],
+    "answer": 1,
+    "explanation": "Dzieci mogą otrzymać genotypy I^A I^B (AB), I^A i (A), I^B i (B) oraz ii (0), każdy z prawdopodobieństwem 1/4."
+  },
+  {
+    "id": "gen-grupy-krwi-ojciec",
+    "type": "single",
+    "topic": "Grupy krwi",
+    "prompt": "Matka ma grupę krwi 0, a jej dziecko grupę A. Ojciec dziecka:",
+    "options": [
+      "Musi mieć grupę 0",
+      "Musi mieć grupę A albo AB, bo dziecko otrzymało allel I^A od ojca",
+      "Może mieć grupę B, bo allel I^B dominuje nad i",
+      "Może mieć dowolną grupę krwi"
+    ],
+    "answer": 1,
+    "explanation": "Matka o genotypie ii przekazuje dziecku allel i, więc allel I^A dziecko musiało otrzymać od ojca. Wyklucza to ojca z grupą B lub 0."
+  },
+  {
+    "id": "gen-allele-wielokrotne",
+    "type": "single",
+    "topic": "Allele wielokrotne",
+    "prompt": "Gen grup krwi układu ABO występuje w populacji w trzech odmianach: I^A, I^B oraz i. Oznacza to, że:",
+    "options": [
+      "Jest to przykład alleli wielokrotnych, ale pojedynczy człowiek ma co najwyżej dwa allele tego genu",
+      "Każdy człowiek ma trzy allele tego genu",
+      "Allel i występuje tylko u osób z grupą AB",
+      "Gen ten leży na chromosomie X"
+    ],
+    "answer": 0,
+    "explanation": "Allele wielokrotne dotyczą puli genowej populacji; organizm diploidalny ma zawsze tylko dwa allele genu autosomalnego – po jednym od każdego rodzica."
+  },
+  {
+    "id": "gen-sprzezenie",
+    "type": "single",
+    "topic": "Geny sprzężone",
+    "prompt": "Geny sprzężone to geny:",
+    "options": [
+      "Leżące na tym samym chromosomie, które mają tendencję do wspólnego dziedziczenia się",
+      "Kodujące tę samą cechę i leżące na chromosomach homologicznych",
+      "Występujące wyłącznie na chromosomie Y",
+      "Których allele zawsze rozdzielają się niezależnie"
+    ],
+    "answer": 0,
+    "explanation": "Sprzężenie „łamie” dopiero crossing-over między chromosomami homologicznymi w mejozie – tym częściej, im dalej geny leżą od siebie."
+  },
+  {
+    "id": "gen-rekombinacja-obliczenie",
+    "type": "single",
+    "topic": "Geny sprzężone",
+    "prompt": "W krzyżówce testowej uzyskano 1000 potomków, z których 80 miało fenotypy rekombinowane. Częstość rekombinacji między badanymi genami wynosi:",
+    "options": [
+      "8%, co odpowiada odległości około 8 cM na mapie genetycznej",
+      "0,8%, co odpowiada odległości około 80 cM",
+      "80%, co odpowiada odległości około 8 cM",
+      "8%, co odpowiada odległości około 0,8 cM"
+    ],
+    "answer": 0,
+    "explanation": "Częstość rekombinacji = 80/1000 = 8%, a 1% rekombinacji odpowiada jednostce mapowej 1 cM. Maksymalna częstość rekombinacji to 50%."
+  },
+  {
+    "id": "gen-sprzezenie-gamety",
+    "type": "single",
+    "topic": "Geny sprzężone",
+    "prompt": "Osobnik o genotypie AB/ab (geny sprzężone) krzyżowany jest testowo z osobnikiem ab/ab. W potomstwie najliczniejsze będą osobniki o fenotypach:",
+    "options": [
+      "Rekombinowanych, odpowiadających gametom Ab i aB",
+      "Wszystkie cztery fenotypy wystąpią w równej liczbie",
+      "Wyłącznie o fenotypie recesywnym ab/ab",
+      "Rodzicielskich, odpowiadających gametom AB i ab"
+    ],
+    "answer": 3,
+    "explanation": "Gamety rodzicielskie (AB i ab) powstają bez crossing-over i są najczęstsze; gamety rekombinowane (Ab, aB) są w mniejszości. Równe proporcje 1:1:1:1 świadczyłyby o braku sprzężenia."
+  },
+  {
+    "id": "gen-dziedziczenie-plci",
+    "type": "single",
+    "topic": "Dziedziczenie płci",
+    "prompt": "U człowieka płeć dziecka zależy od:",
+    "options": [
+      "Rodzaju plemnika: plemnik z chromosomem X daje córkę (XX), a z chromosomem Y – syna (XY)",
+      "Rodzaju komórki jajowej, która może nieść chromosom X albo Y",
+      "Liczby autosomów w zygocie",
+      "Tego, który rodzic przekaże więcej chromosomów"
+    ],
+    "answer": 0,
+    "explanation": "Kobieta wytwarza komórki jajowe wyłącznie z chromosomem X, więc o płci decyduje chromosom płciowy plemnika."
+  },
+  {
+    "id": "gen-hemofilia-nosicielka",
+    "type": "single",
+    "topic": "Cechy sprzężone z płcią",
+    "prompt": "Matka jest nosicielką hemofilii (X^H X^h), a ojciec jest zdrowy (X^H Y). Prawdopodobieństwo, że ich syn będzie chory na hemofilię, wynosi:",
+    "options": [
+      "25%",
+      "100%",
+      "50%",
+      "0%"
+    ],
+    "answer": 2,
+    "explanation": "Syn otrzymuje chromosom X od matki: z prawdopodobieństwem 50% będzie to X^h, co przy braku drugiego chromosomu X oznacza chorobę. Córki tej pary będą zdrowe, ale połowa z nich będzie nosicielkami."
+  },
+  {
+    "id": "gen-daltonizm-ojciec",
+    "type": "single",
+    "topic": "Cechy sprzężone z płcią",
+    "prompt": "Ojciec jest daltonistą (X^d Y), a matka ma prawidłowe widzenie barw i nie jest nosicielką (X^D X^D). Ich dzieci:",
+    "options": [
+      "Wszystkie córki będą daltonistkami, a synowie zdrowi",
+      "Wszyscy synowie będą daltonistami, a córki zdrowe",
+      "Córki będą nosicielkami o prawidłowym widzeniu barw, a synowie będą zdrowi",
+      "Połowa dzieci niezależnie od płci będzie daltonistami"
+    ],
+    "answer": 2,
+    "explanation": "Córki otrzymują od ojca chromosom X^d, ale allel X^D od matki zapewnia prawidłowe widzenie – są nosicielkami. Synowie otrzymują chromosom X wyłącznie od matki, więc są zdrowi."
+  },
+  {
+    "id": "gen-rodowod-recesywna",
+    "type": "single",
+    "topic": "Rodowody",
+    "prompt": "Zdrowi rodzice mają chorą córkę. Najbardziej prawdopodobny sposób dziedziczenia tej choroby to:",
+    "options": [
+      "Sprzężony z chromosomem X recesywny – ojciec przekazał córce allel choroby",
+      "Autosomowy dominujący – rodzice są heterozygotami",
+      "Sprzężony z chromosomem Y",
+      "Autosomowy recesywny – oboje rodzice są nosicielami"
+    ],
+    "answer": 3,
+    "explanation": "Gdyby choroba była recesywna sprzężona z X, chora córka musiałaby otrzymać allel choroby także od ojca, a wtedy ojciec byłby chory. Zdrowi rodzice z chorym dzieckiem to klasyczny obraz dziedziczenia autosomowego recesywnego."
+  },
+  {
+    "id": "gen-rodowod-dominujaca",
+    "type": "single",
+    "topic": "Rodowody",
+    "prompt": "Oboje rodzice chorują na chorobę autosomową, a ich dziecko jest zdrowe. Wynika z tego, że:",
+    "options": [
+      "Choroba jest dominująca, a oboje rodzice są heterozygotami",
+      "Choroba jest recesywna, a rodzice są homozygotami",
+      "Dziecko na pewno jest nosicielem choroby recesywnej",
+      "Choroba jest sprzężona z chromosomem Y"
+    ],
+    "answer": 0,
+    "explanation": "Gdyby choroba była recesywna, chorzy rodzice (aa × aa) mieliby wyłącznie chore dzieci. Zdrowe dziecko (aa) dowodzi, że chorzy rodzice są heterozygotami Aa, a cecha jest dominująca."
+  },
+  {
+    "id": "gen-epistaza",
+    "type": "single",
+    "topic": "Epistaza i plejotropia",
+    "prompt": "U labradorów gen E warunkuje odkładanie barwnika w sierści: psy ee są żółte niezależnie od alleli genu B określającego barwę barwnika. Pies o genotypie Bbee będzie:",
+    "options": [
+      "Żółty, ponieważ genotyp ee maskuje działanie genu B – jest to epistaza",
+      "Czarny, ponieważ allel B dominuje nad allelem e",
+      "Brązowy, ponieważ allele B i e działają niezależnie",
+      "Czarno-żółty w łaty, bo oba geny ulegają ekspresji"
+    ],
+    "answer": 0,
+    "explanation": "Epistaza to oddziaływanie genu z jednej pary na ekspresję genu z innej pary. Genotyp ee „wyłącza” ujawnianie się alleli B/b."
+  },
+  {
+    "id": "gen-plejotropia",
+    "type": "single",
+    "topic": "Epistaza i plejotropia",
+    "prompt": "Fenyloketonuria, w której jeden uszkodzony gen powoduje m.in. zaburzenia rozwoju układu nerwowego i jaśniejszą pigmentację skóry, jest przykładem:",
+    "options": [
+      "Epistazy – jeden gen maskuje działanie innego genu",
+      "Kodominacji – oba allele ulegają ekspresji",
+      "Plejotropii – jeden gen wpływa na wiele cech organizmu",
+      "Alleli wielokrotnych"
+    ],
+    "answer": 2,
+    "explanation": "Pułapka CKE: plejotropia to jeden gen → wiele cech, a epistaza to współdziałanie różnych genów, z których jeden maskuje drugi."
+  },
+  {
+    "id": "gen-zmiennosc-rekombinacyjna",
+    "type": "single",
+    "topic": "Zmienność",
+    "prompt": "Źródłami zmienności rekombinacyjnej są:",
+    "options": [
+      "Mutacje punktowe i aberracje chromosomowe",
+      "Wpływ środowiska na fenotyp osobnika",
+      "Crossing-over, niezależna segregacja chromosomów w mejozie i losowe łączenie się gamet",
+      "Replikacja DNA i mitoza"
+    ],
+    "answer": 2,
+    "explanation": "Zmienność rekombinacyjna tworzy nowe kombinacje istniejących alleli, ale nie tworzy nowych alleli – te powstają w wyniku mutacji."
+  },
+  {
+    "id": "gen-zmiennosc-srodowiskowa",
+    "type": "single",
+    "topic": "Zmienność",
+    "prompt": "Opalenizna i wzrost masy mięśniowej pod wpływem treningu są przykładami zmienności:",
+    "options": [
+      "Mutacyjnej, przekazywanej potomstwu",
+      "Rekombinacyjnej, powstającej w mejozie",
+      "Genetycznej, wynikającej z nowych alleli",
+      "Środowiskowej (modyfikacyjnej), która nie jest dziedziczona, bo nie zmienia genotypu"
+    ],
+    "answer": 3,
+    "explanation": "Zmienność modyfikacyjna mieści się w normie reakcji wyznaczonej przez genotyp i nie zmienia DNA komórek rozrodczych, więc nie dziedziczy się."
+  },
+  {
+    "id": "gen-mukowiscydoza",
+    "type": "single",
+    "topic": "Choroby genetyczne",
+    "prompt": "Mukowiscydoza jest chorobą autosomową recesywną. Oboje zdrowi rodzice są nosicielami. Prawdopodobieństwo, że ich dziecko będzie chore, wynosi:",
+    "options": [
+      "50% przy każdej ciąży",
+      "25% tylko przy pierwszej ciąży, potem 0%",
+      "100%, bo oboje rodzice mają allel choroby",
+      "25% przy każdej ciąży"
+    ],
+    "answer": 3,
+    "explanation": "Krzyżówka Aa × Aa daje 1/4 potomstwa aa. Każda ciąża jest zdarzeniem niezależnym – wcześniejsze dzieci nie zmieniają prawdopodobieństwa. Pułapka CKE."
+  },
+  {
+    "id": "gen-anemia-sierpowata",
+    "type": "single",
+    "topic": "Choroby genetyczne",
+    "prompt": "Anemia sierpowata powstaje w wyniku:",
+    "options": [
+      "Delecji całego chromosomu 11 z genem globiny",
+      "Trisomii chromosomu 21",
+      "Mutacji w genie na chromosomie Y, dlatego chorują tylko mężczyźni",
+      "Substytucji w genie β-globiny, przez którą w hemoglobinie kwas glutaminowy zostaje zastąpiony waliną, a erytrocyty przy niskim stężeniu tlenu przybierają kształt sierpowaty"
+    ],
+    "answer": 3,
+    "explanation": "To przykład mutacji zmiany sensu (missense). Heterozygoty produkują obie hemoglobiny i są bardziej oporne na malarię, co utrzymuje allel choroby w populacjach regionów malarycznych."
+  },
+  {
+    "id": "gen-zespol-downa",
+    "type": "single",
+    "topic": "Choroby genetyczne",
+    "prompt": "Zespół Downa jest spowodowany:",
+    "options": [
+      "Monosomią chromosomu 21",
+      "Mutacją punktową w genie na chromosomie 21",
+      "Trisomią chromosomu 21, powstającą zwykle wskutek nierozdzielenia się chromosomów (nondysjunkcji) w mejozie",
+      "Brakiem chromosomu X u dziewczynek"
+    ],
+    "answer": 2,
+    "explanation": "Nondysjunkcja prowadzi do gamety z dwoma chromosomami 21; po zapłodnieniu zygota ma ich trzy. Jest to aberracja liczbowa chromosomów, a nie mutacja genowa."
+  },
+  {
+    "id": "gen-dwoje-dzieci",
+    "type": "single",
+    "topic": "Prawdopodobieństwo",
+    "prompt": "Oboje rodzice są heterozygotami Aa, a cecha recesywna ujawnia się u osób aa. Prawdopodobieństwo, że dwoje ich dzieci będzie miało fenotyp recesywny, wynosi:",
+    "options": [
+      "1/4",
+      "1/8",
+      "1/2",
+      "1/16"
+    ],
+    "answer": 3,
+    "explanation": "Dla każdego dziecka prawdopodobieństwo fenotypu recesywnego to 1/4, a zdarzenia są niezależne, więc dla dwojga dzieci: 1/4 × 1/4 = 1/16."
+  },
+  {
+    "id": "gen-nosiciel-2-3",
+    "type": "single",
+    "topic": "Prawdopodobieństwo",
+    "prompt": "Rodzice są nosicielami mukowiscydozy (Aa × Aa) i mają chore dziecko oraz zdrowe dziecko. Prawdopodobieństwo, że zdrowe dziecko jest nosicielem, wynosi:",
+    "options": [
+      "1/2",
+      "2/3",
+      "1/4",
+      "3/4"
+    ],
+    "answer": 1,
+    "explanation": "Wśród zdrowego potomstwa nosicieli Aa i homozygot AA stosunek wynosi 2:1, więc zdrowe dziecko jest nosicielem z prawdopodobieństwem 2/3. Pułapka CKE: nie liczymy chorego genotypu aa, bo wiemy, że dziecko jest zdrowe."
+  },
+  {
+    "id": "gen-mendel-tf",
+    "type": "true-false",
+    "topic": "Prawa Mendla",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących praw Mendla.",
+    "statements": [
+      {
+        "text": "Heterozygota Aa wytwarza gamety A i a w równych proporcjach.",
+        "answer": true
+      },
+      {
+        "text": "Drugie prawo Mendla dotyczy genów leżących blisko siebie na tym samym chromosomie.",
+        "answer": false
+      },
+      {
+        "text": "W krzyżówce Aa × Aa genotypy potomstwa występują w stosunku 1 : 2 : 1.",
+        "answer": true
+      }
+    ],
+    "explanation": "Geny blisko siebie na jednym chromosomie są sprzężone i nie segregują niezależnie – drugie prawo Mendla ich nie obejmuje."
+  },
+  {
+    "id": "gen-grupy-krwi-tf",
+    "type": "true-false",
+    "topic": "Grupy krwi",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących grup krwi układu ABO.",
+    "statements": [
+      {
+        "text": "Osoba z grupą krwi 0 ma genotyp ii i jest homozygotą recesywną.",
+        "answer": true
+      },
+      {
+        "text": "Rodzice o grupach A i B nie mogą mieć dziecka z grupą 0.",
+        "answer": false
+      },
+      {
+        "text": "Allele I^A i I^B są względem siebie kodominujące.",
+        "answer": true
+      }
+    ],
+    "explanation": "Jeśli oboje rodzice są heterozygotami (I^A i oraz I^B i), dziecko może otrzymać allele i od obojga i mieć grupę 0."
+  },
+  {
+    "id": "gen-sprzezenie-tf",
+    "type": "true-false",
+    "topic": "Geny sprzężone",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących genów sprzężonych.",
+    "statements": [
+      {
+        "text": "Częstość rekombinacji między dwoma genami nie może przekroczyć 50%.",
+        "answer": true
+      },
+      {
+        "text": "Im dalej od siebie leżą geny na chromosomie, tym rzadziej zachodzi między nimi crossing-over.",
+        "answer": false
+      },
+      {
+        "text": "Na podstawie częstości rekombinacji można określić kolejność genów na chromosomie.",
+        "answer": true
+      }
+    ],
+    "explanation": "Im większa odległość między genami, tym większa szansa na crossing-over między nimi, a więc wyższa częstość rekombinacji – aż do granicy 50%, jak przy genach niezależnych."
+  },
+  {
+    "id": "gen-plec-tf",
+    "type": "true-false",
+    "topic": "Cechy sprzężone z płcią",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących dziedziczenia cech sprzężonych z płcią.",
+    "statements": [
+      {
+        "text": "Mężczyzna otrzymuje chromosom X od matki, a chromosom Y od ojca.",
+        "answer": true
+      },
+      {
+        "text": "Cechy sprzężone z chromosomem Y mogą występować u kobiet.",
+        "answer": false
+      },
+      {
+        "text": "Recesywne choroby sprzężone z chromosomem X częściej występują u mężczyzn niż u kobiet.",
+        "answer": true
+      }
+    ],
+    "explanation": "Kobiety nie mają chromosomu Y. Mężczyźnie wystarczy jeden allel recesywny na chromosomie X, by choroba się ujawniła, kobieta potrzebuje dwóch."
+  },
+  {
+    "id": "gen-choroby-tf",
+    "type": "true-false",
+    "topic": "Choroby genetyczne",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących chorób genetycznych człowieka.",
+    "statements": [
+      {
+        "text": "Hemofilia i daltonizm są chorobami recesywnymi sprzężonymi z chromosomem X.",
+        "answer": true
+      },
+      {
+        "text": "Mukowiscydoza jest chorobą dominującą sprzężoną z chromosomem X.",
+        "answer": false
+      },
+      {
+        "text": "Zespół Downa jest aberracją chromosomową, a nie mutacją genową.",
+        "answer": true
+      }
+    ],
+    "explanation": "Mukowiscydoza dziedziczy się autosomowo recesywnie – chorują osoby z dwoma allelami choroby, niezależnie od płci."
+  },
+  {
+    "id": "gen-zmiennosc-tf",
+    "type": "true-false",
+    "topic": "Zmienność",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących zmienności organizmów.",
+    "statements": [
+      {
+        "text": "Mutacje są źródłem nowych alleli w populacji.",
+        "answer": true
+      },
+      {
+        "text": "Zmienność rekombinacyjna tworzy nowe allele genów.",
+        "answer": false
+      },
+      {
+        "text": "Zmienność środowiskowa nie jest przekazywana potomstwu.",
+        "answer": true
+      }
+    ],
+    "explanation": "Rekombinacja jedynie tasuje istniejące allele w nowe kombinacje; nowe allele powstają wyłącznie w wyniku mutacji."
+  }
+]

@@ -1,0 +1,622 @@
+[
+  {
+    "id": "kom-plynna-mozaika",
+    "type": "single",
+    "topic": "Błona komórkowa",
+    "prompt": "Co oznacza określenie „płynna mozaika” w modelu budowy błony komórkowej?",
+    "options": [
+      "Błona zbudowana jest wyłącznie z nieruchomych białek",
+      "Białka są rozmieszczone w płynnej dwuwarstwie fosfolipidowej i mogą się w niej przemieszczać",
+      "Fosfolipidy tworzą jedną warstwę, którą pokrywają białka",
+      "Dwuwarstwa lipidowa jest sztywna i niezmienna"
+    ],
+    "answer": 1,
+    "explanation": "Cząsteczki fosfolipidów i wiele białek mogą przemieszczać się w płaszczyźnie błony, co nadaje jej płynność. Białka tworzą w dwuwarstwie mozaikę."
+  },
+  {
+    "id": "kom-bialka-blony",
+    "type": "single",
+    "topic": "Błona komórkowa",
+    "prompt": "Jaką rolę pełnią białka integralne błony komórkowej?",
+    "options": [
+      "Rozkładają fosfolipidy na powierzchni komórki",
+      "Tworzą m.in. kanały i nośniki transportujące substancje przez błonę oraz receptory",
+      "Przechowują informację genetyczną komórki",
+      "Wyłącznie wzmacniają błonę i nie uczestniczą w transporcie"
+    ],
+    "answer": 1,
+    "explanation": "Białka błonowe pełnią funkcje transportowe, receptorowe i enzymatyczne oraz łączą komórki ze sobą. Dzięki nim błona jest selektywnie przepuszczalna."
+  },
+  {
+    "id": "kom-glikokaliks",
+    "type": "single",
+    "topic": "Błona komórkowa",
+    "prompt": "Do czego służy glikokaliks na powierzchni komórek zwierzęcych?",
+    "options": [
+      "Magazynuje tłuszcze zapasowe",
+      "Odpowiada za replikację DNA",
+      "Transportuje tlen do mitochondriów",
+      "Uczestniczy w rozpoznawaniu komórek i oddziaływaniach między nimi"
+    ],
+    "answer": 3,
+    "explanation": "Glikokaliks tworzą cukrowe fragmenty glikoprotein i glikolipidów po zewnętrznej stronie błony. Pozwala komórkom rozpoznawać się nawzajem, np. komórkom układu odpornościowego."
+  },
+  {
+    "id": "kom-dyfuzja-prosta",
+    "type": "single",
+    "topic": "Transport przez błonę",
+    "prompt": "Które substancje mogą przenikać przez błonę komórkową na zasadzie dyfuzji prostej?",
+    "options": [
+      "Jony sodu i potasu bez udziału białek",
+      "Małe cząsteczki niepolarne, np. tlen i dwutlenek węgla",
+      "Duże cząsteczki białek",
+      "Glukoza w każdych warunkach, bez udziału nośników"
+    ],
+    "answer": 1,
+    "explanation": "Dyfuzja prosta zachodzi zgodnie z gradientem stężeń przez dwuwarstwę lipidową, bez udziału białek i ATP. Jony i duże cząsteczki polarne potrzebują kanałów lub nośników."
+  },
+  {
+    "id": "kom-dyfuzja-wspomagana",
+    "type": "single",
+    "topic": "Transport przez błonę",
+    "prompt": "Czym dyfuzja wspomagana różni się od transportu aktywnego?",
+    "options": [
+      "Oba rodzaje transportu wymagają ATP",
+      "Dyfuzja wspomagana zachodzi wbrew gradientowi stężeń, a transport aktywny zgodnie z nim",
+      "Dyfuzja wspomagana odbywa się bez udziału białek błonowych",
+      "Dyfuzja wspomagana zachodzi zgodnie z gradientem stężeń i nie wymaga ATP, a transport aktywny przebiega wbrew gradientowi z udziałem ATP"
+    ],
+    "answer": 3,
+    "explanation": "W dyfuzji wspomaganej substancje przechodzą przez kanały lub nośniki zgodnie z gradientem stężeń. Transport aktywny wymaga energii, bo przenosi substancje w stronę wyższego stężenia."
+  },
+  {
+    "id": "kom-pompa-sodowo-potasowa",
+    "type": "single",
+    "topic": "Transport przez błonę",
+    "prompt": "Jak działa pompa sodowo-potasowa?",
+    "options": [
+      "Zużywa ATP, wyrzuca z komórki jony sodu i wprowadza do niej jony potasu, wbrew gradientom stężeń",
+      "Wprowadza jony sodu do komórki zgodnie z gradientem, bez udziału ATP",
+      "Wyrzuca z komórki jony potasu i wprowadza jony sodu",
+      "Przenosi wodę przez błonę zgodnie z gradientem stężeń"
+    ],
+    "answer": 0,
+    "explanation": "Pompa sodowo-potasowa to przykład transportu aktywnego. Na jej każdy cykl przypadają trzy jony Na⁺ wyrzucone z komórki i dwa jony K⁺ wprowadzone do wnętrza."
+  },
+  {
+    "id": "kom-endocytoza",
+    "type": "single",
+    "topic": "Transport przez błonę",
+    "prompt": "Na czym polega endocytoza?",
+    "options": [
+      "Na wydzielaniu substancji na zewnątrz komórki przez pęcherzyki",
+      "Na pobieraniu substancji do wnętrza komórki za pomocą pęcherzyków powstających z błony komórkowej",
+      "Na przepływie jonów przez kanały jonowe",
+      "Na dyfuzji gazów przez dwuwarstwę lipidową"
+    ],
+    "answer": 1,
+    "explanation": "Fagocytoza (pobieranie cząstek stałych) i pinocytoza (pobieranie płynów) to rodzaje endocytozy. Wydzielanie substancji na zewnątrz za pomocą pęcherzyków to egzocytoza."
+  },
+  {
+    "id": "kom-osmoza",
+    "type": "single",
+    "topic": "Osmoza",
+    "prompt": "W którą stronę przemieszcza się woda podczas osmozy?",
+    "options": [
+      "Z roztworu o mniejszym stężeniu substancji rozpuszczonych (hipotonicznego) do roztworu o większym stężeniu (hipertonicznego)",
+      "Zawsze do wnętrza komórki, niezależnie od stężeń",
+      "Z roztworu hipertonicznego do hipotonicznego",
+      "Zawsze z wnętrza komórki na zewnątrz"
+    ],
+    "answer": 0,
+    "explanation": "Osmoza to dyfuzja wody przez błonę półprzepuszczalną. Kierunek przepływu zależy od różnicy stężeń roztworów po obu stronach błony."
+  },
+  {
+    "id": "kom-plazmoliza",
+    "type": "single",
+    "topic": "Osmoza",
+    "prompt": "Co obserwujemy w komórce roślinnej umieszczonej w roztworze hipertonicznym?",
+    "options": [
+      "Pęcznienie komórki i jej rozerwanie",
+      "Plazmolizę: protoplast kurczy się i odstaje od ściany komórkowej",
+      "Wzrost turgoru i pęknięcie ściany komórkowej",
+      "Brak zmian, bo błona jest nieprzepuszczalna dla wody"
+    ],
+    "answer": 1,
+    "explanation": "Woda wypływa z wakuoli i cytoplazmy do roztworu zewnętrznego, więc protoplast się kurczy. Po przeniesieniu komórki do roztworu hipotonicznego może nastąpić deplazmoliza."
+  },
+  {
+    "id": "kom-zwierzeca-hipotoniczny",
+    "type": "single",
+    "topic": "Osmoza",
+    "prompt": "Co dzieje się z komórką zwierzęcą w roztworze hipotonicznym?",
+    "options": [
+      "Pobiera wodę, pęcznieje i może pęknąć",
+      "Wykazuje plazmolizę",
+      "Nie zmienia objętości",
+      "Traci wodę i kurczy się"
+    ],
+    "answer": 0,
+    "explanation": "Komórka zwierzęca nie ma ściany komórkowej, więc nie ma jej co chronić przed nadmiernym pęcznieniem. Przykładem jest hemoliza, czyli pękanie erytrocytów w wodzie destylowanej."
+  },
+  {
+    "id": "kom-tonoplast",
+    "type": "single",
+    "topic": "Osmoza",
+    "prompt": "Jaką rolę w procesach osmotycznych komórki roślinnej pełni tonoplast?",
+    "options": [
+      "Jest błoną otaczającą jądro komórkowe",
+      "Jest ścianą komórkową ograniczającą pęcznienie",
+      "Jest zewnętrzną błoną chloroplastu",
+      "Jest półprzepuszczalną błoną wakuoli i reguluje przepływ wody między wakuolą a cytoplazmą"
+    ],
+    "answer": 3,
+    "explanation": "Błona komórkowa i tonoplast są półprzepuszczalne. Woda przemieszcza się przez nie w zależności od różnicy stężeń między cytoplazmą, wakuolą i otoczeniem."
+  },
+  {
+    "id": "kom-pory-jadrowe",
+    "type": "single",
+    "topic": "Jądro i rybosomy",
+    "prompt": "Jaką funkcję pełnią pory jądrowe w otoczce jądrowej?",
+    "options": [
+      "Są miejscem syntezy białek",
+      "Wytwarzają ATP",
+      "Umożliwiają transport substancji, np. RNA i białek, między jądrem a cytoplazmą",
+      "Zawierają materiał genetyczny komórki"
+    ],
+    "answer": 2,
+    "explanation": "Otoczka jądrowa składa się z dwóch błon z porami jądrowymi. Przez pory przechodzą m.in. cząsteczki RNA wychodzące do cytoplazmy i białka wchodzące do jądra."
+  },
+  {
+    "id": "kom-jaderko",
+    "type": "single",
+    "topic": "Jądro i rybosomy",
+    "prompt": "Jaka jest rola jąderka?",
+    "options": [
+      "Trawione są w nim białka",
+      "Syntetyzowane są w nim lipidy błonowe",
+      "Powstają w nim rRNA i podjednostki rybosomów",
+      "Zachodzi w nim replikacja DNA"
+    ],
+    "answer": 2,
+    "explanation": "Jąderko to obszar jądra, w którym powstaje rRNA i łączy się z białkami w podjednostki rybosomów. Podjednostki wychodzą potem do cytoplazmy."
+  },
+  {
+    "id": "kom-rybosomy-budowa",
+    "type": "single",
+    "topic": "Jądro i rybosomy",
+    "prompt": "Z czego zbudowane są rybosomy i czy otacza je błona?",
+    "options": [
+      "Z rRNA i fosfolipidów; otacza je otoczka jądrowa",
+      "Z DNA i lipidów; otacza je pojedyncza błona",
+      "Z rRNA i białek, tworzących dużą i małą podjednostkę; nie są otoczone błoną",
+      "Z fosfolipidów i polisacharydów; mają dwie błony"
+    ],
+    "answer": 2,
+    "explanation": "Rybosomy są strukturami niebłonowymi. Mają podjednostki duża i małą, a ich funkcją jest synteza białek (translacja)."
+  },
+  {
+    "id": "kom-rybosomy-lokalizacja",
+    "type": "single",
+    "topic": "Jądro i rybosomy",
+    "prompt": "Gdzie w komórce eukariotycznej mogą występować rybosomy?",
+    "options": [
+      "Tylko w aparacie Golgiego",
+      "Wyłącznie na błonie komórkowej",
+      "Wyłącznie w jądrze komórkowym",
+      "Wolne w cytoplazmie, na szorstkiej siateczce śródplazmatycznej oraz w mitochondriach i chloroplastach"
+    ],
+    "answer": 3,
+    "explanation": "Rybosomy związane z siateczką syntetyzują białka przeznaczone do wydzielania lub błon. Wolne rybosomy produkują głównie białka działające w cytoplazmie."
+  },
+  {
+    "id": "kom-ER",
+    "type": "single",
+    "topic": "Błony wewnątrzkomórkowe",
+    "prompt": "Czym różni się szorstka siateczka śródplazmatyczna od gładkiej?",
+    "options": [
+      "Szorstka ma na powierzchni rybosomy i uczestniczy w syntezie białek, a gładka bierze udział m.in. w syntezie lipidów",
+      "Gładka ma rybosomy, a szorstka ich nie ma",
+      "Szorstka syntetyzuje wyłącznie lipidy, a gładka białka",
+      "Szorstka występuje tylko w komórkach roślinnych"
+    ],
+    "answer": 0,
+    "explanation": "Rybosomy nadają szorstkiej siateczce charakterystyczny wygląd. Gładka siateczka uczestniczy m.in. w syntezie lipidów i magazynowaniu jonów wapnia."
+  },
+  {
+    "id": "kom-golgi",
+    "type": "single",
+    "topic": "Błony wewnątrzkomórkowe",
+    "prompt": "Jaka jest główna funkcja aparatu Golgiego?",
+    "options": [
+      "Synteza ATP",
+      "Prowadzenie fotosyntezy",
+      "Synteza rRNA",
+      "Modyfikacja, sortowanie i pakowanie białek oraz lipidów do pęcherzyków"
+    ],
+    "answer": 3,
+    "explanation": "Z pęcherzyków odpączkowujących od aparatu Golgiego powstają m.in. lizosomy i pęcherzyki wydzielnicze. Aparat współpracuje z siateczką śródplazmatyczną."
+  },
+  {
+    "id": "kom-lizosomy",
+    "type": "single",
+    "topic": "Błony wewnątrzkomórkowe",
+    "prompt": "Jaką funkcję pełnią lizosomy?",
+    "options": [
+      "Syntetyzują białka",
+      "Zawierają chlorofil",
+      "Zawierają enzymy hydrolityczne trawiące substancje wewnątrz komórki",
+      "Przechowują DNA"
+    ],
+    "answer": 2,
+    "explanation": "Lizosomy powstają z aparatu Golgiego. Rozkładają m.in. pobrane cząstki pokarmu i zużyte organella."
+  },
+  {
+    "id": "kom-kompartmentacja",
+    "type": "single",
+    "topic": "Błony wewnątrzkomórkowe",
+    "prompt": "Na czym polega znaczenie kompartmentacji komórki eukariotycznej?",
+    "options": [
+      "Różne reakcje mogą przebiegać równocześnie w oddzielonych przedziałach, w odmiennych warunkach",
+      "Komórka nie ma wtedy błon wewnętrznych",
+      "Wszystkie reakcje zachodzą w jednej wspólnej przestrzeni",
+      "Zmniejsza się powierzchnia błon, na których zachodzą reakcje"
+    ],
+    "answer": 0,
+    "explanation": "Błony dzielą komórkę na przedziały o odmiennym składzie i pH, co zapobiega zakłócaniu się reakcji. Dodatkowo system błon zwiększa powierzchnię, na której zachodzą procesy."
+  },
+  {
+    "id": "kom-mitochondrium",
+    "type": "single",
+    "topic": "Mitochondria i plastydy",
+    "prompt": "Który element budowy mitochondrium zwiększa powierzchnię błony, na której zachodzi synteza ATP?",
+    "options": [
+      "Tylakoidy",
+      "Grzebienie mitochondrialne, czyli wpuklenia błony wewnętrznej",
+      "Błona zewnętrzna",
+      "Pory jądrowe"
+    ],
+    "answer": 1,
+    "explanation": "Błona wewnętrzna mitochondrium jest pofałdowana w grzebienie. Wnętrze organellum wypełnia macierz, w której zachodzi m.in. cykl Krebsa."
+  },
+  {
+    "id": "kom-plastydy",
+    "type": "single",
+    "topic": "Mitochondria i plastydy",
+    "prompt": "Który plastyd magazynuje skrobię, np. w bulwach ziemniaka?",
+    "options": [
+      "Chloroplast",
+      "Mitochondrium",
+      "Amyloplast (leukoplast)",
+      "Chromoplast"
+    ],
+    "answer": 2,
+    "explanation": "Leukoplasty to bezbarwne plastydy, a amyloplasty magazynują skrobię. Chromoplasty zawierają barwniki karotenoidowe i nadają barwę np. owocom papryki."
+  },
+  {
+    "id": "kom-chloroplast",
+    "type": "single",
+    "topic": "Mitochondria i plastydy",
+    "prompt": "Gdzie w chloroplaście znajdują się barwniki fotosyntetyczne?",
+    "options": [
+      "W zewnętrznej błonie chloroplastu",
+      "W jądrze komórkowym",
+      "W stromie, w postaci rozpuszczonej",
+      "W błonach tylakoidów"
+    ],
+    "answer": 3,
+    "explanation": "Tylakoidy tworzą stosy zwane granami, a w ich błonach znajdują się barwniki i fotosystemy. W stromie zachodzi faza fotosyntezy niezależna od światła."
+  },
+  {
+    "id": "kom-endosymbioza",
+    "type": "single",
+    "topic": "Mitochondria i plastydy",
+    "prompt": "Który fakt jest argumentem za endosymbiotycznym pochodzeniem mitochondriów?",
+    "options": [
+      "Powstają od nowa w jądrze komórkowym",
+      "Są otoczone pojedynczą błoną",
+      "Nie zawierają kwasów nukleinowych",
+      "Mają własny, kolisty DNA i rybosomy podobne do bakteryjnych"
+    ],
+    "answer": 3,
+    "explanation": "Mitochondria i chloroplasty mają dwie błony, własny kolisty DNA, rybosomy typu bakteryjnego i namnażają się przez podział. Według teorii endosymbiozy pochodzą od bakterii, a chloroplasty od sinic."
+  },
+  {
+    "id": "kom-cyklozy",
+    "type": "single",
+    "topic": "Mitochondria i plastydy",
+    "prompt": "Co można zaobserwować pod mikroskopem w komórkach liścia moczarki kanadyjskiej?",
+    "options": [
+      "Podział jądra komórkowego",
+      "Ruch cytoplazmy (cyklozę), który unosi chloroplasty",
+      "Zmianę barwy ściany komórkowej",
+      "Spontaniczną plazmolizę"
+    ],
+    "answer": 1,
+    "explanation": "W komórkach moczarki widać chloroplasty przemieszczające się wraz z cytoplazmą. Ruch ten jest możliwy dzięki cytoszkieletowi."
+  },
+  {
+    "id": "kom-sciana",
+    "type": "single",
+    "topic": "Ściana komórkowa i wakuola",
+    "prompt": "Z jakich substancji zbudowane są ściany komórkowe roślin, grzybów i bakterii?",
+    "options": [
+      "Roślin z peptydoglikanu, grzybów z celulozy, bakterii z chityny",
+      "Roślin z chityny, grzybów z celulozy, bakterii z peptydoglikanu",
+      "Roślin z celulozy, grzybów z chityny, bakterii z peptydoglikanu",
+      "Wszystkich z celulozy"
+    ],
+    "answer": 2,
+    "explanation": "Ściana komórkowa nadaje komórce kształt i chroni przed pęknięciem pod wpływem turgoru. Komórki zwierzęce nie mają ściany komórkowej."
+  },
+  {
+    "id": "kom-wakuola",
+    "type": "single",
+    "topic": "Ściana komórkowa i wakuola",
+    "prompt": "Jaką funkcję pełni duża wakuola w komórce roślinnej?",
+    "options": [
+      "Syntetyzuje białka",
+      "Magazynuje wodę, jony i inne substancje oraz utrzymuje turgor komórki",
+      "Przeprowadza fotosyntezę",
+      "Zawiera materiał genetyczny"
+    ],
+    "answer": 1,
+    "explanation": "Wakuola otoczona jest tonoplastem i wypełniona sokiem komórkowym. Mogą w niej występować np. barwniki antocyjanowe."
+  },
+  {
+    "id": "kom-cytoszkielet",
+    "type": "single",
+    "topic": "Cytoszkielet",
+    "prompt": "Który element cytoszkieletu tworzy wrzeciono podziałowe?",
+    "options": [
+      "Mikrotubule",
+      "Błony siateczki śródplazmatycznej",
+      "Włókna kolagenowe",
+      "Filamenty pośrednie"
+    ],
+    "answer": 0,
+    "explanation": "Mikrotubule zbudowane są z tubuliny. Tworzą też rzęski i wici oraz szlaki transportu wewnątrzkomórkowego, a filamenty pośrednie stabilizują strukturę komórki."
+  },
+  {
+    "id": "kom-prokariota",
+    "type": "single",
+    "topic": "Rodzaje komórek",
+    "prompt": "Która cecha odróżnia komórkę prokariotyczną od eukariotycznej?",
+    "options": [
+      "Materiał genetyczny nie jest oddzielony od cytoplazmy otoczką jądrową (występuje nukleoid)",
+      "Obecność jądra komórkowego",
+      "Obecność mitochondriów",
+      "Brak rybosomów"
+    ],
+    "answer": 0,
+    "explanation": "Komórki prokariotyczne nie mają jądra ani organelli błonowych, ale mają rybosomy (70S). Ich DNA jest zwykle kolisty."
+  },
+  {
+    "id": "kom-roslina-zwierze",
+    "type": "single",
+    "topic": "Rodzaje komórek",
+    "prompt": "Która cecha występuje w komórkach roślinnych, ale nie występuje w komórkach zwierzęcych?",
+    "options": [
+      "Ściana komórkowa zbudowana z celulozy",
+      "Mitochondria",
+      "Błona komórkowa",
+      "Rybosomy"
+    ],
+    "answer": 0,
+    "explanation": "Rośliny mają ścianę z celulozy, plastydy i dużą wakuolę centralną. Mitochondria, rybosomy i błonę komórkową mają wszystkie komórki eukariotyczne."
+  },
+  {
+    "id": "kom-grzyb-zwierze",
+    "type": "single",
+    "topic": "Rodzaje komórek",
+    "prompt": "Która cecha jest wspólna dla komórek grzybów i zwierząt, a odróżnia je od komórek roślinnych?",
+    "options": [
+      "Obecność ściany celulozowej",
+      "Obecność chloroplastów",
+      "Brak chloroplastów i gromadzenie glikogenu jako materiału zapasowego",
+      "Obecność dużej wakuoli centralnej"
+    ],
+    "answer": 2,
+    "explanation": "Grzyby, podobnie jak zwierzęta, są heterotrofami i magazynują glikogen. Różnią się od zwierząt obecnością ściany komórkowej z chityny."
+  },
+  {
+    "id": "kom-blona-tf",
+    "type": "true-false",
+    "topic": "Błona komórkowa",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących błony komórkowej.",
+    "statements": [
+      {
+        "text": "Błona komórkowa zbudowana jest z dwuwarstwy fosfolipidowej z białkami.",
+        "answer": true
+      },
+      {
+        "text": "Ogony fosfolipidów są hydrofilowe i skierowane na zewnątrz błony.",
+        "answer": false
+      },
+      {
+        "text": "Błona komórkowa jest selektywnie przepuszczalna.",
+        "answer": true
+      },
+      {
+        "text": "Dyfuzja prosta wymaga energii z ATP.",
+        "answer": false
+      }
+    ],
+    "explanation": "Hydrofobowe ogony fosfolipidów skierowane są do wnętrza błony, a hydrofilowe główki na zewnątrz. Dyfuzja prosta przebiega zgodnie z gradientem stężeń i nie wymaga ATP."
+  },
+  {
+    "id": "kom-transport-tf",
+    "type": "true-false",
+    "topic": "Transport przez błonę",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących transportu przez błonę.",
+    "statements": [
+      {
+        "text": "Transport aktywny zachodzi wbrew gradientowi stężeń i wymaga ATP.",
+        "answer": true
+      },
+      {
+        "text": "Dyfuzja wspomagana zachodzi z udziałem białek błonowych.",
+        "answer": true
+      },
+      {
+        "text": "Egzocytoza polega na pobieraniu substancji do wnętrza komórki.",
+        "answer": false
+      },
+      {
+        "text": "Fagocytoza jest rodzajem endocytozy.",
+        "answer": true
+      }
+    ],
+    "explanation": "Egzocytoza polega na wydzielaniu substancji na zewnątrz komórki. Pobieranie substancji do wnętrza to endocytoza."
+  },
+  {
+    "id": "kom-osmoza-tf",
+    "type": "true-false",
+    "topic": "Osmoza",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących osmozy.",
+    "statements": [
+      {
+        "text": "Osmoza to dyfuzja wody przez błonę półprzepuszczalną.",
+        "answer": true
+      },
+      {
+        "text": "Plazmoliza zachodzi w komórce roślinnej umieszczonej w roztworze hipertonicznym.",
+        "answer": true
+      },
+      {
+        "text": "Komórka roślinna w roztworze hipotonicznym pęka, bo nie ma ściany komórkowej.",
+        "answer": false
+      },
+      {
+        "text": "Tonoplast jest błoną otaczającą wakuolę.",
+        "answer": true
+      }
+    ],
+    "explanation": "Komórka roślinna ma ścianę komórkową, która chroni ją przed pęknięciem w roztworze hipotonicznym. Zamiast tego rośnie jej turgor."
+  },
+  {
+    "id": "kom-jadro-rybosomy-tf",
+    "type": "true-false",
+    "topic": "Jądro i rybosomy",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących jądra i rybosomów.",
+    "statements": [
+      {
+        "text": "Otoczka jądrowa składa się z dwóch błon z porami jądrowymi.",
+        "answer": true
+      },
+      {
+        "text": "Podjednostki rybosomów powstają w jąderku.",
+        "answer": true
+      },
+      {
+        "text": "Rybosomy są otoczone pojedynczą błoną.",
+        "answer": false
+      },
+      {
+        "text": "Rybosomy uczestniczą w replikacji DNA.",
+        "answer": false
+      }
+    ],
+    "explanation": "Rybosomy nie mają błony i uczestniczą w syntezie białek (translacji). Replikacja DNA zachodzi w jądrze."
+  },
+  {
+    "id": "kom-blony-wewn-tf",
+    "type": "true-false",
+    "topic": "Błony wewnątrzkomórkowe",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących błon wewnątrzkomórkowych.",
+    "statements": [
+      {
+        "text": "Szorstka siateczka śródplazmatyczna ma na powierzchni rybosomy.",
+        "answer": true
+      },
+      {
+        "text": "Lizosomy zawierają enzymy hydrolityczne.",
+        "answer": true
+      },
+      {
+        "text": "Aparat Golgiego syntetyzuje ATP.",
+        "answer": false
+      },
+      {
+        "text": "Kompartmentacja pozwala na równoczesny przebieg różnych reakcji w odrębnych przedziałach.",
+        "answer": true
+      }
+    ],
+    "explanation": "ATP syntetyzowane jest głównie w mitochondriach i chloroplastach. Aparat Golgiego modyfikuje i sortuje białka oraz lipidy."
+  },
+  {
+    "id": "kom-organella-tf",
+    "type": "true-false",
+    "topic": "Mitochondria i plastydy",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących mitochondriów i plastydów.",
+    "statements": [
+      {
+        "text": "Błona wewnętrzna mitochondrium tworzy grzebienie.",
+        "answer": true
+      },
+      {
+        "text": "Chromoplasty zawierają głównie barwniki karotenoidowe.",
+        "answer": true
+      },
+      {
+        "text": "Chloroplasty i mitochondria mają własny kolisty DNA.",
+        "answer": true
+      },
+      {
+        "text": "Chloroplasty i mitochondria są otoczone pojedynczą błoną.",
+        "answer": false
+      }
+    ],
+    "explanation": "Mitochondria i chloroplasty mają dwie błony. To jeden z argumentów za ich endosymbiotycznym pochodzeniem."
+  },
+  {
+    "id": "kom-sciana-wakuola-tf",
+    "type": "true-false",
+    "topic": "Ściana komórkowa i wakuola",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących ściany komórkowej i wakuoli.",
+    "statements": [
+      {
+        "text": "Ściana komórkowa roślin zbudowana jest z celulozy.",
+        "answer": true
+      },
+      {
+        "text": "Ściana komórkowa grzybów zbudowana jest z chityny.",
+        "answer": true
+      },
+      {
+        "text": "Wakuola roślinna bierze udział w utrzymywaniu turgoru.",
+        "answer": true
+      },
+      {
+        "text": "Komórki zwierzęce mają ścianę komórkową zbudowaną z celulozy.",
+        "answer": false
+      }
+    ],
+    "explanation": "Komórki zwierzęce nie mają ściany komórkowej. Ściana roślin zawiera celulozę, a ściana grzybów chitynę."
+  },
+  {
+    "id": "kom-cytoszkielet-tf",
+    "type": "true-false",
+    "topic": "Cytoszkielet",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących cytoszkieletu i różnic między komórkami.",
+    "statements": [
+      {
+        "text": "Cytoszkielet uczestniczy w transporcie wewnątrzkomórkowym i podziałach komórki.",
+        "answer": true
+      },
+      {
+        "text": "Mikrotubule zbudowane są z tubuliny.",
+        "answer": true
+      },
+      {
+        "text": "Komórki prokariotyczne mają jądro komórkowe otoczone otoczką jądrową.",
+        "answer": false
+      },
+      {
+        "text": "Rybosomy prokariotów (70S) są mniejsze niż rybosomy eukariontów (80S).",
+        "answer": true
+      }
+    ],
+    "explanation": "Komórki prokariotyczne nie mają jądra, a ich DNA znajduje się w nukleoidzie. Rybosomy prokariotyczne są mniejsze niż eukariotyczne."
+  }
+]

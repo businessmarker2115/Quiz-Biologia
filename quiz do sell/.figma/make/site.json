@@ -1,0 +1,10 @@
+{
+  "description": "Interaktywny quiz po polsku pomaga maturzystom powtarzać mszaki i paprotniki, sprawdzać wiedzę i utrwalać błędne odpowiedzi.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

@@ -1,0 +1,572 @@
+[
+  {
+    "answer": 2,
+    "explanation": "Enzym obniża energię aktywacji, dzięki czemu więcej cząsteczek substratu może wejść w reakcję. Nie zmienia energii swobodnej substratów ani produktów, więc nie przesuwa równowagi reakcji i sam się nie zużywa.",
+    "id": "met-enzym-energia-aktywacji",
+    "options": [
+      "Dostarcza energii potrzebnej do zajścia reakcji endoergicznej",
+      "Zmienia położenie stanu równowagi reakcji na korzyść produktów",
+      "Obniża energię aktywacji reakcji, nie zmieniając jej bilansu energetycznego",
+      "Zużywa się w reakcji, oddając energię substratom"
+    ],
+    "prompt": "W jaki sposób enzym przyspiesza przebieg reakcji chemicznej w komórce?",
+    "topic": "Enzymy",
+    "type": "single"
+  },
+  {
+    "answer": 0,
+    "explanation": "Kształt i właściwości chemiczne centrum aktywnego sprawiają, że enzym wiąże tylko określone substraty (model indukowanego dopasowania). Pułapka CKE: enzym jest specyficzny zarówno względem substratu, jak i rodzaju katalizowanej reakcji.",
+    "id": "met-enzym-centrum-aktywne",
+    "options": [
+      "Budowa centrum aktywnego, do którego pasuje określony substrat",
+      "Liczba podjednostek białkowych w cząsteczce enzymu",
+      "Obecność wiązań peptydowych w łańcuchu polipeptydowym",
+      "Temperatura, w której enzym pracuje najszybciej"
+    ],
+    "prompt": "Co decyduje o specyficzności enzymu względem substratu?",
+    "topic": "Enzymy",
+    "type": "single"
+  },
+  {
+    "answer": 1,
+    "explanation": "NAD⁺ i FAD przyjmują elektrony i protony, przechodząc odpowiednio w NADH i FADH₂, a potem oddają je np. w łańcuchu oddechowym. ATP jest nośnikiem energii, a nie koenzymem oksydoredukcyjnym.",
+    "id": "met-enzym-koenzym",
+    "options": [
+      "ATP i ADP",
+      "NAD⁺ i FAD",
+      "DNA i RNA",
+      "Chlorofil a i chlorofil b"
+    ],
+    "prompt": "Które z wymienionych cząsteczek pełnią funkcję koenzymów przenoszących elektrony lub atomy wodoru?",
+    "topic": "Enzymy",
+    "type": "single"
+  },
+  {
+    "answer": 3,
+    "explanation": "Inhibitor kompetycyjny zajmuje centrum aktywne, więc substrat nie może się z nim związać; jego działanie można osłabić, zwiększając stężenie substratu. Inhibitor niekompetycyjny wiąże się natomiast poza centrum aktywnym (allosterycznie).",
+    "id": "met-inhibicja-kompetycyjna",
+    "options": [
+      "Łączy się z enzymem poza centrum aktywnym i zmienia jego kształt",
+      "Niszczy wiązania peptydowe w cząsteczce enzymu",
+      "Wiąże substrat i uniemożliwia mu dotarcie do enzymu",
+      "Ma budowę podobną do substratu i współzawodniczy z nim o centrum aktywne"
+    ],
+    "prompt": "Inhibitor kompetycyjny hamuje działanie enzymu, ponieważ:",
+    "topic": "Enzymy",
+    "type": "single"
+  },
+  {
+    "answer": 1,
+    "explanation": "Wzrost temperatury najpierw przyspiesza reakcję (więcej zderzeń), ale po przekroczeniu optimum enzym ulega denaturacji. Pułapka CKE: denaturacja niszczy strukturę przestrzenną, ale nie zrywa wiązań peptydowych.",
+    "id": "met-enzym-temperatura",
+    "options": [
+      "Substraty ulegają denaturacji i nie mogą wiązać się z enzymem",
+      "Enzymy, jako białka, ulegają denaturacji i tracą strukturę przestrzenną centrum aktywnego",
+      "W wysokiej temperaturze cząsteczki poruszają się wolniej i rzadziej zderzają się z enzymem",
+      "Wysoka temperatura hamuje syntezę ATP potrzebnego enzymom do pracy"
+    ],
+    "prompt": "Dlaczego aktywność większości enzymów człowieka gwałtownie spada w temperaturze znacznie powyżej 40°C?",
+    "topic": "Enzymy",
+    "type": "single"
+  },
+  {
+    "answer": 0,
+    "explanation": "Gdy wszystkie centra aktywne są zajęte, dodanie substratu nie przyspieszy już reakcji — szybkość zależy wtedy od ilości enzymu. Enzym się nie zużywa, więc jego stężenie nie maleje w trakcie reakcji.",
+    "id": "met-enzym-stezenie-substratu",
+    "options": [
+      "Wszystkie cząsteczki enzymu mają zajęte centra aktywne i enzym jest wysycony substratem",
+      "Substrat zaczyna hamować własną przemianę w produkt",
+      "Enzym ulega zużyciu i jego ilość w roztworze maleje",
+      "Produkt reakcji przestaje powstawać po wyczerpaniu ATP"
+    ],
+    "prompt": "Szybkość reakcji enzymatycznej rośnie wraz ze stężeniem substratu, a potem osiąga stałą wartość maksymalną. Dzieje się tak, ponieważ:",
+    "topic": "Enzymy",
+    "type": "single"
+  },
+  {
+    "answer": 2,
+    "explanation": "Gdy produktu jest za dużo, hamuje on allosterycznie pierwszy enzym szlaku, co zapobiega jego nadprodukcji i oszczędza energię komórki.",
+    "id": "met-sprzezenie-zwrotne",
+    "options": [
+      "Produkt końcowy szlaku przyspiesza pierwszy enzym szlaku",
+      "Substrat początkowy hamuje ostatni enzym szlaku",
+      "Produkt końcowy szlaku hamuje enzym katalizujący jego pierwszy etap",
+      "Każdy enzym szlaku hamuje enzym poprzedzający go w szlaku"
+    ],
+    "prompt": "Na czym polega regulacja szlaku metabolicznego przez sprzężenie zwrotne ujemne?",
+    "topic": "Enzymy",
+    "type": "single"
+  },
+  {
+    "answer": 1,
+    "explanation": "ATP to adenozynotrifosforan: zasada azotowa adenina, pentoza ryboza i trzy reszty fosforanowe. Hydroliza ATP do ADP i fosforanu nieorganicznego uwalnia energię wykorzystywaną przez komórkę.",
+    "id": "met-atp-budowa",
+    "options": [
+      "Z tyminy, deoksyrybozy i trzech reszt fosforanowych",
+      "Z adeniny, rybozy i trzech reszt fosforanowych",
+      "Z adeniny, glukozy i dwóch reszt fosforanowych",
+      "Z cytozyny, rybozy i jednej reszty fosforanowej"
+    ],
+    "prompt": "Z jakich składników zbudowana jest cząsteczka ATP?",
+    "topic": "ATP i metabolizm",
+    "type": "single"
+  },
+  {
+    "answer": 3,
+    "explanation": "Anabolizm to synteza złożonych związków z prostszych, wymagająca dostarczenia energii (reakcje endoergiczne). Katabolizm to rozkład złożonych związków, w którym energia jest uwalniana (reakcje egzoergiczne).",
+    "id": "met-anabolizm-katabolizm",
+    "options": [
+      "Anabolizm: oddychanie komórkowe; katabolizm: fotosynteza",
+      "Anabolizm: trawienie białek; katabolizm: synteza białek",
+      "Anabolizm: glikoliza; katabolizm: cykl Calvina",
+      "Anabolizm: synteza białek i fotosynteza; katabolizm: oddychanie komórkowe i trawienie"
+    ],
+    "prompt": "Który zestaw poprawnie przyporządkowuje procesy do anabolizmu i katabolizmu?",
+    "topic": "ATP i metabolizm",
+    "type": "single"
+  },
+  {
+    "answer": 0,
+    "explanation": "Fosforylacja substratowa zachodzi m.in. w glikolizie i cyklu Krebsa i nie wymaga tlenu ani błon. Synteza ATP napędzana gradientem protonów to fosforylacja oksydacyjna (w mitochondrium) lub fotofosforylacja (w chloroplascie).",
+    "id": "met-fosforylacja-substratowa",
+    "options": [
+      "Bezpośrednim przeniesieniu reszty fosforanowej z substratu o wysokiej energii na ADP",
+      "Syntezie ATP przy udziale syntazy ATP i gradientu protonów",
+      "Przyłączaniu fosforanu do glukozy na początku glikolizy",
+      "Rozkładzie ATP na ADP i fosforan nieorganiczny"
+    ],
+    "prompt": "Fosforylacja substratowa polega na:",
+    "topic": "ATP i metabolizm",
+    "type": "single"
+  },
+  {
+    "answer": 2,
+    "explanation": "Tlen uwalniany w fotosyntezie pochodzi z fotolizy wody, co wykazano za pomocą izotopu ¹⁸O — to częsta pułapka CKE. Woda jest też dawcą elektronów i protonów do redukcji CO₂.",
+    "id": "met-fotosynteza-rownanie",
+    "options": [
+      "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂, przy czym tlen wydzielany pochodzi z dwutlenku węgla",
+      "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O, przy czym energia jest magazynowana w glukozie",
+      "6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O, przy czym tlen wydzielany pochodzi z wody",
+      "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂, przy czym wodór do redukcji CO₂ pochodzi z glukozy"
+    ],
+    "prompt": "Które zdanie poprawnie opisuje sumaryczne równanie fotosyntezy?",
+    "topic": "Fotosynteza",
+    "type": "single"
+  },
+  {
+    "answer": 1,
+    "explanation": "W błonach tylakoidów energia światła służy do syntezy ATP i NADPH, a ubocznie, w wyniku fotolizy wody, wydziela się tlen. Glukoza (a dokładniej triozy fosforanowe) powstaje dopiero w cyklu Calvina.",
+    "id": "met-faza-jasna",
+    "options": [
+      "Glukoza, ATP i NADH",
+      "ATP, NADPH i tlen",
+      "Pirogronian, ATP i dwutlenek węgla",
+      "RuBP, ATP i tlen"
+    ],
+    "prompt": "Które produkty powstają w fazie jasnej (zależnej od światła) fotosyntezy?",
+    "topic": "Fotosynteza",
+    "type": "single"
+  },
+  {
+    "answer": 3,
+    "explanation": "Rozszczepienie wody przy fotosystemie II uzupełnia elektrony utracone przez chlorofil, a protony przyczyniają się do powstania gradientu protonów. Produktem ubocznym jest O₂.",
+    "id": "met-fotoliza-wody",
+    "options": [
+      "Dostarcza dwutlenku węgla do cyklu Calvina",
+      "Dostarcza glukozy do oddychania komórkowego",
+      "Chłodzi chloroplast podczas intensywnego oświetlenia",
+      "Dostarcza elektronów i protonów oraz jest źródłem wydzielanego tlenu"
+    ],
+    "prompt": "Jaka jest rola fotolizy wody w fotosyntezie?",
+    "topic": "Fotosynteza",
+    "type": "single"
+  },
+  {
+    "answer": 0,
+    "explanation": "RuBisCO przyłącza CO₂ do pięciowęglowego RuBP, a niestabilny produkt rozpada się na dwie cząsteczki trójwęglowego 3-fosfoglicerynianu. Przyłączenie CO₂ do fosfoenolopirogronianu z powstaniem szczawiooctanu zachodzi u roślin C4 i CAM.",
+    "id": "met-cykl-calvina-etapy",
+    "options": [
+      "Rybulozobisfosforanu (RuBP) w reakcji katalizowanej przez RuBisCO",
+      "Glukozy, co prowadzi do powstania skrobi",
+      "Kwasu pirogronowego, co prowadzi do powstania acetylo-CoA",
+      "Szczawiooctanu w komórkach mezofilu"
+    ],
+    "prompt": "W cyklu Calvina dwutlenek węgla jest przyłączany do:",
+    "topic": "Fotosynteza",
+    "type": "single"
+  },
+  {
+    "answer": 2,
+    "explanation": "Cykl Calvina nie wymaga bezpośrednio światła, ale zależy od ATP i NADPH wytwarzanych w fazie jasnej. Pułapka CKE: nazwa „faza ciemna” nie oznacza, że zachodzi ona nocą — w naturze obie fazy przebiegają w dzień.",
+    "id": "met-cykl-calvina-energia",
+    "options": [
+      "Enzym RuBisCO ulega denaturacji bez światła",
+      "W ciemności aparaty szparkowe zamykają się i CO₂ nie dociera do chloroplastów",
+      "Do redukcji związków węgla i regeneracji RuBP potrzebne są ATP i NADPH z fazy jasnej",
+      "W ciemności chlorofil przestaje pochłaniać dwutlenek węgla"
+    ],
+    "prompt": "Dlaczego cykl Calvina, nazywany fazą ciemną, nie może długo zachodzić w ciemności?",
+    "topic": "Fotosynteza",
+    "type": "single"
+  },
+  {
+    "answer": 1,
+    "explanation": "Chlorofil najsilniej absorbuje światło niebieskie i czerwone, a najsłabiej zielone, dlatego liście widzimy jako zielone. Karotenoidy pochłaniają inne zakresy światła i chronią chlorofil przed nadmiarem energii.",
+    "id": "met-barwniki",
+    "options": [
+      "Chlorofil pochłania głównie światło zielone, a odbija czerwone i niebieskie",
+      "Chlorofil pochłania głównie światło czerwone i niebieskie, a zielone odbija i przepuszcza",
+      "Karotenoidy pochłaniają światło zielone i zamieniają je w ciepło",
+      "Ściany komórkowe komórek miękiszu zawierają zielony barwnik celulozowy"
+    ],
+    "prompt": "Dlaczego liście roślin są zielone?",
+    "topic": "Fotosynteza",
+    "type": "single"
+  },
+  {
+    "answer": 3,
+    "explanation": "U roślin C4 wiązanie CO₂ i cykl Calvina są rozdzielone przestrzennie między dwa typy komórek, dzięki czemu RuBisCO działa przy wysokim stężeniu CO₂ i rzadziej wiąże tlen. Otwieranie aparatów szparkowych nocą to cecha roślin CAM.",
+    "id": "met-rosliny-c4",
+    "options": [
+      "Otwierają aparaty szparkowe tylko nocą i magazynują CO₂ w postaci kwasu jabłkowego",
+      "Nie przeprowadzają cyklu Calvina, tylko fermentację",
+      "Mają chloroplasty pozbawione fotosystemu II, więc nie wydzielają tlenu",
+      "Wstępnie wiążą CO₂ w komórkach mezofilu i dostarczają go w wysokim stężeniu do komórek pochwy okołowiązkowej, ograniczając fotooddychanie"
+    ],
+    "prompt": "Na czym polega przystosowanie roślin C4 (np. kukurydzy) do warunków gorących i suchych?",
+    "topic": "Fotosynteza",
+    "type": "single"
+  },
+  {
+    "answer": 0,
+    "explanation": "U roślin CAM wiązanie CO₂ i cykl Calvina są rozdzielone w czasie: nocą aparaty są otwarte, a w dzień zamknięte, co ogranicza transpirację w gorącym, suchym klimacie.",
+    "id": "met-rosliny-cam",
+    "options": [
+      "Otwierają aparaty szparkowe nocą, wiążą CO₂ w kwas jabłkowy magazynowany w wakuoli, a w dzień wykorzystują go w cyklu Calvina przy zamkniętych aparatach",
+      "Nie mają aparatów szparkowych i pobierają CO₂ przez korzenie",
+      "Przeprowadzają fotosyntezę wyłącznie nocą, wykorzystując energię cieplną",
+      "Magazynują wodę w chloroplastach i nie potrzebują jej z gleby"
+    ],
+    "prompt": "Rośliny CAM, np. kaktusy i ananas, ograniczają utratę wody, ponieważ:",
+    "topic": "Fotosynteza",
+    "type": "single"
+  },
+  {
+    "answer": 1,
+    "explanation": "RuBisCO ma powinowactwo zarówno do CO₂, jak i do O₂. Gdy aparaty szparkowe są przymknięte i stężenie CO₂ spada, rośnie udział reakcji z tlenem, która nie daje zysku cukrów, a kosztuje energię.",
+    "id": "met-fotooddychanie",
+    "options": [
+      "Chlorofil zamiast światła pochłania tlen atmosferyczny",
+      "W wysokim stężeniu tlenu RuBisCO przyłącza O₂ zamiast CO₂, co prowadzi do utraty części wcześniej związanego węgla",
+      "Roślina oddycha szybciej w świetle i zużywa całą wytworzoną glukozę",
+      "Tlen hamuje fotolizę wody w fotosystemie II"
+    ],
+    "prompt": "Fotooddychanie u roślin C3 obniża wydajność fotosyntezy, ponieważ:",
+    "topic": "Fotosynteza",
+    "type": "single"
+  },
+  {
+    "answer": 2,
+    "explanation": "Zgodnie z prawem minimum Liebiga szybkość procesu ogranicza czynnik występujący w najmniejszej ilości. Po wysyceniu światłem fotosyntezę może ograniczać np. niedobór CO₂.",
+    "id": "met-czynniki-ograniczajace",
+    "options": [
+      "Chlorofil ulega trwałemu zniszczeniu przez silne światło",
+      "Roślina zamyka aparaty szparkowe w odpowiedzi na światło",
+      "Inny czynnik, np. stężenie CO₂ lub temperatura, stał się czynnikiem ograniczającym",
+      "Wszystkie cząsteczki wody w liściu uległy fotolizie"
+    ],
+    "prompt": "Intensywność fotosyntezy rośnie wraz z natężeniem światła, a potem przestaje rosnąć mimo dalszego doświetlania. Najbardziej prawdopodobna przyczyna to:",
+    "topic": "Czynniki ograniczające fotosyntezę",
+    "type": "single"
+  },
+  {
+    "answer": 1,
+    "explanation": "Glikoliza zachodzi w cytozolu wszystkich komórek i nie wymaga tlenu. Jej bilans netto to 2 cząsteczki ATP i 2 cząsteczki NADH na cząsteczkę glukozy.",
+    "id": "met-glikoliza",
+    "options": [
+      "Zachodzi w matrix mitochondrium i wymaga tlenu",
+      "Zachodzi w cytozolu, nie wymaga tlenu, a z jednej cząsteczki glukozy powstają dwie cząsteczki pirogronianu",
+      "Zachodzi w błonie wewnętrznej mitochondrium i wytwarza najwięcej ATP",
+      "Zachodzi w stromie chloroplastu i wytwarza glukozę z pirogronianu"
+    ],
+    "prompt": "Który opis glikolizy jest poprawny?",
+    "topic": "Oddychanie komórkowe",
+    "type": "single"
+  },
+  {
+    "answer": 0,
+    "explanation": "W glikolizie powstają 4 cząsteczki ATP w fosforylacji substratowej, ale 2 ATP są zużywane na jej początkowych etapach, więc zysk netto wynosi 2 ATP. Pułapka CKE: mylenie zysku brutto z netto.",
+    "id": "met-glikoliza-bilans",
+    "options": [
+      "2",
+      "4",
+      "8",
+      "32"
+    ],
+    "prompt": "Ile cząsteczek ATP powstaje netto w glikolizie z jednej cząsteczki glukozy?",
+    "topic": "Oddychanie komórkowe",
+    "type": "single"
+  },
+  {
+    "answer": 3,
+    "explanation": "Reakcja pomostowa łączy glikolizę z cyklem Krebsa: z każdej cząsteczki pirogronianu powstaje acetylo-CoA, jedna cząsteczka CO₂ i jedna cząsteczka NADH.",
+    "id": "met-reakcja-pomostowa",
+    "options": [
+      "Pirogronian jest redukowany do mleczanu, a NADH utleniany do NAD⁺",
+      "Glukoza jest rozkładana na dwie cząsteczki pirogronianu",
+      "Acetylo-CoA łączy się ze szczawiooctanem, tworząc cytrynian",
+      "Pirogronian w matrix mitochondrium przekształca się w acetylo-CoA, z wydzieleniem CO₂ i powstaniem NADH"
+    ],
+    "prompt": "W reakcji pomostowej (oksydacyjnej dekarboksylacji pirogronianu):",
+    "topic": "Oddychanie komórkowe",
+    "type": "single"
+  },
+  {
+    "answer": 2,
+    "explanation": "Cykl Krebsa nie zużywa bezpośrednio tlenu, ale zatrzymuje się bez niego, bo NADH i FADH₂ muszą być utleniane w łańcuchu oddechowym. Z jednej cząsteczki glukozy cykl zachodzi dwukrotnie.",
+    "id": "met-cykl-krebsa",
+    "options": [
+      "Zachodzi w cytozolu i nie wymaga obecności mitochondriów",
+      "Bezpośrednio zużywa tlen cząsteczkowy jako substrat",
+      "Zachodzi w matrix mitochondrium; utlenianie acetylo-CoA daje CO₂ oraz NADH, FADH₂ i GTP (ATP)",
+      "Jego głównym produktem jest glukoza magazynowana jako glikogen"
+    ],
+    "prompt": "Które zdanie poprawnie opisuje cykl Krebsa?",
+    "topic": "Oddychanie komórkowe",
+    "type": "single"
+  },
+  {
+    "answer": 1,
+    "explanation": "Tlen odbiera elektrony na końcu łańcucha oddechowego w błonie wewnętrznej mitochondrium. Bez tlenu łańcuch się zatrzymuje, NADH nie może być utleniany i oddychanie tlenowe ustaje.",
+    "id": "met-lancuch-oddechowy",
+    "options": [
+      "Jest dawcą elektronów dla łańcucha oddechowego",
+      "Jest końcowym akceptorem elektronów w łańcuchu oddechowym i łączy się z protonami, tworząc wodę",
+      "Jest substratem glikolizy zachodzącej w cytozolu",
+      "Jest potrzebny do przyłączenia CO₂ w cyklu Krebsa"
+    ],
+    "prompt": "Jaka jest rola tlenu w oddychaniu komórkowym tlenowym?",
+    "topic": "Oddychanie komórkowe",
+    "type": "single"
+  },
+  {
+    "answer": 0,
+    "explanation": "Łańcuch oddechowy pompuje protony do przestrzeni międzybłonowej, a ich powrót przez syntazę ATP napędza syntezę ATP (chemiosmoza). Ten sam mechanizm działa w tylakoidach chloroplastu.",
+    "id": "met-chemiosmoza",
+    "options": [
+      "Gradientowi protonów między przestrzenią międzybłonową a matrix, wykorzystywanemu przez syntazę ATP",
+      "Bezpośredniemu łączeniu ADP z fosforanem w matrix bez udziału energii",
+      "Energii światła pochłanianej przez błonę wewnętrzną mitochondrium",
+      "Rozkładowi glukozy w błonie zewnętrznej mitochondrium"
+    ],
+    "prompt": "Synteza większości ATP w oddychaniu tlenowym zachodzi dzięki:",
+    "topic": "Oddychanie komórkowe",
+    "type": "single"
+  },
+  {
+    "answer": 2,
+    "explanation": "NADH oddaje elektrony na początku łańcucha (kompleks I), a FADH₂ dalej (kompleks II), omijając jedną pompę protonową. Dlatego bilans ATP z FADH₂ jest niższy.",
+    "id": "met-nadh-fadh2",
+    "options": [
+      "FADH₂ nie zawiera elektronów, tylko protony",
+      "FADH₂ jest utleniany wyłącznie w cytozolu",
+      "Elektrony z FADH₂ wchodzą do łańcucha później, więc pompowanych jest mniej protonów",
+      "FADH₂ hamuje działanie syntazy ATP"
+    ],
+    "prompt": "Dlaczego utlenienie FADH₂ w łańcuchu oddechowym daje mniej ATP niż utlenienie NADH?",
+    "topic": "Oddychanie komórkowe",
+    "type": "single"
+  },
+  {
+    "answer": 3,
+    "explanation": "W fermentacji glukoza jest utleniana tylko częściowo, a produkty (mleczan lub etanol) zachowują dużo energii chemicznej. Pełne utlenienie glukozy do CO₂ i H₂O w oddychaniu tlenowym daje wielokrotnie więcej ATP.",
+    "id": "met-oddychanie-bilans",
+    "options": [
+      "Oba procesy dają tyle samo ATP, bo oba zaczynają się glikolizą",
+      "Fermentacja daje więcej ATP, bo nie wymaga tlenu",
+      "Oddychanie tlenowe daje netto 2 ATP, a fermentacja około 30 ATP",
+      "Oddychanie tlenowe daje około 30 cząsteczek ATP, a fermentacja tylko 2 cząsteczki ATP netto"
+    ],
+    "prompt": "Które zdanie poprawnie porównuje zysk energetyczny oddychania tlenowego i fermentacji z jednej cząsteczki glukozy?",
+    "topic": "Oddychanie komórkowe",
+    "type": "single"
+  },
+  {
+    "answer": 3,
+    "explanation": "Redukcja pirogronianu do mleczanu utlenia NADH do NAD⁺, który jest niezbędny w glikolizie. Sama fermentacja nie daje dodatkowego ATP — cały zysk (2 ATP netto) pochodzi z glikolizy.",
+    "id": "met-fermentacja-mleczanowa",
+    "options": [
+      "Wytworzenie dodatkowych cząsteczek ATP poza glikolizą",
+      "Przekształcenie mleczanu w glukozę bezpośrednio w mięśniu",
+      "Usunięcie nadmiaru dwutlenku węgla z komórki mięśniowej",
+      "Regeneracja NAD⁺, dzięki czemu glikoliza może dalej zachodzić i dostarczać ATP"
+    ],
+    "prompt": "Jaki jest główny cel fermentacji mleczanowej w mięśniach pracujących przy niedoborze tlenu?",
+    "topic": "Fermentacje",
+    "type": "single"
+  },
+  {
+    "answer": 0,
+    "explanation": "Pirogronian jest najpierw dekarboksylowany do aldehydu octowego z wydzieleniem CO₂ (to on spulchnia ciasto drożdżowe), a potem redukowany do etanolu, co regeneruje NAD⁺.",
+    "id": "met-fermentacja-alkoholowa",
+    "options": [
+      "Etanol i dwutlenek węgla",
+      "Kwas mlekowy i tlen",
+      "Kwas octowy i wodór",
+      "Glukoza i dwutlenek węgla"
+    ],
+    "prompt": "Który zestaw produktów powstaje w fermentacji alkoholowej przeprowadzanej przez drożdże?",
+    "topic": "Fermentacje",
+    "type": "single"
+  },
+  {
+    "explanation": "Enzym po reakcji wraca do pierwotnej postaci i może katalizować kolejne reakcje. Inhibitor niekompetycyjny wiąże się poza centrum aktywnym i zmienia kształt enzymu.",
+    "id": "met-enzymy-tf",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących enzymów.",
+    "statements": [
+      {
+        "answer": true,
+        "text": "Enzym obniża energię aktywacji reakcji, którą katalizuje."
+      },
+      {
+        "answer": false,
+        "text": "Po zakończeniu reakcji enzym jest zużyty i musi zostać zsyntetyzowany od nowa."
+      },
+      {
+        "answer": true,
+        "text": "Większość enzymów to białka, ale istnieją też katalityczne cząsteczki RNA (rybozymy)."
+      },
+      {
+        "answer": false,
+        "text": "Inhibitor niekompetycyjny wiąże się z centrum aktywnym enzymu."
+      }
+    ],
+    "topic": "Enzymy",
+    "type": "true-false"
+  },
+  {
+    "explanation": "Tlen pochodzi z fotolizy wody, a nie z CO₂. Faza jasna dostarcza ATP i NADPH wykorzystywanych w stromie w cyklu Calvina.",
+    "id": "met-fotosynteza-tf",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących fotosyntezy.",
+    "statements": [
+      {
+        "answer": true,
+        "text": "Faza jasna fotosyntezy zachodzi w błonach tylakoidów chloroplastu."
+      },
+      {
+        "answer": true,
+        "text": "Cykl Calvina zachodzi w stromie chloroplastu."
+      },
+      {
+        "answer": false,
+        "text": "Tlen wydzielany w fotosyntezie pochodzi z dwutlenku węgla."
+      },
+      {
+        "answer": true,
+        "text": "W cyklu Calvina CO₂ jest przyłączany do RuBP przez enzym RuBisCO."
+      }
+    ],
+    "topic": "Fotosynteza",
+    "type": "true-false"
+  },
+  {
+    "explanation": "Rośliny CAM otwierają aparaty nocą, a zamykają w dzień. Wszystkie rośliny C3, C4 i CAM przeprowadzają cykl Calvina — różnią się tylko sposobem wstępnego wiązania i dostarczania CO₂.",
+    "id": "met-c3c4cam-tf",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących roślin C3, C4 i CAM.",
+    "statements": [
+      {
+        "answer": true,
+        "text": "U roślin C4 pierwszym stabilnym produktem wiązania CO₂ jest związek czterowęglowy."
+      },
+      {
+        "answer": false,
+        "text": "Rośliny CAM otwierają aparaty szparkowe głównie w dzień, a zamykają nocą."
+      },
+      {
+        "answer": true,
+        "text": "U roślin C3 pierwszym stabilnym produktem cyklu Calvina jest związek trójwęglowy."
+      },
+      {
+        "answer": false,
+        "text": "Rośliny C4 i CAM nie przeprowadzają cyklu Calvina."
+      }
+    ],
+    "topic": "Fotosynteza",
+    "type": "true-false"
+  },
+  {
+    "explanation": "Cykl Krebsa i reakcja pomostowa zachodzą w matrix mitochondrium. W błonie wewnętrznej znajdują się białka łańcucha oddechowego i syntaza ATP.",
+    "id": "met-oddychanie-tf",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących oddychania komórkowego.",
+    "statements": [
+      {
+        "answer": true,
+        "text": "Glikoliza zachodzi w cytozolu i nie wymaga tlenu."
+      },
+      {
+        "answer": false,
+        "text": "Cykl Krebsa zachodzi w błonie wewnętrznej mitochondrium."
+      },
+      {
+        "answer": true,
+        "text": "Łańcuch oddechowy znajduje się w błonie wewnętrznej mitochondrium."
+      },
+      {
+        "answer": true,
+        "text": "W oddychaniu tlenowym glukoza jest całkowicie utleniana do CO₂ i H₂O."
+      }
+    ],
+    "topic": "Oddychanie komórkowe",
+    "type": "true-false"
+  },
+  {
+    "explanation": "Fermentacja daje tylko 2 ATP netto z glukozy, a oddychanie tlenowe około 30 ATP. Jej istotą jest odtworzenie NAD⁺ zużywanego w glikolizie.",
+    "id": "met-fermentacje-tf",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących fermentacji.",
+    "statements": [
+      {
+        "answer": true,
+        "text": "Fermentacja mleczanowa zachodzi m.in. w bakteriach mlekowych i w mięśniach przy niedoborze tlenu."
+      },
+      {
+        "answer": true,
+        "text": "W fermentacji alkoholowej wydziela się dwutlenek węgla."
+      },
+      {
+        "answer": false,
+        "text": "Fermentacja daje więcej ATP z cząsteczki glukozy niż oddychanie tlenowe."
+      },
+      {
+        "answer": true,
+        "text": "Główną rolą fermentacji jest regeneracja NAD⁺ dla glikolizy."
+      }
+    ],
+    "topic": "Fermentacje",
+    "type": "true-false"
+  },
+  {
+    "explanation": "ATP jest krótkoterminowym nośnikiem energii, stale wytwarzanym i zużywanym. Długoterminowo energię magazynują głównie tłuszcze oraz węglowodany zapasowe, np. glikogen i skrobia.",
+    "id": "met-metabolizm-tf",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących metabolizmu i ATP.",
+    "statements": [
+      {
+        "answer": true,
+        "text": "Reakcje anaboliczne wymagają dostarczenia energii."
+      },
+      {
+        "answer": true,
+        "text": "Hydroliza ATP do ADP i fosforanu nieorganicznego uwalnia energię wykorzystywaną przez komórkę."
+      },
+      {
+        "answer": false,
+        "text": "ATP jest długoterminowym magazynem energii w komórce, zastępującym tłuszcze i glikogen."
+      },
+      {
+        "answer": true,
+        "text": "Fosforylacja oksydacyjna zachodzi w mitochondrium i zależy od gradientu protonów."
+      }
+    ],
+    "topic": "ATP i metabolizm",
+    "type": "true-false"
+  }
+]
