@@ -8,6 +8,11 @@ import podzialyKomorkowe from './podzialy-komorkowe.json'
 import funkcjonowanieZwierzat from './funkcjonowanie-zwierzat.json'
 import ekspresjaGenow from './ekspresja-genow.json'
 import genetykaKlasyczna from './genetyka-klasyczna.json'
+import bakterieArcheowce from './bakterie-archeowce.json'
+import roznorodnoscZwierzat from './roznorodnosc-zwierzat.json'
+import wirusy from './wirusy.json'
+import biotechnologia from './biotechnologia.json'
+import ekologia from './ekologia.json'
 
 export type Section = {
   slug: string
@@ -88,7 +93,7 @@ export const sections: Section[] = [
     description: 'Budowa i życie bakterii, archeowce, choroby bakteryjne oraz znaczenie w przyrodzie.',
     intro: 'Zadania maturalne o bakteriach i archeowcach.',
     icon: 'bacteria',
-    questions: [],
+    questions: bakterieArcheowce as Question[],
   },
   {
     slug: 'grzyby',
@@ -128,7 +133,7 @@ export const sections: Section[] = [
     description: 'Symetria ciała, filogeneza i cechy głównych grup zwierząt.',
     intro: 'Zadania maturalne o różnorodności zwierząt.',
     icon: 'paw',
-    questions: [],
+    questions: roznorodnoscZwierzat as Question[],
   },
   {
     slug: 'funkcjonowanie-zwierzat',
@@ -148,7 +153,7 @@ export const sections: Section[] = [
     description: 'Budowa wirusów, cykle infekcyjne, retrowirusy i choroby wirusowe.',
     intro: 'Zadania maturalne o wirusach.',
     icon: 'virus',
-    questions: [],
+    questions: wirusy as Question[],
   },
   {
     slug: 'ekspresja-genow',
@@ -178,7 +183,7 @@ export const sections: Section[] = [
     description: 'PCR, GMO, klonowanie, komórki macierzyste i terapia genowa.',
     intro: 'Zadania maturalne z biotechnologii i inżynierii genetycznej.',
     icon: 'scissors',
-    questions: [],
+    questions: biotechnologia as Question[],
   },
   {
     slug: 'ewolucja',
@@ -198,7 +203,7 @@ export const sections: Section[] = [
     description: 'Tolerancja ekologiczna, populacje, zależności w ekosystemie i obieg materii.',
     intro: 'Zadania maturalne z ekologii.',
     icon: 'globe',
-    questions: [],
+    questions: ekologia as Question[],
   },
   {
     slug: 'roznorodnosc-biologiczna',

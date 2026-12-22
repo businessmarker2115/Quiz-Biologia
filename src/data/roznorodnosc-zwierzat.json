@@ -1,0 +1,548 @@
+[
+  {
+    "answer": 0,
+    "explanation": "Symetria promienista sprzyja odbieraniu bodźców i chwytaniu pokarmu ze wszystkich stron, co pasuje do osiadłego lub biernie unoszonego trybu życia parzydełkowców. Pułapka CKE: dorosłe szkarłupnie też są promieniste, ale jest to symetria wtórna – ich larwy są dwubocznie symetryczne.",
+    "id": "zwierz-symetria-promienista",
+    "options": [
+      "Parzydełkowców, np. meduz i ukwiałów, u których części ciała układają się wokół osi głównej",
+      "Płazińców, u których wyróżnia się przód i tył ciała oraz stronę grzbietową i brzuszną",
+      "Stawonogów, u których ciało jest podzielone na segmenty ułożone wzdłuż osi podłużnej",
+      "Strunowców, u których występuje symetria dwuboczna związana z aktywnym ruchem"
+    ],
+    "prompt": "Symetria promienista (radialna) jest charakterystyczna dla:",
+    "topic": "Symetria ciała",
+    "type": "single"
+  },
+  {
+    "answer": 1,
+    "explanation": "Ektoderma tworzy pokrycie ciała i układ nerwowy – dlatego np. cewka nerwowa kręgowców powstaje z płytki nerwowej ektodermy. Pułapka: skóra właściwa i mięśnie to pochodne mezodermy, a nie ektodermy, mimo że leżą tuż pod naskórkiem.",
+    "id": "zwierz-ektoderma",
+    "options": [
+      "Mięśnie, układ krążenia i układ wydalniczy",
+      "Naskórek (i jego wytwory) oraz układ nerwowy i narządy zmysłów",
+      "Nabłonek jelita, wątroba i trzustka",
+      "Kości, chrząstki i tkanka łączna właściwa"
+    ],
+    "prompt": "Z ektodermy, zewnętrznej warstwy zarodkowej, powstają przede wszystkim:",
+    "topic": "Warstwy zarodkowe",
+    "type": "single"
+  },
+  {
+    "answer": 2,
+    "explanation": "Z mezodermy powstają m.in. mięśnie, serce i naczynia, nerki, gonady oraz celoma. Pułapka CKE: parzydełkowce są dwuwarstwowe (ektoderma i endoderma) i nie mają mezodermy, choć mają komórki kurczliwe – nie są to jednak prawdziwe mięśnie.",
+    "id": "zwierz-mezoderma",
+    "options": [
+      "Wytworzenie jamy gastralnej pełniącej funkcję trawienną",
+      "Powstanie komórek parzydełkowych służących do obrony i polowania",
+      "Rozwój mięśni, układu krążenia, układu wydalniczego i szkieletu wewnętrznego oraz powstanie celomy",
+      "Wytworzenie nabłonka wyścielającego przewód pokarmowy"
+    ],
+    "prompt": "Obecność mezodermy, czyli trzeciej warstwy zarodkowej, umożliwiła zwierzętom przede wszystkim:",
+    "topic": "Warstwy zarodkowe",
+    "type": "single"
+  },
+  {
+    "answer": 3,
+    "explanation": "Endoderma wyściela prajelito gastruli, więc daje nabłonek jelita i gruczołów z nim związanych, a także nabłonek układu oddechowego. Pułapka: płuca i wątroba zawierają też tkanki mezodermalne (naczynia, mięśnie), ale ich nabłonek jest endodermalny.",
+    "id": "zwierz-endoderma",
+    "options": [
+      "Układ nerwowy i narządy zmysłów",
+      "Mięśnie szkieletowe i serce",
+      "Naskórek, włosy i paznokcie",
+      "Nabłonek przewodu pokarmowego oraz wątroba, trzustka i płuca (ich nabłonek)"
+    ],
+    "prompt": "Z endodermy powstają:",
+    "topic": "Warstwy zarodkowe",
+    "type": "single"
+  },
+  {
+    "answer": 0,
+    "explanation": "U płazińców brak celomy; wnętrze ciała wypełnia tkanka łączna – parenchyma. Pułapka CKE: jamę gastralną z jednym otworem mają parzydełkowce, a jamę wysłaną nabłonkiem tylko od zewnątrz (pseudocelomę) – nicienie.",
+    "id": "zwierz-acelomatyczne",
+    "options": [
+      "Nie mają wtórnej jamy ciała – przestrzeń między jelitem a ścianą ciała wypełnia parenchyma",
+      "Mają jamę ciała wysłaną nabłonkiem tylko od strony ściany ciała",
+      "Mają celomę podzieloną przegrodami na segmenty",
+      "Ich jama ciała jest jednocześnie jamą trawienną z jednym otworem"
+    ],
+    "prompt": "Płazińce zalicza się do zwierząt acelomatycznych, ponieważ:",
+    "topic": "Jamy ciała",
+    "type": "single"
+  },
+  {
+    "answer": 1,
+    "explanation": "Pseudoceloma nicieni to pozostałość blastocelu; płyn pod ciśnieniem współpracuje z mięśniami podłużnymi jako szkielet hydrostatyczny. Pułapka: celomę zredukowaną głównie do jamy okołosercowej mają mięczaki i stawonogi, a brak jamy ciała – płazińce.",
+    "id": "zwierz-pseudoceloma",
+    "options": [
+      "Ich jama ciała jest całkowicie wysłana nabłonkiem mezodermalnym",
+      "Jama ciała nie jest wysłana nabłonkiem mezodermalnym od strony jelita, a płyn w niej pełni m.in. funkcję szkieletu hydrostatycznego",
+      "W ogóle nie mają jamy ciała, a wnętrze wypełnia parenchyma",
+      "Ich celoma jest zredukowana do jamy okołosercowej"
+    ],
+    "prompt": "Nicienie mają pseudocelomę (pierwotną jamę ciała), co oznacza, że:",
+    "topic": "Jamy ciała",
+    "type": "single"
+  },
+  {
+    "answer": 2,
+    "explanation": "Celoma jest wysłana nabłonkiem mezodermalnym i oddziela jelito od ściany ciała, umożliwiając m.in. niezależne ruchy jelita i gromadzenie narządów. Pułapka CKE: u mięczaków i stawonogów celoma jest silnie zredukowana, ale nadal występuje – nie wolno ich zaliczać do acelomatycznych.",
+    "id": "zwierz-celoma-znaczenie",
+    "options": [
+      "Parzydełkowców i płazińców",
+      "Nicieni i płazińców",
+      "Pierścienic, mięczaków, stawonogów, szkarłupni i strunowców",
+      "Wyłącznie u kręgowców"
+    ],
+    "prompt": "Celoma (wtórna jama ciała) występuje u:",
+    "topic": "Jamy ciała",
+    "type": "single"
+  },
+  {
+    "answer": 3,
+    "explanation": "Nazwy grup pochodzą od losu pragęby: pierwouste – pragęba = gęba, wtórouste – pragęba = odbyt, gęba powstaje na nowo. Pułapka: szkarłupnie wyglądają „prymitywnie”, ale filogenetycznie są bliżej strunowców niż stawonogów, bo należą do wtóroustych.",
+    "id": "zwierz-pierwo-wtorouste",
+    "options": [
+      "U wtóroustych pragęba gastruli staje się otworem gębowym, a odbyt powstaje wtórnie",
+      "U wtóroustych bruzdkowanie jest spiralne i deterministyczne",
+      "Wtórouste nie mają mezodermy, a pierwouste ją mają",
+      "U wtóroustych pragęba staje się odbytem (lub zamyka się), a otwór gębowy powstaje wtórnie; bruzdkowanie jest promieniste i niedeterministyczne"
+    ],
+    "prompt": "Zwierzęta wtórouste (Deuterostomia), do których należą szkarłupnie i strunowce, różnią się od pierwoustych (Protostomia) m.in. tym, że:",
+    "topic": "Filogeneza zwierząt",
+    "type": "single"
+  },
+  {
+    "answer": 0,
+    "explanation": "Parzydełkowce są dwuwarstwowe, mają jamę chłonąco-trawiącą (gastralną) i knidocyty, np. na czułkach. Pułapka CKE: brak odbytu oznacza, że niestrawione resztki usuwane są przez otwór gębowy – nie mylić z drożnym przewodem pokarmowym nicieni.",
+    "id": "zwierz-parzydelkowce-cechy",
+    "options": [
+      "Występowanie komórek parzydełkowych (knidocytów) oraz jamy gastralnej z jednym otworem pełniącym funkcję gęby i odbytu",
+      "Przewód pokarmowy z otworem gębowym i odbytowym oraz układ krążenia typu otwartego",
+      "Segmentowane ciało i odnóża stawowate służące do lokomocji",
+      "Płaszcz wytwarzający muszlę i tarka (radula) do zeskrobywania pokarmu"
+    ],
+    "prompt": "Charakterystyczną cechą parzydełkowców jest:",
+    "topic": "Parzydełkowce",
+    "type": "single"
+  },
+  {
+    "answer": 1,
+    "explanation": "Typowy cykl: meduza wytwarza gamety, z zygoty powstaje larwa planula, z niej polip, a polip przez strobilizację lub pączkowanie daje młode meduzy. Pułapka: nie wszystkie parzydełkowce mają oba pokolenia – ukwiały występują tylko jako polipy, a niektóre meduzy zredukowały stadium polipa.",
+    "id": "zwierz-polip-meduza",
+    "options": [
+      "Meduza rozmnaża się bezpłciowo przez pączkowanie, a polip wyłącznie płciowo",
+      "Polip (postać osiadła) rozmnaża się głównie bezpłciowo, a meduza (postać wolno pływająca) – płciowo",
+      "Polip i meduza są dwiema płciami tego samego pokolenia",
+      "Z zapłodnionego jaja meduzy zawsze bezpośrednio rozwija się dorosła meduza"
+    ],
+    "prompt": "U wielu parzydełkowców występuje przemiana pokoleń, w której:",
+    "topic": "Parzydełkowce",
+    "type": "single"
+  },
+  {
+    "answer": 2,
+    "explanation": "Spłaszczone ciało skraca drogę dyfuzji, więc wypławkowi wystarczają wymiana gazowa przez powłoki i rozgałęzione jelito; protonefrydia usuwają nadmiar wody i produkty przemiany materii. Pułapka CKE: jelito płazińców jest ślepo zakończone (bez odbytu), a wylinka to cecha nicieni i stawonogów.",
+    "id": "zwierz-plazince-cechy",
+    "options": [
+      "Zamkniętym układem krążenia i skrzelami zewnętrznymi",
+      "Drożnym przewodem pokarmowym i odbytem na końcu ciała",
+      "Brakiem układu krążenia i oddechowego, wymianą gazową przez powierzchnię ciała oraz protonefrydiami z komórkami płomykowymi",
+      "Chitynowym oskórkiem zrzucanym podczas wylinki"
+    ],
+    "prompt": "Wolno żyjące płazińce, np. wypławek, charakteryzują się:",
+    "topic": "Płazińce",
+    "type": "single"
+  },
+  {
+    "answer": 3,
+    "explanation": "Tasiemiec żyje w środowisku bogatym w strawiony pokarm, więc układ pokarmowy i narządy zmysłów uległy redukcji, a rozród jest niezwykle wydajny. Pułapka: brak jelita nie jest „prymitywnością”, lecz wtórną redukcją związaną z pasożytnictwem – wolno żyjące płazińce jelito mają.",
+    "id": "zwierz-tasiemiec-przystosowania",
+    "options": [
+      "Brak przewodu pokarmowego i wchłanianie pokarmu całą powierzchnią ciała",
+      "Główka (skoleks) z przyssawkami i haczykami do przyczepiania się do ściany jelita",
+      "Ogromna liczba członów (proglotydów) z narządami rozrodczymi i produkcja wielkiej liczby jaj",
+      "Dobrze rozwinięte oczy i czułki umożliwiające aktywne wyszukiwanie pokarmu"
+    ],
+    "prompt": "Przystosowaniem tasiemca do pasożytnictwa w jelicie żywiciela NIE jest:",
+    "topic": "Płazińce",
+    "type": "single"
+  },
+  {
+    "answer": 0,
+    "explanation": "Motylica wątrobowa: jaja z kałem trafiają do wody, larwa wnika do błotniarki, cerkarie opuszczają ślimaka i encystują na roślinach jako metacerkarie, zjadane przez żywiciela ostatecznego. Pułapka CKE: wągry w mięśniach bydła/świni to stadium tasiemców, nie motylicy.",
+    "id": "zwierz-motylica-zywiciel",
+    "options": [
+      "Ślimak wodny (błotniarka), w którym rozwijają się larwy, a ostatecznym – ssak roślinożerny lub człowiek",
+      "Bydło, w którego mięśniach tworzą się wągry",
+      "Człowiek, w którego jelicie żyje dorosła motylica",
+      "Ryba, w której skrzelach rozwijają się cerkarie"
+    ],
+    "prompt": "W cyklu rozwojowym motylicy wątrobowej żywicielem pośrednim jest:",
+    "topic": "Płazińce",
+    "type": "single"
+  },
+  {
+    "answer": 1,
+    "explanation": "Nicienie mają pseudocelomę, tylko mięśnie podłużne (stąd wijące ruchy), drożne jelito i grubą kutikulę chroniącą przed enzymami żywiciela. Pułapka: płazińce są w większości obojnakami, a nicienie rozdzielnopłciowe – częste odwrócenie na maturze.",
+    "id": "zwierz-nicienie-cechy",
+    "options": [
+      "Mają ciało spłaszczone grzbietobrzusznie i ślepo zakończone jelito",
+      "Mają ciało obłe w przekroju, drożny przewód pokarmowy z odbytem, oskórek zrzucany w wylince i są zwykle rozdzielnopłciowe",
+      "Są obojnakami o ciele podzielonym na segmenty z odnóżami",
+      "Nie mają mezodermy ani mięśni"
+    ],
+    "prompt": "Nicienie różnią się od płazińców m.in. tym, że:",
+    "topic": "Nicienie",
+    "type": "single"
+  },
+  {
+    "answer": 2,
+    "explanation": "Samica owsika składa jaja w okolicy odbytu, co powoduje świąd; jaja przenoszone na rękach do ust zamykają cykl (autoinwazja). Pułapka CKE: przez skórę wnikają larwy np. tęgoryjca, a wągry w mięsie to tasiemce – nie mylić dróg zarażenia pasożytów.",
+    "id": "zwierz-glista-owsik",
+    "options": [
+      "Zjedzenie niedogotowanego mięsa wieprzowego z wągrami",
+      "Ukąszenie komara przenoszącego larwy",
+      "Połknięcie jaj owsika, np. z brudnych rąk lub kurzu, po czym larwy wylęgają się w jelicie",
+      "Przeniknięcie larw przez nieuszkodzoną skórę stóp z gleby"
+    ],
+    "prompt": "Zarażenie człowieka owsikiem następuje najczęściej przez:",
+    "topic": "Nicienie",
+    "type": "single"
+  },
+  {
+    "answer": 3,
+    "explanation": "Metameria i celoma wypełniona płynem współpracują ze szczecinkami i mięśniami przy ryciu w glebie; zamknięty układ krążenia sprawnie rozprowadza tlen pobrany przez skórę. Pułapka: pierścienice nie mają tchawków ani otwartego krążenia – to cechy stawonogów.",
+    "id": "zwierz-pierscienice-metameria",
+    "options": [
+      "Otwarty układ krążenia i tchawki jako narządy oddechowe",
+      "Ciało niesegmentowane i pseudocelomę wypełnioną płynem",
+      "Płaszcz i muszlę chroniącą worek trzewiowy",
+      "Ciało podzielone na segmenty (metameria), celomę, zamknięty układ krążenia i oddychanie całą powierzchnią wilgotnej skóry"
+    ],
+    "prompt": "Dżdżownica, przedstawicielka pierścienic, ma:",
+    "topic": "Pierścienice",
+    "type": "single"
+  },
+  {
+    "answer": 0,
+    "explanation": "Morskie wieloszczety są aktywniejsze od dżdżownic: parapodia działają jak wiosła i skrzela, a głowa ma oczy i czułki. Pułapka CKE: pasożytami ssącymi krew są pijawki (też pierścienice, ale bez szczecinek i z przyssawkami), a nie wieloszczety.",
+    "id": "zwierz-wieloszczety-pijawki",
+    "options": [
+      "Mają parapodia – wyrostki segmentów ze szczecinkami, służące do lokomocji i często wymiany gazowej, oraz lepiej rozwinięte narządy zmysłów głowy",
+      "Nie mają segmentacji ciała ani celomy",
+      "Są wyłącznie pasożytami ssącymi krew kręgowców",
+      "Mają chitynowy pancerz i odnóża stawowate"
+    ],
+    "prompt": "Wieloszczety, np. nereida, różnią się od skąposzczetów, np. dżdżownicy, tym, że:",
+    "topic": "Pierścienice",
+    "type": "single"
+  },
+  {
+    "answer": 1,
+    "explanation": "U ślimaka noga służy do pełzania, a worek trzewiowy mieści narządy wewnętrzne; płaszcz wytwarza muszlę i ogranicza jamę płaszczową ze skrzelami lub płucem. Pułapka: u małży głowa zanikła, a u głowonogów noga przekształciła się w ramiona i lejek – plan budowy jest ten sam, ale silnie zmodyfikowany.",
+    "id": "zwierz-mieczaki-budowa",
+    "options": [
+      "Głowotułów i odwłok z czterema parami odnóży krocznych",
+      "Głowę, nogę (narząd ruchu) i worek trzewiowy okryty płaszczem, który u wielu gatunków wytwarza muszlę",
+      "Segmentowane ciało z parapodiami i szczecinkami",
+      "Tarczę centralną i pięć ramion z nóżkami ambulakralnymi"
+    ],
+    "prompt": "Plan budowy mięczaków obejmuje:",
+    "topic": "Mięczaki",
+    "type": "single"
+  },
+  {
+    "answer": 2,
+    "explanation": "Aktywne drapieżnictwo głowonogów wymaga sprawnego krążenia (zamkniętego, w przeciwieństwie do otwartego u ślimaków i małży) i rozwiniętych zmysłów. Pułapka CKE: „mięczaki mają otwarty układ krążenia” to uogólnienie z wyjątkiem głowonogów.",
+    "id": "zwierz-glowonogi",
+    "options": [
+      "Brakiem układu nerwowego i osiadłym trybem życia",
+      "Dwuklapową muszlą i filtracyjnym odżywianiem bez tarki",
+      "Zamkniętym układem krążenia, dobrze rozwiniętym mózgiem i oczami oraz ruchem odrzutowym za pomocą lejka",
+      "Płucem w jamie płaszczowej i muszlą skręconą spiralnie"
+    ],
+    "prompt": "Głowonogi, np. ośmiornica i kałamarnica, wyróżniają się wśród mięczaków:",
+    "topic": "Mięczaki",
+    "type": "single"
+  },
+  {
+    "answer": 3,
+    "explanation": "Skrzela małży pełnią podwójną funkcję: oddechową i filtracyjną, a syfony doprowadzają i odprowadzają wodę. Pułapka: tarka występuje u ślimaków i głowonogów, ale małże – mimo że są mięczakami – jej nie mają, bo nie potrzebują jej przy filtracji.",
+    "id": "zwierz-malze",
+    "options": [
+      "Drapieżnie, chwytając ofiarę ramionami z przyssawkami",
+      "Zeskrobując glony tarką (radulą) ze skał",
+      "Pasożytniczo, ssąc krew ryb",
+      "Filtrując wodę przez skrzela, na których osadzają się cząstki pokarmu; nie mają głowy ani tarki"
+    ],
+    "prompt": "Małże, np. omułek i racicznica, odżywiają się głównie:",
+    "topic": "Mięczaki",
+    "type": "single"
+  },
+  {
+    "answer": 0,
+    "explanation": "Sztywny egzoszkielet to jednocześnie ochrona, przyczep mięśni i bariera przed wysychaniem, ale wzrost możliwy jest skokowo, po wylince. Pułapka CKE: chityna to polisacharyd zawierający azot, nie celuloza; wylinkę przechodzą też nicienie, ale ich oskórek nie jest stawowatym pancerzem.",
+    "id": "zwierz-stawonogi-pancerz",
+    "options": [
+      "Chroni ciało i daje przyczep mięśniom, ale ogranicza wzrost, dlatego zwierzę okresowo zrzuca go podczas wylinki sterowanej hormonem ekdyzonem",
+      "Rośnie razem ze zwierzęciem przez całe życie, więc wylinka nie jest potrzebna",
+      "Występuje tylko u skorupiaków wodnych, a owady mają skórę jak kręgowce",
+      "Jest zbudowany z celulozy i pełni funkcję szkieletu wewnętrznego"
+    ],
+    "prompt": "Chitynowy oskórek (pancerz zewnętrzny) stawonogów:",
+    "topic": "Stawonogi",
+    "type": "single"
+  },
+  {
+    "answer": 1,
+    "explanation": "Trzy pary odnóży i (zwykle) skrzydła na tułowiu to znak rozpoznawczy owadów; tchawki doprowadzają powietrze bezpośrednio do tkanek. Pułapka: pająk nie jest owadem – ma 4 pary odnóży i nie ma czułków ani skrzydeł; wiele par odnóży mają wije.",
+    "id": "zwierz-owady",
+    "options": [
+      "Czterema parami odnóży krocznych i brakiem czułków",
+      "Ciałem podzielonym na głowę, tułów i odwłok, trzema parami odnóży na tułowiu, jedną parą czułków i oddychaniem tchawkami",
+      "Dwiema parami czułków i skrzelami ukrytymi pod pancerzem głowotułowia",
+      "Wieloma segmentami, z których każdy ma parę odnóży"
+    ],
+    "prompt": "Owady charakteryzują się:",
+    "topic": "Stawonogi",
+    "type": "single"
+  },
+  {
+    "answer": 2,
+    "explanation": "Brak czułków i 4 pary odnóży odróżniają pajęczaki od owadów; szczękoczułki służą do chwytania/wstrzykiwania jadu, a oddychanie odbywa się płucotchawkami i/lub tchawkami. Pułapka CKE: kleszcz też jest pajęczakiem, a nie owadem, mimo pasożytniczego trybu życia.",
+    "id": "zwierz-pajeczaki",
+    "options": [
+      "Trzy pary odnóży, skrzydła i jedną parę czułków",
+      "Dwie pary czułków i odnóża przekształcone w szczypce",
+      "Ciało podzielone na głowotułów i odwłok, cztery pary odnóży krocznych, brak czułków oraz szczękoczułki i nogogłaszczki",
+      "Ciało zbudowane z licznych jednakowych segmentów z parapodiami"
+    ],
+    "prompt": "Pajęczaki, np. pająki i kleszcze, mają:",
+    "topic": "Stawonogi",
+    "type": "single"
+  },
+  {
+    "answer": 3,
+    "explanation": "Dwie pary czułków to cecha diagnostyczna skorupiaków; większość żyje w wodzie i oddycha skrzelami, a pancerz bywa wysycony solami wapnia. Pułapka: stonoga murowa (prosionek) mimo lądowego życia jest skorupiakiem, a nie owadem.",
+    "id": "zwierz-skorupiaki",
+    "options": [
+      "Brakiem odnóży stawowatych i chitynowego oskórka",
+      "Oddychaniem wyłącznie płucotchawkami",
+      "Ciałem podzielonym na głowę, tułów i odwłok z trzema parami odnóży",
+      "Występowaniem dwóch par czułków oraz oddychaniem skrzelami (u form wodnych)"
+    ],
+    "prompt": "Skorupiaki, np. rak i krewetka, różnią się od owadów i pajęczaków m.in.:",
+    "topic": "Stawonogi",
+    "type": "single"
+  },
+  {
+    "answer": 0,
+    "explanation": "U motyla gąsienica żeruje na liściach, a motyl pije nektar – rozdzielenie nisz ogranicza konkurencję między stadiami. Pułapka CKE: przeobrażenie niezupełne (np. konik polny, ważka) nie ma poczwarki, a nimfa przypomina dorosłego; ważka ma nimfę wodną, ale to nadal przeobrażenie niezupełne.",
+    "id": "zwierz-przeobrazenie",
+    "options": [
+      "Występuje stadium poczwarki, a larwa różni się od postaci dorosłej budową, trybem życia i często pokarmem",
+      "Larwa jest miniaturą dorosłego owada i rośnie przez kolejne wylinki bez poczwarki",
+      "Postać dorosła nie ma skrzydeł ani odnóży",
+      "Rozwój odbywa się bez linienia oskórka"
+    ],
+    "prompt": "Przeobrażenie zupełne (holometabolia), np. u motyli i much, różni się od niezupełnego tym, że:",
+    "topic": "Stawonogi",
+    "type": "single"
+  },
+  {
+    "answer": 1,
+    "explanation": "Układ wodny porusza nóżkami ambulakralnymi służącymi do lokomocji i chwytania pokarmu; szkielet z płytek wapiennych leży pod skórą. Pułapka CKE: mimo promienistej symetrii szkarłupnie są wtóroustymi bliskimi strunowcom, a ich larwy są dwubocznie symetryczne – symetria promienista jest wtórna.",
+    "id": "zwierz-szkarlupnie",
+    "options": [
+      "Symetrią dwuboczną dorosłych osobników i chitynowym pancerzem z odnóżami stawowatymi",
+      "Wtórną symetrią promienistą (zwykle pięciopromienną), układem wodnym (ambulakralnym) z nóżkami ambulakralnymi i wapiennym szkieletem wewnętrznym",
+      "Płaszczem wytwarzającym muszlę i tarką do zeskrobywania pokarmu",
+      "Struną grzbietową i cewką nerwową po stronie grzbietowej"
+    ],
+    "prompt": "Szkarłupnie, np. rozgwiazda i jeżowiec, charakteryzują się:",
+    "topic": "Szkarłupnie",
+    "type": "single"
+  },
+  {
+    "answer": 2,
+    "explanation": "Te cztery cechy łączą lancetnika, osłonice i kręgowce; u kręgowców strunę zastępuje w większości kręgosłup, a szczeliny gardzielowe przekształcają się m.in. w struktury ucha i gardła. Pułapka: cewka nerwowa strunowców leży grzbietowo, a u pierścienic i stawonogów łańcuch nerwowy jest brzuszny.",
+    "id": "zwierz-strunowce-cechy",
+    "options": [
+      "Chitynowy pancerz, odnóża stawowate i otwarty układ krążenia",
+      "Muszla, płaszcz i noga przekształcona w ramiona",
+      "Struna grzbietowa, cewka nerwowa po stronie grzbietowej, szczeliny gardzielowe i ogon położony za odbytem",
+      "Komórki parzydełkowe i jama gastralna z jednym otworem"
+    ],
+    "prompt": "Do cech diagnostycznych strunowców, występujących przynajmniej w rozwoju zarodkowym, należą:",
+    "topic": "Strunowce i kręgowce",
+    "type": "single"
+  },
+  {
+    "answer": 3,
+    "explanation": "Lancetnik pokazuje „plan” strunowca bez kręgosłupa: struna, grzbietowa cewka nerwowa i liczne szczeliny gardzielowe do filtracji. Pułapka CKE: dorosłe osłonice (np. żachwa) tracą strunę i ogon, ale ich larwy mają cechy strunowców – o przynależności decyduje cały cykl rozwojowy.",
+    "id": "zwierz-lancetnik-oslonice",
+    "options": [
+      "Nie ma struny grzbietowej ani cewki nerwowej",
+      "Ma chitynowy pancerz i odnóża stawowate jak stawonogi",
+      "Oddycha tchawkami i ma otwarty układ krążenia",
+      "Zachowuje strunę grzbietową przez całe życie, nie ma czaszki ani kręgosłupa, a jego mózg jest słabo wyodrębniony"
+    ],
+    "prompt": "Lancetnik jest zaliczany do strunowców, a nie do kręgowców, ponieważ:",
+    "topic": "Strunowce i kręgowce",
+    "type": "single"
+  },
+  {
+    "answer": 0,
+    "explanation": "Owodnia tworzy zarodkowi „prywatny zbiornik wody”, omocznia gromadzi produkty przemiany materii, a kosmówka pośredniczy w wymianie gazowej; u ssaków łożyskowych błony te wchodzą w skład łożyska. Pułapka: ssaki nie składają jaj (poza stekowcami), ale nadal są owodniowcami, bo mają błony płodowe.",
+    "id": "zwierz-owodniowce",
+    "options": [
+      "Ich zarodek rozwija się w błonach płodowych (m.in. owodni z płynem owodniowym), co uniezależnia rozród od środowiska wodnego",
+      "Wszystkie składają jaja w wodzie, jak płazy",
+      "Oddychają skrzelami w stadium larwalnym",
+      "Mają skórę wilgotną, przepuszczalną dla gazów i wody"
+    ],
+    "prompt": "Gady, ptaki i ssaki zalicza się do owodniowców, ponieważ:",
+    "topic": "Przystosowania kręgowców",
+    "type": "single"
+  },
+  {
+    "answer": 1,
+    "explanation": "Ptaki wywodzą się z gadów (dinozaurów), a ssaki z innej linii owodniowców; endotermia, czterodziałowe serce i izolacja (pióra/sierść) powstały niezależnie. Pułapka CKE: skrzydło ptaka i nietoperza są homologiczne jako kończyny przednie, ale jako narządy lotu są analogiczne; skrzydło owada jest analogiczne w pełni.",
+    "id": "zwierz-filogeneza-endotermia",
+    "options": [
+      "Cechy odziedziczonej po wspólnym przodku ptaków i ssaków, który był endotermiczny",
+      "Konwergencji – cecha powstała niezależnie w obu liniach ewolucyjnych jako przystosowanie do aktywnego trybu życia",
+      "Cechy homologicznej, podobnie jak skrzydło ptaka i skrzydło owada",
+      "Regresji ewolucyjnej związanej z pasożytnictwem"
+    ],
+    "prompt": "Stała temperatura ciała (endotermia) ptaków i ssaków jest przykładem:",
+    "topic": "Filogeneza zwierząt",
+    "type": "single"
+  },
+  {
+    "explanation": "U szkarłupni jest odwrotnie: larwa jest dwubocznie symetryczna, a dorosły osobnik wtórnie promienisty. Pułapka CKE: parzydełkowce mają komórki kurczliwe, ale bez mezodermy nie wytwarzają prawdziwych mięśni ani celomy.",
+    "id": "zwierz-tf-symetria-warstwy",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących symetrii ciała i warstw zarodkowych zwierząt.",
+    "statements": [
+      {
+        "answer": true,
+        "text": "Parzydełkowce są zwierzętami dwuwarstwowymi i nie mają mezodermy."
+      },
+      {
+        "answer": true,
+        "text": "Symetria dwuboczna wiąże się z wyodrębnieniem przodu ciała z narządami zmysłów i mózgiem (cefalizacją)."
+      },
+      {
+        "answer": false,
+        "text": "Dorosłe szkarłupnie mają symetrię dwuboczną, a ich larwy – promienistą."
+      }
+    ],
+    "topic": "Symetria i warstwy zarodkowe",
+    "type": "true-false"
+  },
+  {
+    "explanation": "Nicienie mają drożny przewód pokarmowy z odbytem – to jedna z cech odróżniających je od płazińców. Pułapka: brak jelita u tasiemca to wtórna redukcja pasożytnicza, a nie cecha wszystkich płazińców.",
+    "id": "zwierz-tf-plazince-nicienie",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących płazińców i nicieni.",
+    "statements": [
+      {
+        "answer": true,
+        "text": "Tasiemiec nie ma przewodu pokarmowego i wchłania pokarm całą powierzchnią ciała."
+      },
+      {
+        "answer": false,
+        "text": "Nicienie mają ślepo zakończone jelito bez odbytu, podobnie jak płazińce."
+      },
+      {
+        "answer": true,
+        "text": "Wypławek oddycha całą powierzchnią ciała i nie ma układu krążenia."
+      }
+    ],
+    "topic": "Płazińce i nicienie",
+    "type": "true-false"
+  },
+  {
+    "explanation": "Wyjątkiem wśród mięczaków są głowonogi z zamkniętym układem krążenia. Pułapka CKE: uogólnienia typu „wszystkie mięczaki…” często kryją wyjątek – podobnie tarka występuje u ślimaków, ale nie u małży.",
+    "id": "zwierz-tf-pierscienice-mieczaki",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących pierścienic i mięczaków.",
+    "statements": [
+      {
+        "answer": true,
+        "text": "Dżdżownica ma zamknięty układ krążenia i ciało podzielone na segmenty."
+      },
+      {
+        "answer": false,
+        "text": "Wszystkie mięczaki mają otwarty układ krążenia, bez wyjątku."
+      },
+      {
+        "answer": true,
+        "text": "Małże nie mają głowy ani tarki i odżywiają się, filtrując wodę."
+      }
+    ],
+    "topic": "Pierścienice i mięczaki",
+    "type": "true-false"
+  },
+  {
+    "explanation": "Skorupiaki mają dwie pary czułków – to ich cecha diagnostyczna. Pułapka: hemolimfa owadów transportuje głównie substancje odżywcze i produkty przemiany materii, a tlen dociera do komórek tchawkami, więc „krew” owadów nie pełni funkcji oddechowej jak u kręgowców.",
+    "id": "zwierz-tf-stawonogi",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących stawonogów.",
+    "statements": [
+      {
+        "answer": true,
+        "text": "Pająk ma cztery pary odnóży krocznych i nie ma czułków, więc nie jest owadem."
+      },
+      {
+        "answer": true,
+        "text": "Owady oddychają tchawkami, które doprowadzają powietrze bezpośrednio do tkanek, dlatego ich układ krążenia nie transportuje gazów oddechowych."
+      },
+      {
+        "answer": false,
+        "text": "Skorupiaki mają jedną parę czułków, tak jak owady."
+      }
+    ],
+    "topic": "Stawonogi",
+    "type": "true-false"
+  },
+  {
+    "explanation": "U człowieka struna grzbietowa występuje w rozwoju zarodkowym i jest zastępowana przez kręgosłup; jej pozostałością są jądra miażdżyste krążków międzykręgowych. Pułapka CKE: przynależność szkarłupni do wtóroustych pokazuje ich bliższe pokrewieństwo ze strunowcami niż ze stawonogami.",
+    "id": "zwierz-tf-szkarlupnie-strunowce",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących szkarłupni i strunowców.",
+    "statements": [
+      {
+        "answer": true,
+        "text": "Szkarłupnie i strunowce należą do zwierząt wtóroustych."
+      },
+      {
+        "answer": true,
+        "text": "Rozgwiazda porusza się za pomocą nóżek ambulakralnych układu wodnego."
+      },
+      {
+        "answer": false,
+        "text": "U człowieka struna grzbietowa zachowuje się przez całe życie jako główny element szkieletu osiowego."
+      }
+    ],
+    "topic": "Szkarłupnie i strunowce",
+    "type": "true-false"
+  },
+  {
+    "explanation": "Ssaki są owodniowcami – zarodek otaczają błony płodowe (owodnia, omocznia i kosmówka), u ssaków łożyskowych wchodzące w skład łożyska. Większość ssaków nie składa jaj, wyjątkiem są stekowce. Pułapka CKE: o przynależności do owodniowców decydują błony płodowe, a nie skorupa jaja.",
+    "id": "zwierz-tf-kregowce-przystosowania",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących przystosowań kręgowców do środowiska.",
+    "statements": [
+      {
+        "answer": true,
+        "text": "Płazy są zależne od wody m.in. ze względu na zapłodnienie zewnętrzne i wilgotną, przepuszczalną skórę."
+      },
+      {
+        "answer": false,
+        "text": "Ssaki nie są owodniowcami, ponieważ nie składają jaj z twardą skorupą."
+      },
+      {
+        "answer": true,
+        "text": "Pióra ptaków i sierść ssaków pełnią m.in. funkcję izolacji termicznej związanej z endotermią."
+      }
+    ],
+    "topic": "Przystosowania kręgowców",
+    "type": "true-false"
+  }
+]

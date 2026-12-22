@@ -34,13 +34,13 @@ export default function Landing({ sections, unlocked }: Props) {
           <p className="mt-5 max-w-[48ch] text-base leading-relaxed text-[#eef2e1]">Bez lania wody. Quizy w stylu maturalnym z wyjaśnieniami do każdej odpowiedzi. Błędne odpowiedzi zapamiętujemy za Ciebie, żebyś mógł do nich wrócić, aż je opanujesz.</p>
           <div className="mt-7 flex flex-wrap gap-3">
             <a href={`#/${demo.slug}`} className="button bg-[#deeea7] text-[#173b2a] hover:bg-[#eef6c8]">Sprawdź darmowy dział: {demo.title} {demo.accent}</a>
-            <button type="button" onClick={() => scrollTo('cennik')} className="button border border-[#73936e] bg-white/5 text-[#f8f9eb] hover:bg-white/10">Pełny dostęp — 49 zł</button>
+            <button type="button" onClick={() => scrollTo('cennik')} className="button border border-[#73936e] bg-white/5 text-[#f8f9eb] hover:bg-white/10">Pełny dostęp — 69 zł</button>
           </div>
           <dl className="mt-7 grid w-full max-w-md grid-cols-3 gap-2.5">
             {[
               [`${available.length}/${sections.length}`, 'działów gotowych'],
               [String(totalQuestions), 'pytań'],
-              ['49 zł', 'do matury'],
+              ['69 zł', 'do matury'],
             ].map(([value, label]) => <div key={label} className="rounded-xl border border-[#4f6f55] bg-white/5 px-3.5 py-2.5 backdrop-blur-sm">
               <dd className="font-display text-2xl leading-none font-semibold text-[#deeea7] tabular-nums">{value}</dd>
               <dt className="mt-1.5 font-mono text-[.68rem] font-bold tracking-[.14em] text-[#cfdcbc] uppercase">{label}</dt>
@@ -109,9 +109,9 @@ export default function Landing({ sections, unlocked }: Props) {
           </ul>
         </div>
         <div className="rounded-2xl bg-wash p-6 text-center">
-          <p className="font-display text-6xl leading-none font-semibold tabular-nums">49 <span className="text-3xl">zł</span></p>
+          <p className="font-display text-6xl leading-none font-semibold tabular-nums">69 <span className="text-3xl">zł</span></p>
           <p className="mt-2 text-sm font-semibold text-muted">jednorazowo, do matury</p>
-          <p className="mt-3 text-sm font-semibold text-muted">albo <span className="text-base font-bold text-ink">19 zł / miesiąc</span> — tańszy start, płacisz BLIK-iem co miesiąc</p>
+          <p className="mt-3 text-sm font-semibold text-muted">albo <span className="text-base font-bold text-ink">29 zł / miesiąc</span> — tańszy start, płacisz BLIK-iem co miesiąc</p>
           {CONTACT_HREF
             ? <a href={CONTACT_HREF} target="_blank" rel="noreferrer" className="button button-primary mt-5 w-full">{CONTACT_LABEL}</a>
             : <p className="mt-5 rounded-xl border border-dashed border-line bg-surface px-4 py-3 text-sm font-semibold text-muted">Sprzedaż rusza wkrótce — najpierw wypróbuj darmowy dział.</p>}
@@ -127,7 +127,7 @@ export default function Landing({ sections, unlocked }: Props) {
           ['Czy to zastąpi podręcznik?', 'Nie. Zielnik to trening pytań i wyłapywanie braków: robisz dział, widzisz wyjaśnienia i wracasz do błędów. Teorię doczytujesz z podręcznika albo notatek.'],
           ['Czy działa na telefonie?', 'Tak, w przeglądarce, bez instalowania aplikacji. Postępy zapisują się na urządzeniu, na którym rozwiązujesz quiz.'],
           ['Jak dostanę dostęp po zakupie?', 'Płacisz BLIK-iem, a w wiadomości zwrotnej dostajesz hasło do pełnej wersji. Wpisujesz je raz na tej stronie i wszystkie działy są otwarte.'],
-          ['Czy mogę płacić miesięcznie?', 'Tak. Zamiast 49 zł jednorazowo do matury możesz wybrać 19 zł za miesiąc. Płacisz BLIK-iem co miesiąc i dostajesz aktualne hasło; jak przestajesz płacić, dostęp wygasa po opłaconym miesiącu.'],
+          ['Czy mogę płacić miesięcznie?', 'Tak. Zamiast 69 zł jednorazowo do matury możesz wybrać 29 zł za miesiąc. Płacisz BLIK-iem co miesiąc i dostajesz aktualne hasło; jak przestajesz płacić, dostęp wygasa po opłaconym miesiącu.'],
           ['Czy wszystkie działy są już gotowe?', `Obecnie gotowych jest ${available.length} z ${sections.length} działów (${totalQuestions} pytań). Kolejne dokładamy w cenie pełnego dostępu, więc nie płacisz drugi raz.`],
           ['Czy gwarantujecie wynik na maturze?', 'Nie obiecujemy wyniku — żaden quiz tego uczciwie nie zrobi. Dajemy pytania w stylu maturalnym, wyjaśnienia i powtórki błędów, żebyś systematycznie domykał braki.'],
         ].map(([question, answer]) => <details key={question} className="rounded-2xl border border-line bg-surface p-5 shadow-card">

@@ -1,0 +1,548 @@
+[
+  {
+    "answer": 3,
+    "explanation": "Wirion to dojrzała, kompletna cząstka wirusowa poza komórką gospodarza. Po wniknięciu do komórki wirus traci tę postać – jego genom przejmuje maszynerię komórki.",
+    "id": "wirus-wirion-definicja",
+    "options": [
+      "Komórkę gospodarza zakażoną przez wirusa",
+      "Sam kwas nukleinowy wirusa po wniknięciu do komórki",
+      "Białko kapsydu pozbawione materiału genetycznego",
+      "Kompletną cząstkę wirusa znajdującą się poza komórką, zdolną do zakażenia kolejnej komórki"
+    ],
+    "prompt": "Wirionem nazywamy:",
+    "topic": "Budowa wirionu",
+    "type": "single"
+  },
+  {
+    "answer": 0,
+    "explanation": "Kapsyd to białkowa osłona z kapsomerów. Pułapka CKE: dwuwarstwa lipidowa to dodatkowa osłonka niektórych wirusów, a mureina występuje u bakterii, nie u wirusów.",
+    "id": "wirus-kapsyd",
+    "options": [
+      "Podjednostek białkowych zwanych kapsomerami, otaczających i chroniących genom wirusa",
+      "Dwuwarstwy lipidowej pochodzącej z błony komórkowej gospodarza",
+      "Celulozy i pektyn, podobnie jak ściana komórkowa roślin",
+      "Mureiny (peptydoglikanu), podobnie jak ściana komórkowa bakterii"
+    ],
+    "prompt": "Kapsyd wirusa jest zbudowany z:",
+    "topic": "Budowa wirionu",
+    "type": "single"
+  },
+  {
+    "answer": 3,
+    "explanation": "Wirus osłonkowy ma i kapsyd, i dodatkową osłonkę lipidową przejętą z błony gospodarza podczas pączkowania. Osłonka jest wrażliwa na detergenty i wysychanie, dlatego takie wirusy łatwiej unieszkodliwić mydłem.",
+    "id": "wirus-oslonka-lipidowa",
+    "options": [
+      "Jest wytwarzana przez rybosomy wirusa z własnych lipidów wirusa",
+      "Zastępuje kapsyd, więc wirusy osłonkowe nie mają kapsydu",
+      "Występuje u wszystkich wirusów, także u bakteriofagów",
+      "Pochodzi głównie z błony komórki gospodarza, z której wirus pączkuje, i zawiera wirusowe glikoproteiny rozpoznające komórki"
+    ],
+    "prompt": "Osłonka lipidowa niektórych wirusów (np. wirusa grypy i HIV):",
+    "topic": "Budowa wirionu",
+    "type": "single"
+  },
+  {
+    "answer": 1,
+    "explanation": "Wirusy są wyjątkowe: ich genomem może być DNA lub RNA, jedno- lub dwuniciowe. Żaden wirus nie ma jednocześnie DNA i RNA jako materiału genetycznego, a RNA jako genom nie występuje u organizmów komórkowych.",
+    "id": "wirus-material-genetyczny",
+    "options": [
+      "Zawsze dwuniciowe DNA, jak u organizmów komórkowych",
+      "DNA albo RNA, jedno- lub dwuniciowe – dany wirus ma tylko jeden rodzaj kwasu nukleinowego jako genom",
+      "Jednocześnie DNA i RNA w jednej cząstce, przy czym RNA pełni rolę chromosomu",
+      "Wyłącznie RNA, ponieważ DNA występuje tylko w komórkach"
+    ],
+    "prompt": "Materiał genetyczny wirusów może występować jako:",
+    "topic": "Materiał genetyczny wirusów",
+    "type": "single"
+  },
+  {
+    "answer": 2,
+    "explanation": "Poza komórką wirion jest metabolicznie nieaktywny – nie oddycha, nie wytwarza ATP i nie syntezuje białek. Dopiero w komórce jego genom kieruje produkcją nowych cząstek.",
+    "id": "wirus-pasozyt-wewnatrzkomorkowy",
+    "options": [
+      "Żyją wyłącznie wewnątrz jąder komórkowych gospodarza",
+      "Potrafią wytwarzać własne ATP, ale tylko w cytoplazmie gospodarza",
+      "Nie mają rybosomów ani własnego metabolizmu, więc do namnażania muszą wykorzystywać maszynerię komórki gospodarza",
+      "Zawsze powodują śmierć gospodarza w ciągu kilku godzin"
+    ],
+    "prompt": "Wirusy określa się jako bezwzględne pasożyty wewnątrzkomórkowe, ponieważ:",
+    "topic": "Budowa wirionu",
+    "type": "single"
+  },
+  {
+    "answer": 3,
+    "explanation": "Główka faga to kapsyd zawierający genom (u faga T4 – DNA). Ogonek służy do wstrzyknięcia genomu do bakterii, a włókna i płytka podstawna rozpoznają receptory na jej powierzchni.",
+    "id": "wirus-bakteriofag-budowa",
+    "options": [
+      "Płytce podstawnej",
+      "Włóknach ogonka",
+      "Osłonce lipidowej",
+      "Główce utworzonej przez kapsyd"
+    ],
+    "prompt": "W typowym bakteriofagu o złożonej budowie (np. fagu T4) materiał genetyczny znajduje się w:",
+    "topic": "Bakteriofagi",
+    "type": "single"
+  },
+  {
+    "answer": 0,
+    "explanation": "Pierwszy etap zakażenia, adsorpcja, wymaga swoistego rozpoznania receptora. Brak odpowiedniego receptora oznacza, że wirus nie wniknie do komórki – stąd wąski zakres gospodarzy wielu wirusów.",
+    "id": "wirus-adsorpcja-specyficznosc",
+    "options": [
+      "Dopasowania białek powierzchniowych wirusa do swoistych receptorów na powierzchni komórki gospodarza",
+      "Rozmiaru wirusa, który musi być mniejszy od komórki",
+      "Rodzaju kwasu nukleinowego – wirusy RNA zakażają tylko zwierzęta",
+      "Temperatury ciała gospodarza"
+    ],
+    "prompt": "To, że dany wirus zakaża tylko określone komórki (np. tylko bakterie jednego gatunku albo tylko limfocyty T), wynika przede wszystkim z:",
+    "topic": "Bakteriofagi",
+    "type": "single"
+  },
+  {
+    "answer": 2,
+    "explanation": "W cyklu litycznym fag od razu przejmuje komórkę, namnaża się i niszczy ją (liza), uwalniając setki nowych cząstek. Wbudowanie profaga to cecha cyklu lizogenicznego, nie litycznego.",
+    "id": "wirus-cykl-lityczny-kolejnosc",
+    "options": [
+      "Liza komórki → adsorpcja → replikacja genomu → składanie wirionów",
+      "Wbudowanie profaga → podziały bakterii → adsorpcja → liza",
+      "Adsorpcja → wnikanie genomu do bakterii → replikacja genomu i synteza białek faga → składanie nowych wirionów → liza komórki i uwolnienie fagów",
+      "Składanie wirionów → adsorpcja → wnikanie genomu → replikacja"
+    ],
+    "prompt": "Prawidłowa kolejność etapów cyklu litycznego bakteriofaga to:",
+    "topic": "Cykle bakteriofagów",
+    "type": "single"
+  },
+  {
+    "answer": 2,
+    "explanation": "Profag to genom faga wbudowany w DNA bakterii. Bakteria żyje i dzieli się normalnie, przekazując profaga komórkom potomnym – wirus „czeka” w ukryciu.",
+    "id": "wirus-cykl-lizogeniczny-profag",
+    "options": [
+      "Jest natychmiast powielany w setkach kopii i niszczy komórkę",
+      "Pozostaje poza komórką bakterii, aż warunki się poprawią",
+      "Wbudowuje się w chromosom bakterii jako profag i jest kopiowany przy każdym jej podziale",
+      "Ulega degradacji przez enzymy bakterii"
+    ],
+    "prompt": "W cyklu lizogenicznym genom bakteriofaga:",
+    "topic": "Cykle bakteriofagów",
+    "type": "single"
+  },
+  {
+    "answer": 1,
+    "explanation": "Uszkodzenie DNA bakterii (np. przez UV) jest sygnałem, że gospodarz może zginąć – profag wycina się z chromosomu i rozpoczyna cykl lityczny, by uciec z zagrożonej komórki.",
+    "id": "wirus-indukcja-profaga",
+    "options": [
+      "Wzrost stężenia glukozy w podłożu",
+      "Czynnik uszkadzający DNA bakterii, np. promieniowanie UV",
+      "Brak receptorów na powierzchni bakterii",
+      "Obniżenie temperatury do 0°C"
+    ],
+    "prompt": "Przejście bakteriofaga z cyklu lizogenicznego do litycznego może wywołać:",
+    "topic": "Cykle bakteriofagów",
+    "type": "single"
+  },
+  {
+    "answer": 3,
+    "explanation": "Geny profaga mogą być odczytywane w komórce bakterii i zmieniać jej fenotyp – to konwersja lizogenna. Pułapka: transdukcja to przenoszenie genów bakteryjnych przez faga między bakteriami.",
+    "id": "wirus-konwersja-lizogenna",
+    "options": [
+      "Transdukcją",
+      "Koniugacją",
+      "Transformacją",
+      "Konwersją lizogenną"
+    ],
+    "prompt": "Bakteria zawierająca profaga może zyskać nowe cechy, np. zdolność wytwarzania toksyny błoniczej. Zjawisko to nazywamy:",
+    "topic": "Cykle bakteriofagów",
+    "type": "single"
+  },
+  {
+    "answer": 0,
+    "explanation": "Podczas składania fagów do kapsydu może przypadkowo trafić fragment DNA bakterii, który fag przeniesie do kolejnej komórki. Pilus płciowy to koniugacja, a pobieranie wolnego DNA to transformacja.",
+    "id": "wirus-transdukcja",
+    "options": [
+      "Przeniesieniu fragmentu DNA jednej bakterii do drugiej za pośrednictwem bakteriofaga",
+      "Bezpośrednim przekazaniu plazmidu przez pilus płciowy",
+      "Pobraniu przez bakterię wolnego DNA ze środowiska",
+      "Wbudowaniu genomu faga w chromosom bakterii"
+    ],
+    "prompt": "Transdukcja polega na:",
+    "topic": "Bakteriofagi",
+    "type": "single"
+  },
+  {
+    "answer": 2,
+    "explanation": "Nazwa „retrowirus” bierze się z odwrotnego kierunku przepływu informacji: RNA → DNA, odwrotnie niż w klasycznym dogmacie DNA → RNA. Enzymem jest odwrotna transkryptaza.",
+    "id": "wirus-retrowirus-hiv-genom",
+    "options": [
+      "Jego genomem jest dwuniciowe DNA przepisywane na RNA",
+      "Namnaża się wyłącznie w bakteriach",
+      "Jego genomem jest RNA, który w komórce gospodarza jest przepisywany na DNA przez odwrotną transkryptazę",
+      "Nie ma kapsydu ani osłonki"
+    ],
+    "prompt": "HIV jest retrowirusem, co oznacza, że:",
+    "topic": "Retrowirusy",
+    "type": "single"
+  },
+  {
+    "answer": 3,
+    "explanation": "Odwrotna transkryptaza syntezuje DNA na matrycy RNA. Pułapka CKE: zwykła transkrypcja to DNA → RNA, a RNA → białko to translacja zachodząca na rybosomach gospodarza.",
+    "id": "wirus-odwrotna-transkryptaza-kierunek",
+    "options": [
+      "DNA → RNA",
+      "RNA → białko",
+      "Białko → RNA",
+      "RNA → DNA"
+    ],
+    "prompt": "Odwrotna transkryptaza katalizuje reakcję:",
+    "topic": "Retrowirusy",
+    "type": "single"
+  },
+  {
+    "answer": 0,
+    "explanation": "Prowirus jest kopiowany razem z DNA gospodarza i może pozostawać nieaktywny przez lata. Dlatego leki hamujące namnażanie HIV nie usuwają go całkowicie z organizmu.",
+    "id": "wirus-prowirus-latencja",
+    "options": [
+      "Możliwość długotrwałego, utajonego utrzymywania się wirusa w komórkach i trudność jego całkowitego usunięcia z organizmu",
+      "Natychmiastowa śmierć każdej zakażonej komórki",
+      "Utrata przez wirusa zdolności do namnażania się na zawsze",
+      "Przekształcenie HIV w bakterię"
+    ],
+    "prompt": "DNA powstałe w komórce zakażonej HIV wbudowuje się w genom gospodarza jako prowirus. Konsekwencją tego jest m.in.:",
+    "topic": "Retrowirusy",
+    "type": "single"
+  },
+  {
+    "answer": 1,
+    "explanation": "Odwrotna transkryptaza nie sprawdza poprawności kopii, więc podczas namnażania HIV często powstają mutacje. Zmieniają się m.in. białka powierzchniowe rozpoznawane przez układ odpornościowy.",
+    "id": "wirus-hiv-mutacje",
+    "options": [
+      "HIV ma bardzo duży genom, większy od genomu człowieka",
+      "Odwrotna transkryptaza popełnia liczne błędy i nie ma zdolności ich korekty",
+      "HIV wymienia geny z bakteriami jelitowymi",
+      "HIV rozmnaża się płciowo"
+    ],
+    "prompt": "Duża zmienność genetyczna HIV, utrudniająca opracowanie szczepionki, wynika głównie z tego, że:",
+    "topic": "Retrowirusy",
+    "type": "single"
+  },
+  {
+    "answer": 1,
+    "explanation": "Genom wirusa grypy jest segmentowany, więc przy zakażeniu mieszanym segmenty mogą się przetasować (reasortacja) – powstaje wirus o nowych białkach powierzchniowych, na który ludzie nie mają odporności. Dryf to tylko drobne mutacje powodujące sezonowe epidemie.",
+    "id": "wirus-grypa-dryf-przesuniecie",
+    "options": [
+      "Dryfem antygenowym, czyli drobnymi mutacjami punktowymi",
+      "Przesunięciem antygenowym, czyli wymianą całych segmentów genomu RNA między różnymi wirusami grypy zakażającymi tę samą komórkę",
+      "Wbudowaniem wirusa grypy w genom człowieka jako profaga",
+      "Przekształceniem wirusa grypy w prion"
+    ],
+    "prompt": "Pandemie grypy, wywoływane przez zupełnie nowe warianty wirusa, wiążą się głównie z:",
+    "topic": "Choroby wirusowe człowieka",
+    "type": "single"
+  },
+  {
+    "answer": 2,
+    "explanation": "Wiroid to najmniejszy znany czynnik zakaźny: krótki, kolisty RNA bez osłony białkowej. Wywołuje choroby roślin (np. wrzecionowatość bulw ziemniaka) i korzysta wyłącznie z enzymów gospodarza.",
+    "id": "wirus-wiroid",
+    "options": [
+      "Mają kapsyd, ale nie mają genomu",
+      "Są zbudowane wyłącznie z białka",
+      "Składają się tylko z nagiej, kolistej cząsteczki RNA bez kapsydu i nie kodują żadnych białek",
+      "Zakażają wyłącznie człowieka"
+    ],
+    "prompt": "Wiroidy różnią się od wirusów tym, że:",
+    "topic": "Wiroidy i priony",
+    "type": "single"
+  },
+  {
+    "answer": 0,
+    "explanation": "Prion nie zawiera żadnego kwasu nukleinowego – „namnaża się” przez przebudowę kształtu prawidłowych białek PrP. Powoduje m.in. chorobę Creutzfeldta-Jakoba u ludzi i BSE (chorobę szalonych krów) u bydła.",
+    "id": "wirus-prion",
+    "options": [
+      "Nieprawidłowo sfałdowanego białka, które zmusza prawidłowe cząsteczki tego białka do przyjęcia patologicznej konformacji",
+      "Krótkiej cząsteczki RNA otoczonej kapsydem",
+      "Dwuniciowego DNA i osłonki lipidowej",
+      "Bakterii pozbawionych ściany komórkowej"
+    ],
+    "prompt": "Priony to czynniki zakaźne zbudowane z:",
+    "topic": "Wiroidy i priony",
+    "type": "single"
+  },
+  {
+    "answer": 1,
+    "explanation": "Patologiczna forma białka prionowego jest niezwykle stabilna – przetrwa gotowanie i standardową sterylizację. Nie ma też własnego genomu, więc nie działają na nią leki przeciwwirusowe.",
+    "id": "wirus-prion-opornosc",
+    "options": [
+      "Bardzo szybko mutują dzięki odwrotnej transkryptazie",
+      "Są wyjątkowo oporne na wysoką temperaturę i środki dezynfekcyjne niszczące wirusy i bakterie",
+      "Ukrywają się wewnątrz bakterii jako profagi",
+      "Mają grubą ścianę z mureiny"
+    ],
+    "prompt": "Choroby prionowe są szczególnie trudne do zwalczenia, ponieważ priony:",
+    "topic": "Wiroidy i priony",
+    "type": "single"
+  },
+  {
+    "answer": 2,
+    "explanation": "Gruźlica, cholera, tężec, angina paciorkowcowa i borelioza to choroby bakteryjne. Odra, ospa wietrzna i WZW typu B (HBV) są wywoływane przez wirusy.",
+    "id": "wirus-choroby-czlowieka-zestaw",
+    "options": [
+      "Grypa, gruźlica, odra",
+      "Cholera, tężec, ospa wietrzna",
+      "Odra, ospa wietrzna, wirusowe zapalenie wątroby typu B",
+      "Angina paciorkowcowa, grypa, borelioza"
+    ],
+    "prompt": "Wskaż zestaw zawierający wyłącznie choroby wirusowe człowieka:",
+    "topic": "Choroby wirusowe człowieka",
+    "type": "single"
+  },
+  {
+    "answer": 0,
+    "explanation": "Białka HPV zaburzają kontrolę cyklu komórkowego (m.in. unieczynnają białko p53), co może prowadzić do nowotworu. Dlatego przeciw HPV stosuje się szczepionki profilaktyczne.",
+    "id": "wirus-hpv-onkowirus",
+    "options": [
+      "Zakażenie niektórymi typami HPV może prowadzić do rozwoju raka szyjki macicy",
+      "HPV leczy nowotwory, niszcząc komórki rakowe",
+      "HPV występuje tylko w komórkach nowotworowych i nigdzie indziej",
+      "HPV jest bakterią wywołującą raka żołądka"
+    ],
+    "prompt": "Wirus brodawczaka ludzkiego (HPV) jest przykładem onkowirusa, ponieważ:",
+    "topic": "Choroby wirusowe człowieka",
+    "type": "single"
+  },
+  {
+    "answer": 3,
+    "explanation": "HIV jest wirusem osłonkowym, wrażliwym poza organizmem, i nie przenosi się drogą kropelkową ani przez codzienny kontakt. Komary również go nie przenoszą, bo wirus nie namnaża się w ich organizmie.",
+    "id": "wirus-hiv-drogi-zakazenia",
+    "options": [
+      "Drogą kropelkową, przez kaszel i kichanie",
+      "Przez uścisk dłoni i wspólne używanie sztućców",
+      "Przez ukąszenia komarów",
+      "Przez kontakt z zakażoną krwią, kontakty seksualne oraz z matki na dziecko w czasie ciąży, porodu lub karmienia piersią"
+    ],
+    "prompt": "HIV przenosi się:",
+    "topic": "Choroby wirusowe człowieka",
+    "type": "single"
+  },
+  {
+    "answer": 1,
+    "explanation": "Ściana komórkowa roślin utrudnia wnikanie wirusów, dlatego potrzebne jest uszkodzenie tkanek albo wektor, np. mszyca. Wewnątrz rośliny wirus przemieszcza się z komórki do komórki przez plazmodesmy, wywołując m.in. mozaikowe przebarwienia liści.",
+    "id": "wirus-roslin-tmv",
+    "options": [
+      "Wnikają do roślin wyłącznie przez korzenie z gleby",
+      "Przenoszą się często mechanicznie (np. na narzędziach, przez uszkodzenia tkanek) oraz za pośrednictwem owadów, a w roślinie rozprzestrzeniają się przez plazmodesmy",
+      "Mają ogonek jak bakteriofagi i wstrzykują genom przez ścianę komórkową",
+      "Nie powodują żadnych objawów, bo rośliny nie mają układu odpornościowego"
+    ],
+    "prompt": "Wirus mozaiki tytoniu (TMV) i inne wirusy roślin:",
+    "topic": "Wirusy roślin",
+    "type": "single"
+  },
+  {
+    "answer": 3,
+    "explanation": "Szczepienie naśladuje pierwsze zakażenie bez wywoływania choroby: powstają przeciwciała i limfocyty pamięci B i T. Przy kontakcie z prawdziwym wirusem organizm reaguje, zanim wirus zdąży się namnożyć.",
+    "id": "wirus-szczepionka-zasada",
+    "options": [
+      "Szczepionka zawiera antybiotyk niszczący wirusa w organizmie",
+      "Wirus ze szczepionki wypiera wszystkie inne wirusy z organizmu",
+      "Szczepionka na stałe zmienia genom człowieka, dodając gen odporności",
+      "Podany antygen wirusa pobudza układ odpornościowy do wytworzenia komórek pamięci, dzięki czemu przy prawdziwym zakażeniu odpowiedź jest szybsza i silniejsza"
+    ],
+    "prompt": "Skuteczność szczepionek przeciw chorobom wirusowym wynika z tego, że:",
+    "topic": "Szczepionki",
+    "type": "single"
+  },
+  {
+    "answer": 0,
+    "explanation": "Wirus atenuowany nadal się namnaża, choć słabo – u osoby z niedoborem odporności może to wystarczyć do wywołania choroby. Takim pacjentom podaje się szczepionki inaktywowane lub podjednostkowe.",
+    "id": "wirus-szczepionki-typy",
+    "options": [
+      "Może wywołać chorobę u osób z silnie obniżoną odpornością, dlatego nie podaje się jej takim pacjentom",
+      "Jest całkowicie bezpieczna dla każdego, bo wirus jest martwy",
+      "Działa tylko wtedy, gdy poda się ją razem z antybiotykiem",
+      "Zawiera wyłącznie białko prionowe"
+    ],
+    "prompt": "Szczepionka zawierająca żywy, osłabiony (atenuowany) wirus:",
+    "topic": "Szczepionki",
+    "type": "single"
+  },
+  {
+    "answer": 1,
+    "explanation": "Antybiotyki mają konkretne cele w komórce bakterii, a wirus nie ma ani ściany, ani własnych rybosomów. Podawanie antybiotyku przy grypie nie pomaga, a sprzyja powstawaniu oporności bakterii.",
+    "id": "wirus-antybiotyki",
+    "options": [
+      "Wirusy są zbyt małe, by antybiotyk mógł je „zauważyć”",
+      "Antybiotyki działają na struktury bakteryjne, takie jak ściana komórkowa z mureiny czy rybosomy 70S, których wirusy nie posiadają",
+      "Wirusy zawsze znajdują się wewnątrz jądra komórkowego, niedostępnego dla leków",
+      "Antybiotyki działają wyłącznie w temperaturze powyżej 40°C"
+    ],
+    "prompt": "Antybiotyki nie leczą zakażeń wirusowych, ponieważ:",
+    "topic": "Wirusy a antybiotyki",
+    "type": "single"
+  },
+  {
+    "answer": 2,
+    "explanation": "Skuteczny lek przeciwwirusowy zwykle uderza w swoiste białka samego wirusa, bo maszyneria gospodarza jest potrzebna także zdrowym komórkom; istnieją też leki działające na białka gospodarza wykorzystywane przez wirusa. Trudność polega na tym, że wirus ma niewiele własnych enzymów, które można bezpiecznie zablokować.",
+    "id": "wirus-leki-przeciwwirusowe",
+    "options": [
+      "Niszczenie mureiny w ścianie wirusa",
+      "Blokowanie rybosomów wirusa",
+      "Hamowanie swoistych enzymów wirusa, takich jak odwrotna transkryptaza lub proteaza wirusowa",
+      "Podnoszenie temperatury ciała do poziomu zabójczego dla wirusa"
+    ],
+    "prompt": "Leki przeciwwirusowe, np. stosowane w terapii HIV, działają m.in. przez:",
+    "topic": "Wirusy a antybiotyki",
+    "type": "single"
+  },
+  {
+    "answer": 1,
+    "explanation": "Trzy główne hipotezy to: ucieczka genów komórkowych, redukcja dawnych pasożytniczych komórek do samej cząstki zakaźnej oraz współewolucja wirusów z komórkami od czasów świata RNA. Różne grupy wirusów mogły powstać różnymi drogami.",
+    "id": "wirus-pochodzenie-hipotezy",
+    "options": [
+      "Hipoteza redukcji (degeneracji pasożytniczych komórek)",
+      "Hipoteza ucieczki genów (pochodzenia od plazmidów i transpozonów)",
+      "Hipoteza współewolucji ze świata RNA",
+      "Hipoteza panspermii"
+    ],
+    "prompt": "Która z hipotez pochodzenia wirusów zakłada, że wirusy powstały z fragmentów materiału genetycznego komórek, które „uciekły” i uzyskały zdolność przenoszenia się między komórkami?",
+    "topic": "Pochodzenie wirusów",
+    "type": "single"
+  },
+  {
+    "answer": 2,
+    "explanation": "Wirusy mają genom, mutują i ewoluują, ale poza komórką nie wykazują żadnych czynności życiowych. Dlatego opisuje się je jako czynniki zakaźne na pograniczu materii ożywionej i nieożywionej.",
+    "id": "wirus-zywe-czy-nie",
+    "options": [
+      "Nie zawierają materiału genetycznego",
+      "Nie podlegają ewolucji i nie mutują",
+      "Nie mają budowy komórkowej ani własnego metabolizmu i namnażają się wyłącznie wewnątrz komórek gospodarza",
+      "Nie mogą zakażać bakterii"
+    ],
+    "prompt": "Argumentem przeciw zaliczaniu wirusów do organizmów żywych jest to, że wirusy:",
+    "topic": "Pochodzenie wirusów",
+    "type": "single"
+  },
+  {
+    "explanation": "Genomem wirusa jest DNA albo RNA – nigdy oba naraz. Kapsyd jest białkowy, a dodatkowa osłonka lipidowa, jeśli występuje, pochodzi z błony gospodarza.",
+    "id": "wirus-budowa-tf",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących budowy wirusów.",
+    "statements": [
+      {
+        "answer": true,
+        "text": "Kapsyd jest zbudowany z podjednostek białkowych zwanych kapsomerami."
+      },
+      {
+        "answer": false,
+        "text": "Każdy wirus zawiera jednocześnie DNA i RNA jako materiał genetyczny."
+      },
+      {
+        "answer": true,
+        "text": "Osłonka lipidowa wirusa pochodzi głównie z błony komórki gospodarza."
+      }
+    ],
+    "topic": "Budowa wirionu",
+    "type": "true-false"
+  },
+  {
+    "explanation": "W lizogenii bakteria żyje i dzieli się, kopiując profaga razem z własnym DNA. Natychmiastowe zniszczenie komórki jest cechą cyklu litycznego.",
+    "id": "wirus-cykle-tf",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących cykli bakteriofagów.",
+    "statements": [
+      {
+        "answer": true,
+        "text": "W cyklu litycznym komórka bakterii ulega zniszczeniu (lizie) przy uwalnianiu nowych fagów."
+      },
+      {
+        "answer": true,
+        "text": "Profag to genom faga wbudowany w chromosom bakterii."
+      },
+      {
+        "answer": false,
+        "text": "W cyklu lizogenicznym bakteria natychmiast ginie, a fag nie jest przekazywany jej komórkom potomnym."
+      }
+    ],
+    "topic": "Cykle bakteriofagów",
+    "type": "true-false"
+  },
+  {
+    "explanation": "HIV ma genom RNA; dopiero w komórce powstaje jego kopia DNA, która wbudowuje się jako prowirus i może pozostawać nieaktywna latami.",
+    "id": "wirus-retrowirusy-tf",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących retrowirusów.",
+    "statements": [
+      {
+        "answer": true,
+        "text": "Odwrotna transkryptaza syntezuje DNA na matrycy RNA."
+      },
+      {
+        "answer": false,
+        "text": "Genom HIV w cząstce wirusa jest dwuniciowym DNA."
+      },
+      {
+        "answer": true,
+        "text": "Prowirus może pozostawać w genomie gospodarza w stanie utajonym przez długi czas."
+      }
+    ],
+    "topic": "Retrowirusy",
+    "type": "true-false"
+  },
+  {
+    "explanation": "Prion to samo nieprawidłowo sfałdowane białko, bez żadnego kwasu nukleinowego. Wiroid z kolei to sam RNA, bez białek – oba są prostsze od wirusów.",
+    "id": "wirus-wiroidy-priony-tf",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących wiroidów i prionów.",
+    "statements": [
+      {
+        "answer": true,
+        "text": "Wiroid jest zbudowany z nagiej cząsteczki RNA bez kapsydu."
+      },
+      {
+        "answer": false,
+        "text": "Prion zawiera krótki fragment DNA otoczony osłonką lipidową."
+      },
+      {
+        "answer": true,
+        "text": "Priony wywołują m.in. chorobę Creutzfeldta-Jakoba i BSE."
+      }
+    ],
+    "topic": "Wiroidy i priony",
+    "type": "true-false"
+  },
+  {
+    "explanation": "Gruźlicę i cholerę wywołują bakterie – to na nie działają antybiotyki. Wirusy roślin często potrzebują wektora lub uszkodzenia tkanek, by wniknąć do rośliny.",
+    "id": "wirus-choroby-antybiotyki-tf",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących chorób wirusowych i ich leczenia.",
+    "statements": [
+      {
+        "answer": false,
+        "text": "Gruźlica i cholera są chorobami wirusowymi."
+      },
+      {
+        "answer": true,
+        "text": "Antybiotyki nie działają na wirusy, bo wirusy nie mają ściany komórkowej ani własnych rybosomów."
+      },
+      {
+        "answer": true,
+        "text": "Wirusy roślin mogą być przenoszone przez owady, np. mszyce."
+      }
+    ],
+    "topic": "Choroby wirusowe i antybiotyki",
+    "type": "true-false"
+  },
+  {
+    "explanation": "Poza komórką wirion jest metabolicznie nieaktywny. Szczepionka działa przez pamięć immunologiczną, a pochodzenie wirusów wyjaśnia się m.in. hipotezą redukcji, ucieczki genów i współewolucji.",
+    "id": "wirus-szczepionki-pochodzenie-tf",
+    "prompt": "Oceń prawdziwość stwierdzeń dotyczących szczepionek i pochodzenia wirusów.",
+    "statements": [
+      {
+        "answer": true,
+        "text": "Szczepionka pobudza wytwarzanie komórek pamięci immunologicznej."
+      },
+      {
+        "answer": true,
+        "text": "Jedna z hipotez zakłada, że wirusy powstały przez redukcję pasożytniczych komórek, które utraciły większość struktur."
+      },
+      {
+        "answer": false,
+        "text": "Wirusy mają własny metabolizm i wytwarzają ATP poza komórką gospodarza."
+      }
+    ],
+    "topic": "Szczepionki i pochodzenie wirusów",
+    "type": "true-false"
+  }
+]
