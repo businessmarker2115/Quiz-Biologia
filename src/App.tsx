@@ -6,6 +6,7 @@ import SectionQuiz from './components/SectionQuiz'
 import Icon from './components/Icon'
 import { sections } from './data/sections'
 import { loadPreferences, savePreferences } from './preferences'
+import { Analytics } from '@vercel/analytics/react'
 
 const readRoute = () => location.hash.replace(/^#\/?/, '').split('/')[0]
 
@@ -72,5 +73,6 @@ export default function App() {
         <span className="flex items-center gap-2 font-semibold"><Icon name="leaf" className="size-4 text-accent"/> Zielnik Maturzysty</span><span>Postępy zapisywane w tej przeglądarce.</span>
       </div>
     </footer>
+    <Analytics />
   </div>
 }
