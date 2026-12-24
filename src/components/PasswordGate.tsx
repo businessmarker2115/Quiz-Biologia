@@ -1,7 +1,7 @@
 import { useState, type FormEvent, type ReactNode } from 'react'
 import Icon from './Icon'
 
-const PASSWORD_HASH = 'a531b6201a28350890c7c0d3e9c94478388438a13fb5b7975d16159bfe79a258'
+const PASSWORD_HASH = 'bf560ac0368a01c44f17ea0418ed74e2256cf002cd186b20531775cf679ff555'
 
 async function sha256(text: string) {
   const bytes = new TextEncoder().encode(text)
